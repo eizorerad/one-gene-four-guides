@@ -1,0 +1,25 @@
+{
+ "protocol": "docs/protocol/external-replication-v1.md",
+ "runs": {
+  "bridge0": "results/runs/20261018T173733Z_external_bridge0",
+  "bridges": "results/runs/20261018T175705Z_external_bridges",
+  "measure": "results/runs/20261018T180003Z_external_measure",
+  "posthoc": "results/runs/20261018T181137Z_external_posthoc_composition",
+  "convert_TGFB": "results/runs/20261018T173734Z_external_convert_TGFB",
+  "convert_INS": "results/runs/20261018T174001Z_external_convert_INS",
+  "convert_TNFA": "results/runs/20261018T174531Z_external_convert_TNFA",
+  "convert_IFNB": "results/runs/20261018T175010Z_external_convert_IFNB",
+  "convert_IFNG": "results/runs/20261018T175341Z_external_convert_IFNG"
+ },
+ "manifest_sha256": {
+  "bridge0": "48844aa0e344c2fe6bd969a741039433af4fd3572bcb8e946310ff68af144b13",
+  "bridges": "151cd4cd44479484f95692ee3ad79472709747c5f2dba29a6bff58c458ff31ce",
+  "measure": "485e39e8e8322b110ffaca371a3f7933052069b22d103c8e1549dd54e74f039d",
+  "posthoc": "64fba8fd103e28a5b0659f8e116c8fbf3ec16a79411a5f437b9760bece28b81f",
+  "convert_TGFB": "aec3dd9e191fe4c9169d6774841dca19e3e9935290293d748852bfe0f47d4a16",
+  "convert_INS": "ca84e0b6004bbd5ce728a89c603a2105f05d71f2be8337e861fe9fa70bc1e1ae",
+  "convert_TNFA": "422289d1819a3ee003df7d001d94f01d73fa872e1971b0014843f98d024ffb8f",
+  "convert_IFNB": "01efa7f48bca85dc64978b90db3f3dce7a4fb7227ff22c0589e86394d06a64b3",
+  "convert_IFNG": "6eda4c631e5fb62a813c4381a58e432065d7d852264896054591599f94957fbd"
+ }
+}

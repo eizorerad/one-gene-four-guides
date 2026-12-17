@@ -1,0 +1,13 @@
+analysis_id: guide_transfer_v1
+previous_run: results/runs/20260909T125657Z_panel_v1
+protocol: docs/protocol/guide-transfer-v1.md
+decision: docs/decisions/010-equal-budget-guide-transfer.md
+budget: 60
+reference: 60
+source_guides: [1, 2, 3]
+splits: 20
+repeats: 100
+limits:
+  wall_seconds: 1200
+  numerical_threads: 1
+  max_tracked_file_bytes: 5000000

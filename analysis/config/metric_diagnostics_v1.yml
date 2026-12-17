@@ -1,0 +1,43 @@
+analysis_id: metric_diagnostics_v1
+protocol: docs/protocol/metric-diagnostics-v1.md
+decision: docs/decisions/022-metric-diagnostics.md
+consultation: docs/consultations/010-metric-diagnostics-protocol.md
+seed: 20260908
+seed_tags: {placebo_gate: 9101, placebo_budget: 9102, calibration_halves: 9103, matched_reference: 9104, null_validation: 9105}
+config_version: 3   # Amendments 1 (consultation 010) and 2 of the protocol
+detection_fraction: 0.01
+programme_min_genes: 10
+gate:
+  min_norm_z: 5.0            # CBIO7215 D18a MIN_NORM_Z, unchanged
+  placebos_per_size: 200
+  covariance: calibration cells, ddof 1 (gate); F-hat population covariance, ddof 0 (validation)
+  validation:                     # Amendment 1.3(a): failure stops the column's gate
+    H: {targets: all, sizes: all_guides, draws: 400}
+    A: {targets: [PDHA1], sizes: [min, median, max], draws: 400}
+    C: {targets: [PDHA1], sizes: [min, median, max], draws: 400}
+    D: {targets: [PDHA1], sizes: [min, median, max], draws: 200}
+    depth: {targets: [PDHA1], sizes: [min, median, max], draws: 400}
+    se_multiple: 4.0              # Amendment 2: tolerances in Monte Carlo SE units with floors
+    pooled_variance_floor: 0.10   # |variance ratio - 1| <= max(0.10, 4 SE)
+    per_size_sd_floor: 0.20       # |SD ratio - 1| <= max(0.20, 4 SE), every size
+  conditional_placebo_check_se: 4.0   # Amendment 1.3(b): failure withdraws z_emp only
+budget_placebo:
+  rounds: 100
+  designs:
+    observed_part1: {construction: 120, reference: 60}
+    observed_model: {construction: 60, reference: 60}
+    shared_reference: {construction: 120, reference: 60}
+    model_zero: {construction: 60, reference: 60}
+  tolerance: {abs_mean_z: 0.10, max_fraction_above_1645: 0.07}   # 'no departure detected' / 'departure flagged'
+sn_relation_min_r: 0.95
+claim_minimum: {row6: 9, row12: 4}
+named: {row8: [PDHA1, CTBP1], row10: [CTBP1, PDHA1], row9: [RPL29]}
+bridges:
+  H_run: results/runs/20261017T144849Z_alt_representation_v1_H
+  depth_run: results/runs/20261017T180412Z_depth_adjusted_transfer_v1
+  signal_noise: results/runs/20260930T172437Z_two_for_all_part1/signal_noise.csv
+  part3_matrix: results/runs/20261017T184810Z_two_for_all_part3
+model_placements: [frozen, matched_reference, split_calibration, no_offset]   # matched_reference is primary
+precision_gap: 0.015
+undefined: unavailable   # an undefined r, verdict or summary is 'unavailable', never a loss
+workers: 4

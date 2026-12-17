@@ -1,0 +1,316 @@
+{
+ "name": "tabS_genes",
+ "kind": "table",
+ "what": "The 16 target genes, one row each: cells per guide, knockdown of the weakest and the strongest guide, whether the guides differ, moved genes per guide, the two distances, and whether a CTCF peak lies near the gene start.",
+ "notebook": "tabS_genes.ipynb",
+ "cell_id": "cell-07",
+ "output_index": 0,
+ "file": "source/tables/tabS_genes.csv",
+ "sha256": "123ed5a42f50a86042726aecc507e9002bbb92446e764785dd4fe31f16569dd7",
+ "rows": 16,
+ "columns": [
+  "Gene",
+  "Fewest",
+  "Most",
+  "Knockdown",
+  "Differ",
+  "Moved genes, g1 to g4",
+  "Distance",
+  "CTCF"
+ ],
+ "inputs": [
+  {
+   "file": "guide_table.csv",
+   "sha256": "cf1d977f933a3d4eb751b11441583246daebad85bb1f8768bd1bc4b5c8387f87",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "cells",
+    "kd"
+   ]
+  },
+  {
+   "file": "heterogeneity.csv",
+   "sha256": "b75e57e88e120bea491dd9ee52702798cf99e00bce5501d60ad590b0fa317cfe",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "min_kd",
+    "max_kd",
+    "heterogeneous"
+   ]
+  },
+  {
+   "file": "knockdown_verdicts.csv",
+   "sha256": "a5a93cfb5f1ba3a8e01a2e4e5d398c999bcc1fd4f0c650c7c6e80c49a01aa05c",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "verdict"
+   ]
+  },
+  {
+   "file": "moved_genes_gene_patterns.csv",
+   "sha256": "90f8d768acc7e059f8a86aa6978c1df11095ec6a3baab2886ce7cbd342bb6689",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "N",
+    "genes g1",
+    "genes g2",
+    "genes g3",
+    "genes g4",
+    "genes controls",
+    "pattern"
+   ]
+  },
+  {
+   "file": "moved_genes_cells_per_guide.csv",
+   "sha256": "a1a065b15850dd3f4e0164c30176787464b89a582fa2d3744e117806af7c0c2d",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "N"
+   ]
+  },
+  {
+   "file": "panel_N120.csv",
+   "sha256": "2a7cd8b31199dab83638d2012af2b53bb2c4a8f4f3f2b0742ce65641529a5483",
+   "rows": 16,
+   "columns_used": [
+    "target",
+    "same",
+    "other"
+   ]
+  },
+  {
+   "file": "ctcf_near_tss.csv",
+   "sha256": "ed74f35ed031f67fd511f8b2990c25f4f8bbcce5b035269d924aa510b9728966",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "peak_in_window",
+    "guides_under_a_peak"
+   ]
+  },
+  {
+   "file": "ctcf_gene_overview.csv",
+   "sha256": "1e26df02f6be6c9711015affb0b325ded40195653a275ebbfbd19199a3daa188",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "peaks in map window",
+    "guides with spacer in a peak"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "genes",
+   "value": "16",
+   "where": "heterogeneity.csv: rows"
+  },
+  {
+   "key": "cells_fewest_by_gene",
+   "value": "COTL1 795; CTBP1 382; EPB41L2 967; ETHE1 1,035; GNG5 1,340; IFT25 218; MGAT4B 513; MPG 760; NDUFV2 262; PDHA1 338; RPL29 607; SH3KBP1 1,273; SPAG7 1,216; STK24 258; TMED4 1,368; TMSB10 1,241",
+   "where": "guide_table.csv: cells, smallest of the four guides; equal to N of moved_genes_cells_per_guide.csv (two tables)"
+  },
+  {
+   "key": "cells_most_by_gene",
+   "value": "COTL1 1,716; CTBP1 1,162; EPB41L2 2,117; ETHE1 1,566; GNG5 2,059; IFT25 1,267; MGAT4B 1,422; MPG 2,534; NDUFV2 409; PDHA1 1,202; RPL29 701; SH3KBP1 1,763; SPAG7 1,453; STK24 1,675; TMED4 1,895; TMSB10 2,184",
+   "where": "guide_table.csv: cells, largest of the four guides; equal to moved_genes_cells_per_guide.csv (two tables)"
+  },
+  {
+   "key": "guides_with_the_same_cells_in_two_tables",
+   "value": "64",
+   "where": "guide_table.csv: cells; moved_genes_cells_per_guide.csv: g1 to g4 (two tables)"
+  },
+  {
+   "key": "genes_where_equal_n_is_the_fewest_cells",
+   "value": "16",
+   "where": "moved_genes_gene_patterns.csv: N; equal to the smallest of the four values of cells in guide_table.csv (two tables)"
+  },
+  {
+   "key": "cells_fewest_of_all",
+   "value": "218",
+   "where": "guide_table.csv: cells, smallest value"
+  },
+  {
+   "key": "cells_fewest_of_all_guide",
+   "value": "IFT25 g2",
+   "where": "guide_table.csv: cells, row of the smallest value"
+  },
+  {
+   "key": "cells_most_of_all",
+   "value": "2,534",
+   "where": "guide_table.csv: cells, largest value"
+  },
+  {
+   "key": "cells_most_of_all_guide",
+   "value": "MPG g3",
+   "where": "guide_table.csv: cells, row of the largest value"
+  },
+  {
+   "key": "knockdown_weakest_by_gene",
+   "value": "COTL1 -0.43; CTBP1 -2.73; EPB41L2 -2.81; ETHE1 -3.10; GNG5 -0.58; IFT25 -1.09; MGAT4B -1.90; MPG -1.81; NDUFV2 -2.12; PDHA1 -2.10; RPL29 -2.79; SH3KBP1 -1.59; SPAG7 -2.74; STK24 -3.45; TMED4 -2.49; TMSB10 -2.03",
+   "where": "guide_table.csv: kd, largest of the four guides; equal to max_kd of heterogeneity.csv (two tables)"
+  },
+  {
+   "key": "knockdown_strongest_by_gene",
+   "value": "COTL1 -3.65; CTBP1 -3.09; EPB41L2 -3.84; ETHE1 -4.34; GNG5 -1.43; IFT25 -4.03; MGAT4B -3.37; MPG -4.55; NDUFV2 -3.56; PDHA1 -3.60; RPL29 -4.62; SH3KBP1 -3.41; SPAG7 -5.48; STK24 -4.28; TMED4 -3.69; TMSB10 -3.77",
+   "where": "guide_table.csv: kd, smallest of the four guides; equal to min_kd of heterogeneity.csv (two tables)"
+  },
+  {
+   "key": "genes_guides_differ",
+   "value": "9",
+   "where": "heterogeneity.csv: column heterogeneous, true"
+  },
+  {
+   "key": "genes_not_resolved",
+   "value": "7",
+   "where": "heterogeneity.csv: column heterogeneous, false"
+  },
+  {
+   "key": "genes_not_resolved_by_verdict",
+   "value": "7",
+   "where": "knockdown_verdicts.csv: verdict \"not resolvable\" or \"suggestive\"; the same 7 genes (two tables)"
+  },
+  {
+   "key": "moved_pattern_one_guide",
+   "value": "4",
+   "where": "moved_genes_gene_patterns.csv: pattern \"one guide\""
+  },
+  {
+   "key": "moved_pattern_one_guide_names",
+   "value": "COTL1 g2, IFT25 g2, SH3KBP1 g3, STK24 g2",
+   "where": "moved_genes_gene_patterns.csv: pattern \"one guide (gN)\""
+  },
+  {
+   "key": "moved_pattern_several_guides",
+   "value": "5",
+   "where": "moved_genes_gene_patterns.csv: pattern \"several guides\""
+  },
+  {
+   "key": "moved_pattern_quiet",
+   "value": "7",
+   "where": "moved_genes_gene_patterns.csv: pattern \"quiet\""
+  },
+  {
+   "key": "moved_cotl1_g2",
+   "value": "53",
+   "where": "moved_genes_gene_patterns.csv: genes g2, row COTL1"
+  },
+  {
+   "key": "moved_ift25_g2",
+   "value": "56",
+   "where": "moved_genes_gene_patterns.csv: genes g2, row IFT25"
+  },
+  {
+   "key": "moved_sh3kbp1_g3",
+   "value": "116",
+   "where": "moved_genes_gene_patterns.csv: genes g3, row SH3KBP1"
+  },
+  {
+   "key": "moved_stk24_g2",
+   "value": "513",
+   "where": "moved_genes_gene_patterns.csv: genes g2, row STK24"
+  },
+  {
+   "key": "moved_smallest_of_the_four_guides_alone",
+   "value": "53",
+   "where": "moved_genes_gene_patterns.csv: smallest count of the guide named by the pattern \"one guide\""
+  },
+  {
+   "key": "moved_largest_partner_in_those_four_genes",
+   "value": "5",
+   "where": "moved_genes_gene_patterns.csv: largest count of the three other guides in the 4 genes with the pattern \"one guide\""
+  },
+  {
+   "key": "moved_largest_of_all",
+   "value": "1,101",
+   "where": "moved_genes_gene_patterns.csv: largest value of genes g1 to genes g4 (CTBP1 g4)"
+  },
+  {
+   "key": "moved_by_control_guides_largest",
+   "value": "0",
+   "where": "moved_genes_gene_patterns.csv: genes controls, largest of the 16 rows"
+  },
+  {
+   "key": "targets_same_above_0.75",
+   "value": "12",
+   "where": "panel_N120.csv: same above 0.75"
+  },
+  {
+   "key": "targets_same_below_0.75",
+   "value": "CTBP1, NDUFV2, PDHA1, RPL29",
+   "where": "panel_N120.csv: same below 0.75"
+  },
+  {
+   "key": "distance_same_mpg",
+   "value": "0.754",
+   "where": "panel_N120.csv: same, row MPG"
+  },
+  {
+   "key": "distance_same_ctbp1",
+   "value": "0.279",
+   "where": "panel_N120.csv: same, row CTBP1"
+  },
+  {
+   "key": "distance_other_pdha1",
+   "value": "0.587",
+   "where": "panel_N120.csv: other, row PDHA1"
+  },
+  {
+   "key": "distance_same_smallest",
+   "value": "0.279",
+   "where": "panel_N120.csv: same, smallest value"
+  },
+  {
+   "key": "distance_same_largest",
+   "value": "0.990",
+   "where": "panel_N120.csv: same, largest value (TMED4)"
+  },
+  {
+   "key": "distance_other_largest",
+   "value": "1.082",
+   "where": "panel_N120.csv: other, largest value (MPG)"
+  },
+  {
+   "key": "genes_without_ctcf_peak_near_start",
+   "value": "12",
+   "where": "ctcf_near_tss.csv: peak_in_window \"no\""
+  },
+  {
+   "key": "genes_with_ctcf_peak_near_start",
+   "value": "EPB41L2, NDUFV2, RPL29, TMSB10",
+   "where": "ctcf_near_tss.csv: peak_in_window \"yes\""
+  },
+  {
+   "key": "genes_with_ctcf_peak_in_overview",
+   "value": "EPB41L2, NDUFV2, RPL29, TMSB10",
+   "where": "ctcf_gene_overview.csv: peaks in map window above 0; the same 4 genes (two tables)"
+  },
+  {
+   "key": "guides_inside_a_ctcf_peak",
+   "value": "4",
+   "where": "ctcf_near_tss.csv: guides_under_a_peak, sum over the 16 genes"
+  },
+  {
+   "key": "guides_inside_a_ctcf_peak_by_gene",
+   "value": "EPB41L2 4",
+   "where": "ctcf_near_tss.csv: guides_under_a_peak above 0; equal to \"guides with spacer in a peak\" of ctcf_gene_overview.csv (two tables)"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

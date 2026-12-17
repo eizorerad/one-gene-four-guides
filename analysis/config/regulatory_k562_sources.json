@@ -1,0 +1,213 @@
+{
+ "_about": "Public K562 regulatory data used by notebook 01.6 (guide position, chromatin and TSS context). Metadata copied from the ENCODE portal file records on 2026-09-29; scripts/fetch_regulatory_k562.py downloads each file and checks size and md5. All files are GRCh38/hg38, the build of the guide coordinates.",
+ "retrieved": "2026-09-29",
+ "encode_files": [
+  {
+   "accession": "ENCFF414OGC",
+   "kind": "DNase",
+   "experiment": "ENCSR000EOT",
+   "file_format": "bigWig",
+   "output_type": "read-depth normalized signal",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1
+   ],
+   "file_size": 703947460,
+   "md5sum": "ac6a28c1889b241d0f4f9ba28a1e514d",
+   "date_created": "2020-11-18",
+   "url": "https://www.encodeproject.org/files/ENCFF414OGC/@@download/ENCFF414OGC.bigWig",
+   "filename": "ENCFF414OGC.bigWig",
+   "description": "K562 DNase-seq, read-depth normalized signal (UW; experiment ENCSR000EOT)"
+  },
+  {
+   "accession": "ENCFF806YEZ",
+   "kind": "H3K4me3",
+   "experiment": "ENCSR000EWA",
+   "file_format": "bigWig",
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 360994954,
+   "md5sum": "8a5d399d06f43b559b8565bc0799e346",
+   "date_created": "2020-09-29",
+   "url": "https://www.encodeproject.org/files/ENCFF806YEZ/@@download/ENCFF806YEZ.bigWig",
+   "filename": "ENCFF806YEZ.bigWig",
+   "description": "K562 H3K4me3 ChIP-seq, fold change over control (experiment ENCSR000EWA)"
+  },
+  {
+   "accession": "ENCFF849TDM",
+   "kind": "H3K27ac",
+   "experiment": "ENCSR000AKP",
+   "file_format": "bigWig",
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 418074382,
+   "md5sum": "7affbe98b325949b4764609065f61997",
+   "date_created": "2020-09-30",
+   "url": "https://www.encodeproject.org/files/ENCFF849TDM/@@download/ENCFF849TDM.bigWig",
+   "filename": "ENCFF849TDM.bigWig",
+   "description": "K562 H3K27ac ChIP-seq, fold change over control (experiment ENCSR000AKP)"
+  },
+  {
+   "accession": "ENCFF434CDZ",
+   "kind": "RAMPAGE",
+   "experiment": "ENCSR000AER",
+   "file_format": "bigWig",
+   "output_type": "plus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1
+   ],
+   "file_size": 3569054,
+   "md5sum": "706b8e55651cb875095928c986d5275e",
+   "date_created": "2016-02-04",
+   "url": "https://www.encodeproject.org/files/ENCFF434CDZ/@@download/ENCFF434CDZ.bigWig",
+   "filename": "ENCFF434CDZ.bigWig",
+   "description": "K562 RAMPAGE, plus strand signal of all reads, replicate 1 (experiment ENCSR000AER)"
+  },
+  {
+   "accession": "ENCFF211HCL",
+   "kind": "RAMPAGE",
+   "experiment": "ENCSR000AER",
+   "file_format": "bigWig",
+   "output_type": "minus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1
+   ],
+   "file_size": 3549891,
+   "md5sum": "f81f3caf6c3827f199f70af35a34eacf",
+   "date_created": "2016-02-04",
+   "url": "https://www.encodeproject.org/files/ENCFF211HCL/@@download/ENCFF211HCL.bigWig",
+   "filename": "ENCFF211HCL.bigWig",
+   "description": "K562 RAMPAGE, minus strand signal of all reads, replicate 1 (experiment ENCSR000AER)"
+  },
+  {
+   "accession": "ENCFF058ICP",
+   "kind": "RAMPAGE",
+   "experiment": "ENCSR000AER",
+   "file_format": "bigWig",
+   "output_type": "plus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    2
+   ],
+   "file_size": 3148816,
+   "md5sum": "22c4631eebe382c14d353b8ddec16157",
+   "date_created": "2016-02-04",
+   "url": "https://www.encodeproject.org/files/ENCFF058ICP/@@download/ENCFF058ICP.bigWig",
+   "filename": "ENCFF058ICP.bigWig",
+   "description": "K562 RAMPAGE, plus strand signal of all reads, replicate 2 (experiment ENCSR000AER)"
+  },
+  {
+   "accession": "ENCFF669JOT",
+   "kind": "RAMPAGE",
+   "experiment": "ENCSR000AER",
+   "file_format": "bigWig",
+   "output_type": "minus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    2
+   ],
+   "file_size": 3133591,
+   "md5sum": "645ab879b3b32733ba8fed9970422d6e",
+   "date_created": "2016-02-04",
+   "url": "https://www.encodeproject.org/files/ENCFF669JOT/@@download/ENCFF669JOT.bigWig",
+   "filename": "ENCFF669JOT.bigWig",
+   "description": "K562 RAMPAGE, minus strand signal of all reads, replicate 2 (experiment ENCSR000AER)"
+  },
+  {
+   "accession": "ENCFF984SIR",
+   "kind": "CAGE",
+   "experiment": "ENCSR000CJN",
+   "file_format": "bigWig",
+   "output_type": "plus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1
+   ],
+   "file_size": 7609795,
+   "md5sum": "d6c0821990751f940ce3c3c2c8d1c9e0",
+   "date_created": "2016-08-04",
+   "url": "https://www.encodeproject.org/files/ENCFF984SIR/@@download/ENCFF984SIR.bigWig",
+   "filename": "ENCFF984SIR.bigWig",
+   "description": "K562 CAGE, plus strand signal of all reads, replicate 1 (experiment ENCSR000CJN)"
+  },
+  {
+   "accession": "ENCFF034IZI",
+   "kind": "CAGE",
+   "experiment": "ENCSR000CJN",
+   "file_format": "bigWig",
+   "output_type": "minus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1
+   ],
+   "file_size": 7485426,
+   "md5sum": "750d72831bbd04189860f2b69f894648",
+   "date_created": "2016-08-04",
+   "url": "https://www.encodeproject.org/files/ENCFF034IZI/@@download/ENCFF034IZI.bigWig",
+   "filename": "ENCFF034IZI.bigWig",
+   "description": "K562 CAGE, minus strand signal of all reads, replicate 1 (experiment ENCSR000CJN)"
+  },
+  {
+   "accession": "ENCFF213LMH",
+   "kind": "CAGE",
+   "experiment": "ENCSR000CJN",
+   "file_format": "bigWig",
+   "output_type": "plus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    2
+   ],
+   "file_size": 7435895,
+   "md5sum": "ef9598d7dcb89a3a164d17c193c9ef31",
+   "date_created": "2016-08-04",
+   "url": "https://www.encodeproject.org/files/ENCFF213LMH/@@download/ENCFF213LMH.bigWig",
+   "filename": "ENCFF213LMH.bigWig",
+   "description": "K562 CAGE, plus strand signal of all reads, replicate 2 (experiment ENCSR000CJN)"
+  },
+  {
+   "accession": "ENCFF602FWY",
+   "kind": "CAGE",
+   "experiment": "ENCSR000CJN",
+   "file_format": "bigWig",
+   "output_type": "minus strand signal of all reads",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    2
+   ],
+   "file_size": 7332237,
+   "md5sum": "87fee1360df00714add8de5a36f26d9e",
+   "date_created": "2016-08-04",
+   "url": "https://www.encodeproject.org/files/ENCFF602FWY/@@download/ENCFF602FWY.bigWig",
+   "filename": "ENCFF602FWY.bigWig",
+   "description": "K562 CAGE, minus strand signal of all reads, replicate 2 (experiment ENCSR000CJN)"
+  }
+ ],
+ "ucsc_files": [
+  {
+   "name": "encodeCcreK562.bb",
+   "kind": "cCRE K562",
+   "url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/encode4/ccre/coreCollection/ENCFF414OGC_ENCFF806YEZ_ENCFF849TDM_ENCFF736UDR.bb",
+   "file_size": 93066846,
+   "last_modified": "Thu, 04 Dec 2025 16:57:12 GMT",
+   "description": "ENCODE4 candidate cis-regulatory elements classified in K562 from DNase ENCFF414OGC, H3K4me3 ENCFF806YEZ, H3K27ac ENCFF849TDM and CTCF ENCFF736UDR (UCSC 'K562: (1) cCREs'); per-element K562 Z-scores"
+  },
+  {
+   "name": "encodeCcreRegistry.bb",
+   "kind": "cCRE registry",
+   "url": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/encode4/ccre/encodeCcreRegistry.bb",
+   "file_size": 93928928,
+   "last_modified": "Mon, 17 Nov 2025 16:16:22 GMT",
+   "description": "ENCODE4 registry of cCREs across all biosamples (UCSC 'ENCODE4 cCREs'); per-element maximum Z-scores over biosamples"
+  }
+ ]
+}

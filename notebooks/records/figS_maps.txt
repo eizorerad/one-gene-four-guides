@@ -1,0 +1,37 @@
+(a)
+Interferon gamma response, g2 +0.160
+COTL1
+1
+10
+20
+30
+40
+50
+g1 (1,148 cells)
+g2 (735 cells)
+g3 (1,656 cells)
+g4 (1,486 cells)
+control SD
+$-$0.16
+0
++0.16
+(b)
+Heme metabolism, g3 +0.434, g4 $-$0.086
+cholesterol homeostasis
+PDHA1
+Hallmark programmes in alphabetical order
+1
+10
+20
+30
+40
+50
+g1
+g2
+g3
+g4
+control SD
+$-$0.60
+0
++0.60
+A dash marks a negative shift. A frame in (a) marks shifts above the 95th percentile in magnitude.

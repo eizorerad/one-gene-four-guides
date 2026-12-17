@@ -1,0 +1,6 @@
+{
+  "**Saved tables:** ": "**Сохранённые таблицы:** ",
+  "In this panel every GC correlation interval crosses zero, including the within-gene analysis. A strong positive GC association is not established here.": "В этой панели все интервалы корреляции GC пересекают ноль, в том числе внутри генов. Сильная положительная связь с GC здесь не установлена.",
+  "COTL1 g2 lies inside its own composition-null range for both shuffles, PAMs and scopes. Its observed burden does not establish an unusual sequence order beyond composition.": "Число мест COTL1 g2 находится внутри собственной нулевой модели состава при обоих способах перестановки, PAM и областях поиска. Необычный порядок оснований сверх эффекта состава не установлен.",
+  "Most of COTL1 g2's measured decreases and increases have no promoter site in either searched PAM class. Sequence matches therefore leave most of this response unexplained.": "У большинства измеренных снижений и повышений COTL1 g2 нет промоторного места ни одного из исследованных классов PAM. Поиск последовательностей оставляет большую часть ответа без объяснения."
+}

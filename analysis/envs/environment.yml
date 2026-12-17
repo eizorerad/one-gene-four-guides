@@ -1,0 +1,23 @@
+name: ogfg
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - pyarrow
+  - anndata
+  - matplotlib
+  - pyyaml
+  - jupyterlab
+  - nbconvert
+  - ipykernel
+  - pytest
+  - h5py
+  - r-base=4.4
+  - r-seuratobject
+  - r-seurat
+  - r-matrix
+  - r-data.table

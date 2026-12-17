@@ -1,0 +1,20 @@
+{
+  "analysis": "notebook10_tf_motif_context",
+  "exploratory": true,
+  "decision": "docs/decisions/017-notebook10-tf-motifs.md",
+  "guide_run": "results/runs/20260929T183041Z_cohort_guide_coordinates_v1",
+  "context_run": "results/runs/20260929T215332Z_notebook01_6",
+  "private_effect_run": "results/runs/20260927T202534Z_notebook01_5",
+  "seed": 20260930,
+  "motif_databases_required": ["JASPAR", "HOCOMOCO"],
+  "genome": "hg38",
+  "scan_flank_bp": 100,
+  "background_tss_halfwidth_bp": 1000,
+  "candidate_p_threshold": 0.0001,
+  "sensitivity_p_threshold": 0.00001,
+  "overlap_intervals": ["spacer20", "spacer_and_pam23"],
+  "case_genes_post_hoc": ["CTBP1", "PDHA1", "COTL1"],
+  "equal_cell_budget": 120,
+  "equal_cell_repeats": 200,
+  "two_for_all_integration": "deferred_by_owner"
+}

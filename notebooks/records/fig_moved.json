@@ -1,0 +1,212 @@
+{
+ "name": "fig_moved",
+ "kind": "figure",
+ "what": "Number of other genes that each of the 64 guides moves, at equal cell numbers within a gene, with control cells against control cells as the last row; 16 genes in three groups.",
+ "notebook": "fig_moved.ipynb",
+ "cell_id": "cell-06",
+ "output_index": 0,
+ "file": "source/figures/fig_moved.png",
+ "sha256": "a81263c2ec48244f3b69ce5e670eb2fa2b87760b43c8245eb2e7c4aa13d2509c",
+ "pixels": [
+  1890,
+  520
+ ],
+ "mm": [
+  160,
+  44
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0
+ ],
+ "text_objects": 121,
+ "inputs": [
+  {
+   "file": "moved_genes_gene_patterns.csv",
+   "sha256": "90f8d768acc7e059f8a86aa6978c1df11095ec6a3baab2886ce7cbd342bb6689",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "N",
+    "genes g1",
+    "genes g2",
+    "genes g3",
+    "genes g4",
+    "genes controls",
+    "pattern"
+   ]
+  },
+  {
+   "file": "moved_genes_cells_per_guide.csv",
+   "sha256": "a1a065b15850dd3f4e0164c30176787464b89a582fa2d3744e117806af7c0c2d",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "g1",
+    "g2",
+    "g3",
+    "g4",
+    "N"
+   ]
+  },
+  {
+   "file": "moved_genes_panel_summary.csv",
+   "sha256": "37f201b3dbf419a22d0797dd96adc978d33a6a7eeb05283d9cfa6a07705700ba",
+   "rows": 80,
+   "columns_used": [
+    "gene",
+    "panel",
+    "N",
+    "down",
+    "up",
+    "hits"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "genes",
+   "value": "16",
+   "where": "moved_genes_gene_patterns.csv: rows"
+  },
+  {
+   "key": "genes_one_guide_apart",
+   "value": "4",
+   "where": "moved_genes_gene_patterns.csv: pattern \"one guide\""
+  },
+  {
+   "key": "one_guide_apart_which",
+   "value": "COTL1 g2, IFT25 g2, SH3KBP1 g3, STK24 g2",
+   "where": "moved_genes_gene_patterns.csv: pattern \"one guide\", the guide with the largest count"
+  },
+  {
+   "key": "named_guide_is_the_leading_guide",
+   "value": "4",
+   "where": "moved_genes_gene_patterns.csv: the guide named in the pattern against the largest count"
+  },
+  {
+   "key": "genes_several_guides",
+   "value": "5",
+   "where": "moved_genes_gene_patterns.csv: pattern \"several guides\""
+  },
+  {
+   "key": "genes_quiet",
+   "value": "7",
+   "where": "moved_genes_gene_patterns.csv: pattern \"quiet\""
+  },
+  {
+   "key": "pattern_follows_rule",
+   "value": "16",
+   "where": "moved_genes_gene_patterns.csv: saved pattern against the rule (quiet below 20; one guide at least 5 x (next + 1))"
+  },
+  {
+   "key": "pattern_rule_quiet_below",
+   "value": "20",
+   "where": "the descriptive rule of the pattern column"
+  },
+  {
+   "key": "pattern_rule_lead_fold",
+   "value": "5",
+   "where": "the descriptive rule of the pattern column"
+  },
+  {
+   "key": "moved_COTL1_g2",
+   "value": "53",
+   "where": "moved_genes_gene_patterns.csv: genes g2, row COTL1"
+  },
+  {
+   "key": "moved_IFT25_g2",
+   "value": "56",
+   "where": "moved_genes_gene_patterns.csv: genes g2, row IFT25"
+  },
+  {
+   "key": "moved_SH3KBP1_g3",
+   "value": "116",
+   "where": "moved_genes_gene_patterns.csv: genes g3, row SH3KBP1"
+  },
+  {
+   "key": "moved_STK24_g2",
+   "value": "513",
+   "where": "moved_genes_gene_patterns.csv: genes g2, row STK24"
+  },
+  {
+   "key": "apart_guide_moves_at_least",
+   "value": "53",
+   "where": "moved_genes_gene_patterns.csv: smallest count of the four guides that stand apart"
+  },
+  {
+   "key": "partners_move_at_most",
+   "value": "5",
+   "where": "moved_genes_gene_patterns.csv: largest count of the other three guides in the four genes"
+  },
+  {
+   "key": "quiet_genes_largest_count",
+   "value": "16",
+   "where": "moved_genes_gene_patterns.csv: largest count in the quiet genes"
+  },
+  {
+   "key": "several_guides_smallest_count",
+   "value": "25",
+   "where": "moved_genes_gene_patterns.csv: smallest count in the genes with several guides"
+  },
+  {
+   "key": "largest_count",
+   "value": "1,101",
+   "where": "moved_genes_gene_patterns.csv: largest count (CTBP1 g4)"
+  },
+  {
+   "key": "controls_moved_all_genes",
+   "value": "0",
+   "where": "moved_genes_gene_patterns.csv: genes controls, sum over the 16 genes"
+  },
+  {
+   "key": "counts_equal_to_panel_summary",
+   "value": "80",
+   "where": "moved_genes_panel_summary.csv: hits, against the 64 guide counts and the 16 control counts"
+  },
+  {
+   "key": "hits_are_down_plus_up",
+   "value": "80",
+   "where": "moved_genes_panel_summary.csv: down + up = hits"
+  },
+  {
+   "key": "genes_with_equal_cells",
+   "value": "16",
+   "where": "moved_genes_cells_per_guide.csv: N equal to the smallest of g1 to g4 and to N of moved_genes_gene_patterns.csv"
+  },
+  {
+   "key": "panels_with_equal_cells",
+   "value": "80",
+   "where": "moved_genes_panel_summary.csv: N equal to N of the gene"
+  },
+  {
+   "key": "cells_fewest",
+   "value": "218",
+   "where": "moved_genes_gene_patterns.csv: N, smallest (IFT25)"
+  },
+  {
+   "key": "cells_most",
+   "value": "1,368",
+   "where": "moved_genes_gene_patterns.csv: N, largest (TMED4)"
+  },
+  {
+   "key": "cells_COTL1",
+   "value": "795",
+   "where": "moved_genes_gene_patterns.csv: N, row COTL1"
+  },
+  {
+   "key": "apart_guide_has_fewest_cells",
+   "value": "3",
+   "where": "moved_genes_cells_per_guide.csv: of the four guides that stand apart, those with the fewest cells of their gene"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

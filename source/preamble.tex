@@ -1,0 +1,28 @@
+\usepackage[a4paper,left=26mm,right=26mm,top=22mm,bottom=24mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,microtype,caption}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Leonid Klarov and Niranjani Adikessavane},
+  pdfsubject={CBIO7102, Molecular Biology and Omics for Machine Learning},
+  pdfkeywords={CRISPRi, Perturb-seq, guide RNA, K562, perturbation prediction}}
+\captionsetup{hypcap=false,font=small,labelfont=bf,labelsep=period,skip=5pt}
+\captionsetup[table]{position=top}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0.21em plus 0.04em}
+\setlength{\emergencystretch}{1.4em}
+\setlength{\intextsep}{10pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\linespread{1.055}\raggedbottom
+\pagestyle{plain}
+\newcommand{\gene}[1]{\textit{#1}}
+\newcommand{\same}{D_{\mathrm{same}}}
+\newcommand{\other}{D_{\mathrm{other}}}
+\newcommand{\panelplot}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}
+  \centering\includegraphics[width=\linewidth]{figures/#1}
+  \captionof{figure}{#2}
+  \end{minipage}\par\medskip}
+\newcommand{\zlink}[1]{\href{https://doi.org/10.5281/zenodo.#1}{Zenodo #1}}
+\newcommand{\authors}{Leonid Klarov\qquad Niranjani Adikessavane}
+\makeatletter
+\newcommand{\tablerows}[1]{\@@input #1.tex }
+\makeatother

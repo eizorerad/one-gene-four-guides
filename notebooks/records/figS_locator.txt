@@ -1,0 +1,50 @@
+guides: knockdown
+(log2) and position
+regulatory
+elements
+DNA methylation
+(WGBS), %
+CTCF
+(five experiments)
+histone mark
+H3K27ac
+histone mark
+H3K4me3
+open DNA
+(DNase)
+g1
+g2
+g3
+g4
+guide footprints
+g1
+knockdown $-$0.43, position +17 bp
+g2
+knockdown $-$3.18, position +91 bp
+g3
+knockdown $-$2.70, position +69 bp
+g4
+knockdown $-$3.65, position +220 bp
+position against the gene start (bp)
+$-$300
+$-$200
+$-$100
+0
+100
+200
+300
+400
+promoter
+proximal enhancer
+one dot per covered CpG site
+0
+100
+no called CTCF peak in this window
+0
+4
+0
+15
+0
+100
+0
+20

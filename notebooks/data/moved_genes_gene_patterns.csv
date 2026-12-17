@@ -1,0 +1,17 @@
+gene,N,genes g1,genes g2,genes g3,genes g4,genes controls,pattern
+COTL1,795,0,53,4,2,0,one guide (g2)
+CTBP1,382,458,419,560,1101,0,several guides
+EPB41L2,967,0,1,0,0,0,quiet
+ETHE1,1035,4,1,1,0,0,quiet
+GNG5,1340,2,0,0,1,0,quiet
+IFT25,218,1,56,2,3,0,one guide (g2)
+MGAT4B,513,6,2,5,15,0,quiet
+MPG,760,3,0,1,1,0,quiet
+NDUFV2,262,81,50,52,80,0,several guides
+PDHA1,338,235,44,149,25,0,several guides
+RPL29,607,86,44,59,61,0,several guides
+SH3KBP1,1273,5,2,116,1,0,one guide (g3)
+SPAG7,1216,103,129,145,146,0,several guides
+STK24,258,5,513,0,3,0,one guide (g2)
+TMED4,1368,4,4,2,16,0,quiet
+TMSB10,1241,8,2,0,1,0,quiet

@@ -1,0 +1,26 @@
+index,row,tier,panels,rejections,rate,ci_low,ci_high,status
+0,clean_mixed,1,2000,110,0.0550,0.0454,0.0659,passes
+1,clean_mild,1,2000,103,0.0515,0.0422,0.0621,passes
+2,clean_unequal,1,2000,108,0.0540,0.0445,0.0648,passes
+3,clean_intermediate,1,2000,102,0.0510,0.0418,0.0616,passes
+4,clean_mixed_scale0.05,1,2000,86,0.0430,0.0345,0.0528,passes
+5,clean_mixed_scale0.30,1,2000,102,0.0510,0.0418,0.0616,passes
+6,offset_0.4_mild,2,2000,104,0.0520,0.0427,0.0627,passes
+7,offset_0.8_mild,2,2000,135,0.0675,0.0569,0.0794,exceeds nominal
+8,offset_0.4_intermediate,2,2000,102,0.0510,0.0418,0.0616,passes
+9,offset_0.4_mixed,2,2000,107,0.0535,0.0440,0.0643,passes
+10,offset_0.25_plus_onehot_0.4_mild,2,2000,135,0.0675,0.0569,0.0794,exceeds nominal
+11,sparse_offset_1.5_in_10pct_mild,2,2000,139,0.0695,0.0587,0.0815,exceeds nominal
+12,onehot_0.5_mixed,2,2000,94,0.0470,0.0381,0.0572,passes
+13,onehot_0.5_mild,2,2000,114,0.0570,0.0472,0.0681,passes
+14,onehot_1.0_mixed,2,2000,139,0.0695,0.0587,0.0815,exceeds nominal
+15,gauss_zero_mean_0.4_mixed,2,2000,91,0.0455,0.0368,0.0556,passes
+16,gauss_zero_mean_0.8_mixed,2,2000,96,0.0480,0.0391,0.0583,passes
+17,weak_axis_0.05,2,2000,259,0.1295,0.1151,0.1450,exceeds nominal
+18,one_axis_0.10,2,2000,114,0.0570,0.0472,0.0681,passes
+19,three_axes_0.25,2,2000,98,0.0490,0.0400,0.0594,passes
+20,recurrent_direction_mixed,1,2000,45,0.0225,0.0165,0.0300,passes
+21,recurrent_direction_equal,1,2000,38,0.0190,0.0135,0.0260,passes
+22,recurrent_direction_varying_cv0.3,1,2000,32,0.0160,0.0110,0.0225,passes
+23,t5_cells_clean_mixed,1,2000,90,0.0450,0.0363,0.0550,passes
+24,t5_cells_recurrent_direction_mixed,1,2000,30,0.0150,0.0101,0.0213,passes

@@ -1,0 +1,22 @@
+{
+ "protocol": "docs/protocol/timecourse-replication-v1.md",
+ "runs": {
+  "audit": "results/runs/20261017T175640Z_timecourse_audit_v1",
+  "K562_Day14_CRISPRi": "results/runs/20261017T175646Z_timecourse_K562_Day14_CRISPRi",
+  "K562_Day14_mock_mixed": "results/runs/20261017T175811Z_timecourse_K562_Day14_mock_mixed",
+  "K562_Day7": "results/runs/20261017T180043Z_timecourse_K562_Day7",
+  "K562_Day10": "results/runs/20261017T180155Z_timecourse_K562_Day10",
+  "A549_Day7": "results/runs/20261017T180329Z_timecourse_A549_Day7",
+  "K562_Day4": "results/runs/20261017T180543Z_timecourse_K562_Day4"
+ },
+ "manifest_sha256": {
+  "audit": "cb60feac8a9006e08b66cfc02a0f378754b4fcf6fa0d6d98941fc70e17c40117",
+  "K562_Day14_CRISPRi": "a5afd695be0ba965823ab8317d07a7a692400ffaaddae31c5f568e17150924a3",
+  "K562_Day14_mock_mixed": "e479ae8f33049c54b98700a5c5d4890c4c6d768e6d859cf1bd34b196f1155fa9",
+  "K562_Day7": "186eff564e0e18e6b0ebfeeeb410c8bdf2ae1a61f455fdb17076645aa266dfe2",
+  "K562_Day10": "026c737ac49ab7bbd4d162e8cdf7cf5ddbe4b584b15fe694371a0fcfe42a3955",
+  "A549_Day7": "c05b9dbdef7ef7dd2947cdda980df8f35149407e110d7a6764b4bd88469dc0df",
+  "K562_Day4": "a8670d58d6f6a64886d6939951dd388b733ef133da00083ad11148ebfdb6acf1"
+ },
+ "not_done": []
+}

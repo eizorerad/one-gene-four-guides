@@ -1,0 +1,74 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble}
+\hypersetup{pdftitle={One gene, four guides. Supplementary material}}
+\renewcommand\thesection{S\arabic{section}}
+\renewcommand\thetable{S\arabic{table}}
+\renewcommand\thefigure{S\arabic{figure}}
+\renewcommand\thepage{S\arabic{page}}
+\begin{document}
+\begin{center}
+{\Large\bfseries One gene, four guides\par}
+\vspace{4pt}
+{\normalsize Supplementary material\enspace $\cdot$\enspace Leonid Klarov and Niranjani Adikessavane\par}
+\end{center}
+\vspace{-10pt}\section{Guide strength and position}
+\begin{center}
+\captionof{table}{\textbf{All 16 targets in K562 on day 14.} Ranges show cells per guide and $K_g$ from weakest to strongest repression. Asterisks indicate unequal knockdown. Distances compare the same guide, then different guides. Peak indicates nearby CTCF.}
+\label{tab:genes}
+\fontsize{9.5}{11.1}\selectfont
+\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.05}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrl@{}}
+\toprule
+& & &\multicolumn{4}{c}{Significant changes}& &\\
+\cmidrule(lr){4-7}
+Gene & Cells & $K_g$ & g1 & g2 & g3 & g4 & Distances & Peak\\
+\midrule
+\tablerows{tables/panel}
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent Our exploratory rule flagged a guide with at least 20 hits and at least $5(h_2+1)$, where $h_2$ is the second highest count for that target.
+
+\panelplot{fig_position}{\textbf{Guide position and CTCF.} (a) Footprints run from g1 to g4 in each row. Blue bands mark peaks from $-350$ to $+450$ bp. Only the \gene{EPB41L2} peak appeared in multiple experiments. (b) Spearman correlations between median $\log_2$ enrichment and $K_g$. The diamond marks the mean and shading spans the central 95\% of shuffled means.}
+
+\noindent{\small\textbf{Table 2 corrections.} We used Holm correction for position, RS3seq score and pairs on the same strand within 3 bp. A separate Holm family covered CTCF at guides and promoters. Benjamini--Hochberg correction covered the eight additional features plus position and score.\par}
+\newpage
+\section{Chromatin and programme responses}
+
+\panelplot{figS_locator}{\textbf{The neighbourhood of \gene{COTL1}.} The four guides span 203 bp. Vertical lines trace their footprints across tracks with separate scales. The bottom row uses all cells per guide, while Figure~3 uses 795. These data cannot establish binding at another promoter.}
+
+\noindent\textbf{How specific was the promoter signal?} For g2, 5 of 23 decreases had promoter matches. \gene{KRIT1} and \gene{ANKIB1} shared a site. Across all 64 guides, 6 of the 8 decreases with one or two mismatches came from \gene{STK24} g2. A few guides can therefore shape the overall pattern.
+
+\panelplot{figS_maps}{\textbf{Response profiles for two targets.} Red indicates higher expression and blue lower expression in control standard deviations. Each panel has its own scale. (a) We reserved 60 cells per guide and compared the remaining cells with size-matched controls. (b) The heme programme in \gene{PDHA1} stood out after inspection.}
+
+\noindent\textbf{Reading the maps.} Columns show the same 50 programmes. For \gene{PDHA1}, g1 and g2 repressed the target more strongly than g3, yet both heme scores were close to zero. RNA scores alone cannot establish a change in heme levels.
+\newpage
+\section{Prediction errors and robustness checks}
+
+\noindent With 60 source cells in both cases, we subtracted the error of one guide from the error of three pooled guides. Each row summarises 20 splits of the same capture.
+
+\begin{center}
+\captionof{table}{\textbf{Change in error after pooling.} Negative changes favour pooling. Wins count splits with lower error after averaging over draws, source choices and held-out guides. The minimum and maximum are observed values. MSE denotes mean squared error.}
+\label{tab:prediction}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Change in cosine distance}&\multicolumn{2}{c}{Change in MSE}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Gene& Minimum & Median & Maximum & Wins & Median & Wins\\
+\midrule
+\tablerows{tables/prediction}
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent\textbf{Why the two metrics differ.} Squared error rewards a more stable average even if profiles disagree in direction. For \gene{STK24}, pooling reduced squared error in every split but improved direction in just seven. An improvement averaged across held-out guides may hide poor predictions for a particular guide.
+
+\subsection*{How we checked the external result}
+For the 151 genes from \href{https://doi.org/10.1038/s41556-025-01622-z}{Jiang et al. (2025)}, we adjusted for control-cell covariance and averaged similarities within each gene before giving all genes equal weight. We shuffled guide labels or flipped signs in 10,000 draws per test and used the larger $p$-value. Holm correction covered response profiles, their magnitudes, target knockdown and similarity across stimuli within cell lines.
+
+We removed the fitted direction for each gene and condition and one shared residual axis. After depth adjustment, 25 of 4,999 simulated values reached the observed residual similarity of 0.00557. Counting the observation gives $p=(25+1)/(4{,}999+1)=0.0052$.
+
+\medskip
+\noindent\textbf{Sensitivity.} With 199 draws per check, omitting any cell line gave $p\leq0.010$, while omitting MCF7 under TNF stimulation gave $p=0.115$. All 11 narrow calibration settings passed. In five of 14 broader settings, the false-positive rate ranged from 6.75\% to 12.95\% at a nominal 5\%. These checks limit how strongly we can interpret the residual similarity.
+\end{document}

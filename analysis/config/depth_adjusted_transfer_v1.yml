@@ -1,0 +1,29 @@
+analysis_id: depth_adjusted_transfer_v1
+protocol: docs/protocol/depth-adjusted-transfer-v1.md
+matrix_rules: docs/protocol/verdict-matrix-v1.md
+decision: docs/decisions/019-depth-adjusted-transfer.md
+seed: 20260908
+detection_fraction: 0.01
+programme_min_genes: 10
+crispri:
+  interim: data/interim/K562_Day14_CRISPRi
+  gmt: data/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt
+part1: {construction: 120, reference: 60, repeats: 100}
+model: {construction: 60, reference: 60, repeats: 100, fit_fraction: 0.4, splits: 20, simulations: 250,
+        scenarios: [fitted, original_norms, zero]}
+modality_config: config/modality_transfer_v1.yml
+adjustment: {covariate: log2 all-gene UMI total, centre: calibration-control mean, fit: OLS with intercept on calibration controls,
+             subtract: slope x centred covariate, rescale: false, modality: separate slope per modality}
+bridge:
+  part1: results/runs/20260909T062126Z_notebook01/panel_overview.csv
+  model: results/runs/20260909T125657Z_panel_v1/comparison.csv
+  transfer: results/runs/20260909T151137Z_guide_transfer_v1/summary.csv
+  decomposition: results/runs/20260909T151137Z_guide_transfer_v1/decomposition.csv
+  modality: results/runs/20260912T134752Z_modality_transfer_v1/summary.csv
+  modality_decomposition: results/runs/20260912T134752Z_modality_transfer_v1/decomposition.csv
+  depth_part1: results/runs/20260927T202534Z_notebook01_5/depth_adjusted_panel.csv
+tolerances: {part1: 1.0e-5, exact: 1.0e-10, independent: 1.0e-4}   # independent: 1.0e-5 until Amendment 1 (consultation 008)
+verdicts: {precision_limited_same: 0.75, envelope_splits: 20, same_gap_abs: 0.015, transfer_splits: 20,
+           agreement_above_own_range: 0, dominant_ratio: 4.0}
+independent_check_targets: [CTBP1, PDHA1]
+workers: 4

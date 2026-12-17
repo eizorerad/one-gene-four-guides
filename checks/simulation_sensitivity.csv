@@ -1,0 +1,5 @@
+left_out,units,p_min,p_max,p_above_005
+gene,151,0.005,0.085,4
+line,6,0.005,0.010,0
+pathway,5,0.005,0.060,1
+stratum,30,0.005,0.115,1

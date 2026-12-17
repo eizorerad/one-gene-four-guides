@@ -1,0 +1,251 @@
+{
+ "name": "figS_locator",
+ "kind": "figure",
+ "what": "Locator panel of COTL1: the footprints of its four guides against open DNA, two histone marks, CTCF, DNA methylation and the regulatory elements around the gene start.",
+ "notebook": "figS_locator.ipynb",
+ "cell_id": "cell-09",
+ "output_index": 0,
+ "file": "source/figures/figS_locator.png",
+ "sha256": "b8d7a7d1910697b923ff3a919f37cb14187a07475a4937c7ed8cfa8e967ae726",
+ "pixels": [
+  1890,
+  1063
+ ],
+ "mm": [
+  160,
+  90
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0
+ ],
+ "text_objects": 43,
+ "inputs": [
+  {
+   "file": "cotl1_locator_lanes.csv",
+   "sha256": "4ccebfc89ce9c92351f0802ee0a26ce200625755e598f054ed09447bc218b0dc",
+   "rows": 1201,
+   "columns_used": [
+    "gene",
+    "offset",
+    "dnase",
+    "h3k4me3",
+    "h3k27ac",
+    "ctcf",
+    "support"
+   ]
+  },
+  {
+   "file": "cotl1_locator_cpg.csv",
+   "sha256": "756c052fb1caa47f145ae877422bb54c4dad6e63c60d74baee309a237b6e7078",
+   "rows": 77,
+   "columns_used": [
+    "gene",
+    "offset",
+    "coverage",
+    "pct"
+   ]
+  },
+  {
+   "file": "cotl1_locator_elements.csv",
+   "sha256": "931f6b0b1573fa962bdef690423017b04970922158e078ba434291b6bc9bf77e",
+   "rows": 4,
+   "columns_used": [
+    "gene",
+    "start_offset",
+    "end_offset",
+    "ccre_class"
+   ]
+  },
+  {
+   "file": "cotl1_locator_ctcf_peaks.csv",
+   "sha256": "c9ada97d40a6d0f3738a3c3738950507594c63b95497ef5a0ec89712b81ca347",
+   "rows": 5,
+   "columns_used": [
+    "gene",
+    "experiment",
+    "start_offset",
+    "end_offset"
+   ]
+  },
+  {
+   "file": "ctcf_guides.csv",
+   "sha256": "356629896e2f3d2c2ddb30031a79b7bb597537df7a0bcb0e47b1ba29626ea9dd",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "offset",
+    "kd",
+    "footprint_from",
+    "footprint_to"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "guides",
+   "value": "4",
+   "where": "ctcf_guides.csv: rows of COTL1, rows"
+  },
+  {
+   "key": "position_g1_bp",
+   "value": "+17",
+   "where": "ctcf_guides.csv: rows of COTL1, offset of g1"
+  },
+  {
+   "key": "position_g2_bp",
+   "value": "+91",
+   "where": "ctcf_guides.csv: rows of COTL1, offset of g2"
+  },
+  {
+   "key": "position_g3_bp",
+   "value": "+69",
+   "where": "ctcf_guides.csv: rows of COTL1, offset of g3"
+  },
+  {
+   "key": "position_g4_bp",
+   "value": "+220",
+   "where": "ctcf_guides.csv: rows of COTL1, offset of g4"
+  },
+  {
+   "key": "knockdown_g1",
+   "value": "-0.43",
+   "where": "ctcf_guides.csv: rows of COTL1, kd of g1"
+  },
+  {
+   "key": "knockdown_g2",
+   "value": "-3.18",
+   "where": "ctcf_guides.csv: rows of COTL1, kd of g2"
+  },
+  {
+   "key": "knockdown_g3",
+   "value": "-2.70",
+   "where": "ctcf_guides.csv: rows of COTL1, kd of g3"
+  },
+  {
+   "key": "knockdown_g4",
+   "value": "-3.65",
+   "where": "ctcf_guides.csv: rows of COTL1, kd of g4"
+  },
+  {
+   "key": "span_bp",
+   "value": "203",
+   "where": "ctcf_guides.csv: rows of COTL1, offset, largest minus smallest"
+  },
+  {
+   "key": "weakest_guide",
+   "value": "g1",
+   "where": "ctcf_guides.csv: rows of COTL1, guide with the kd nearest to 0"
+  },
+  {
+   "key": "strongest_guide",
+   "value": "g4",
+   "where": "ctcf_guides.csv: rows of COTL1, guide with the lowest kd"
+  },
+  {
+   "key": "view_from_bp",
+   "value": "-350",
+   "where": "the part of the saved lanes that is drawn"
+  },
+  {
+   "key": "view_to_bp",
+   "value": "450",
+   "where": "the part of the saved lanes that is drawn"
+  },
+  {
+   "key": "covered_cpg_sites",
+   "value": "77",
+   "where": "cotl1_locator_cpg.csv: rows"
+  },
+  {
+   "key": "cpg_sites_at_0_pct",
+   "value": "63",
+   "where": "cotl1_locator_cpg.csv: pct equal to 0"
+  },
+  {
+   "key": "cpg_highest_pct",
+   "value": "12.25",
+   "where": "cotl1_locator_cpg.csv: pct, highest"
+  },
+  {
+   "key": "cpg_fewest_reads",
+   "value": "11",
+   "where": "cotl1_locator_cpg.csv: coverage, smallest"
+  },
+  {
+   "key": "cpg_first_bp",
+   "value": "-168",
+   "where": "cotl1_locator_cpg.csv: offset, smallest"
+  },
+  {
+   "key": "cpg_last_bp",
+   "value": "+444",
+   "where": "cotl1_locator_cpg.csv: offset, largest"
+  },
+  {
+   "key": "ctcf_peaks_in_view",
+   "value": "0",
+   "where": "cotl1_locator_ctcf_peaks.csv: rows of COTL1"
+  },
+  {
+   "key": "ctcf_peak_support_in_view",
+   "value": "0",
+   "where": "cotl1_locator_lanes.csv: support, largest, -350 to +450 bp"
+  },
+  {
+   "key": "ctcf_highest",
+   "value": "3.5",
+   "where": "cotl1_locator_lanes.csv: ctcf, highest, -350 to +450 bp"
+  },
+  {
+   "key": "ctcf_highest_at_bp",
+   "value": "+98",
+   "where": "cotl1_locator_lanes.csv: offset of the highest ctcf, -350 to +450 bp"
+  },
+  {
+   "key": "dnase_highest",
+   "value": "16.4",
+   "where": "cotl1_locator_lanes.csv: dnase, highest, -350 to +450 bp"
+  },
+  {
+   "key": "h3k4me3_highest",
+   "value": "90.7",
+   "where": "cotl1_locator_lanes.csv: h3k4me3, highest, -350 to +450 bp"
+  },
+  {
+   "key": "h3k27ac_highest",
+   "value": "12.4",
+   "where": "cotl1_locator_lanes.csv: h3k27ac, highest, -350 to +450 bp"
+  },
+  {
+   "key": "elements_in_view",
+   "value": "2",
+   "where": "cotl1_locator_elements.csv: rows that reach into the view"
+  },
+  {
+   "key": "elements_in_view_names",
+   "value": "Promoter, Proximal enhancer",
+   "where": "cotl1_locator_elements.csv: ccre_class of those rows"
+  },
+  {
+   "key": "promoter_from_bp",
+   "value": "-277",
+   "where": "cotl1_locator_elements.csv: start_offset of the promoter"
+  },
+  {
+   "key": "promoter_to_bp",
+   "value": "+71",
+   "where": "cotl1_locator_elements.csv: end_offset of the promoter"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

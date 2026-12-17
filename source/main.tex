@@ -1,0 +1,241 @@
+\documentclass[12pt,a4paper]{article}
+\input{preamble}
+\input{repository}
+\hypersetup{pdftitle={One gene, four guides. Do CRISPRi guides differ only in strength?}}
+\begin{document}
+\begin{center}
+  {\huge\bfseries One gene, four guides\par}
+  \vspace{5pt}
+  {\Large Do CRISPRi guides differ only in strength?\par}
+  \vspace{17pt}
+  {\large \authors\par}
+  \vspace{3pt}
+  {\small Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE\\
+  CBIO7102 \enspace Molecular Biology and Omics for Machine Learning\par}
+\end{center}
+
+\vspace{6mm}
+\noindent\makebox[\linewidth][c]{\includegraphics[width=4.08in]{figures/graphical_abstract.png}}\par
+\vspace{5mm}
+\begin{abstract}
+\noindent
+When predicting how cells respond to gene repression, can we pool all cells with the same target? We compared four CRISPR interference guides per gene in human K562 cells. Knockdown differed across guides for 9 of 16 targets. Both g2 and g4 strongly repressed \gene{COTL1}. Compared with controls, RNA levels differed significantly for 53 other genes with g2 and only two with g4. Promoter matches suggested possible off-target repression. For 12 targets, even two samples carrying the same guide agreed poorly on response direction. Pooling three guides improved directional prediction of a fourth in all 20 splits for only two targets. We recommend retaining guide identity and reporting how well the reference response repeats.
+
+\smallskip
+\noindent\textbf{Code.} \repositoryLink
+
+\end{abstract}
+
+\newpage
+\begingroup
+\fontsize{11.4}{13.1}\selectfont
+\section{Introduction}
+
+{\raggedright\noindent\itshape When I entered the Virtual Cell Challenge~\cite{challenge}, I had a modest plan for one semester. I wanted to “disrupt” perturbation biology, a field that already disrupts genes for a living.\par
+\noindent The field survived. The first thing I managed to disrupt was my confidence in the~answer~key.\par}
+
+If two groups of cells respond differently to silencing the same gene, which response should a model predict?
+
+In CRISPR interference (CRISPRi), a guide RNA directs a repressor to DNA near a gene~\cite{gilbert}. Perturb-seq records the guide and RNA profile of each cell~\cite{dixit}. Guides can differ in strength~\cite{jost}. They may also repress other genes, though stronger knockdown alone could trigger a new response. Small samples make these explanations hard to distinguish. We asked whether pooling guides helps predict the response to an unseen guide.
+
+\section{Methods}
+
+\noindent\textbf{Data and study design.}
+We analysed a public CRISPRi screen in K562, a human leukaemia cell line~\cite{drepanos}. One day-14 capture contained 111,899 cells and 30,282 genes. We selected 16 targets with four guides each (g1--g4) and ten intergenic control guides (Table~\ref{tab:cells}).
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{The 91,135 cells in the main analysis.} We split cells from each control guide into three groups to give the two response estimates separate baselines.}
+\label{tab:cells}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrl@{}}
+\toprule
+Group & Cells & Role in the analysis\\
+\midrule
+\tablerows{tables/cells}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\noindent\textbf{Quantification and statistical analysis.}
+We scaled RNA counts to 10,000 unique molecular identifiers (UMIs) per cell. Knockdown was $K_g=\log_2(\bar{x}_g/\bar{x}_0)$, where $\bar{x}_g$ and $\bar{x}_0$ are mean scaled target counts for guide $g$ and calibration controls. A value of $-1$ means half the RNA remained.
+
+We resampled cells 2,000 times to estimate bootstrap intervals. In each draw, we set values of $K_g$ below $-8$ to $-8$. Cochran's $Q$ test compared guides within each target at a Bonferroni threshold of $0.05/16$. The common control cancels in differences, so we used guide-only standard errors. For \gene{COTL1} g4 minus g2, we combined their variances and used a normal approximation for a descriptive 95\% interval.
+
+\medskip
+\noindent\textbf{Differential expression.} We subsampled each target's groups to the smallest group size and matched controls across ten UMI bins. We tested 8,448 genes detected in at least 5\% of calibration controls or included among the targets. We used two-sided Wilcoxon rank-sum tests with a normal approximation, correcting for continuity and ties at zero. We counted other genes with Benjamini--Hochberg $q<0.05$ per comparison and assigned direction by the sign of the rank statistic.
+
+\medskip\noindent\textbf{Response profiles and prediction.}
+We compared two samples of the same guide using cosine distance across 50 Hallmark gene sets. We then predicted a held-out guide's response from one or three other guides at a fixed cell count (Sections~3.4--3.6 and Supplement~S3).
+
+\par\endgroup
+\newpage
+\section{Results}
+\subsection{Guide strength varied for nine of sixteen targets}
+For \gene{COTL1}, g1 left 74\% of control RNA and g4 left 8\% (Figure~\ref{fig:strength}). Across all targets, the median gap between the strongest and weakest guide was 1.49 on the $\log_2$ scale, a 2.8-fold difference in remaining RNA.
+
+\panelplot{fig_strength}{\textbf{Target RNA by guide.} Filled symbols mark the nine targets with unequal knockdown. Bars show 95\% bootstrap intervals, clipped at $-8$ for \gene{SPAG7} g2. The dotted line marks 5\% remaining RNA. See Table~S1 for all targets.\label{fig:strength}}
+
+\subsection{Can position or chromatin explain guide strength?}
+\noindent\textbf{Position and design score.}
+Guide positions spanned a median of 32.5 base pairs (bp) and up to 203 bp for \gene{COTL1} (Figure~S2). For targets with unequal knockdown, we ranked guides by each feature and by $K_g$. We averaged Spearman correlations across informative targets and shuffled guides within targets.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Candidate predictors.} Positive $\rho$ means weaker repression at higher feature values. For eight additional features we show the range of $\rho$ and minimum $p$-values.}
+\label{tab:predictors}
+\small\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Feature & Sample & Result & $p$ & Adjusted $p$\\
+\midrule
+\tablerows{tables/predictors}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For guides at nearly identical positions, the design score ranked strength correctly in 9 of 13 pairs. No association survived correction (Supplement~S1).
+
+\medskip\noindent\textbf{Chromatin context.}
+We examined five K562 datasets for the DNA-binding protein CTCF~\cite{encode}. Higher signal accompanied weaker repression in seven of nine targets, but signal tracked position in six ($|\rho|\geq0.77$). Only four targets had a nearby peak (Figure~S1). No individual dataset showed a significant association.
+
+\newpage
+\subsection{\gene{COTL1} and a possible off-target effect}
+
+Four targets stood out. For each, one guide had at least 53 significant changes and the other guides had at most five each. We selected this pattern after inspecting the counts (Figure~\ref{fig:screen}, Table~S1).
+
+\panelplot{fig_moved}{\textbf{Other genes with significant expression changes.} Three of the four boxed guides had the fewest cells before sampling. Differential survival could contribute.\label{fig:screen}}
+
+With 795 cells per guide, both g2 and g4 strongly repressed \gene{COTL1} ($\log_2$ fold changes $-3.19$ and $-3.54$). Compared with depth-matched controls, g2 showed 53 changes (23 decreases and 30 increases). With g4, two genes showed significant increases (Figure~\ref{fig:volcano}). Across all cells, the difference in knockdown remained uncertain (g4 minus g2, $-0.47$, approximate 95\% interval $-1.09$ to $+0.15$).
+
+\panelplot{fig_cotl1}{\textbf{Volcano plots and promoter matches.} (a) Orange dots pass $q<0.05$. The two g4 hits overlap. Diamonds mark \gene{COTL1}, arrows indicate values above the axis and rings mark decreases with promoter matches. (b) Fraction of pairs with significantly lower RNA across 64 guides. Exact matches share the intended site with a nearby gene.\label{fig:volcano}}
+
+\subsection*{Could g2 also repress another gene?}
+We followed the 23 decreases on the left of the g2 plot. We searched within 500 bp of transcription starts for matches to at least 17 of 20 g2 bases. Five genes had matches at four sites. \gene{KRIT1} and \gene{ANKIB1} shared one. The \gene{TTLL12} promoter matched 18 bases. Its RNA fell to 23\% of control with g2 and stayed near baseline with g4.
+
+RNA decreased significantly in 5 of 19 genes with a match and 18 of 8,428 without one. We did not measure binding, and indirect effects remain possible.
+
+\newpage
+\subsection{How well does the response repeat?}
+
+Promoter matches left 18 decreases and all 30 increases unexplained. Could we recover the wider response in a second sample of cells?
+
+\medskip\noindent\textbf{From genes to programmes.}
+To see which processes changed together, we used 50 gene sets called Hallmark programmes~\cite{hallmark}. For each cell we averaged $\log(1+x)$ over each set using scaled counts (Section~2), excluding the target and genes detected in under 1\% of calibration controls. We centred sample means on separate controls and divided by calibration standard deviations. These 50 shifts describe a response.
+
+We compared 120 cells with 60 others carrying the same guide or another guide for that target. Cosine distance $d(u,v)=1-u^\top v/(\|u\|\|v\|)$ is zero for identical directions and one for perpendicular vectors. We averaged over guide choices and 100 draws.
+
+\panelplot{fig_direction}{\textbf{Two ways to check the response.} (a) Filled symbols compare two samples from the same guide. Open symbols compare different guides for the same target. (b) Counts of \gene{COTL1} programme shifts exceeding the magnitude expected for size-matched control groups.\label{fig:direction}}
+
+\subsubsection*{A detectable shift can be hard to reproduce}
+For 12 targets, the mean same-guide distance exceeded 0.75, our descriptive cutoff for weak agreement. Six also differed in knockdown. Raising the cutoff to 0.80 left nine targets above it.
+
+We then asked whether a larger sample could reveal a signal. We reserved 60 cells per guide and used the rest. For \gene{COTL1} g2 this left 735 cells. Across 200 size-matched control splits we pooled absolute shifts over all 50 programmes. For g2, 20 programmes exceeded the 95th percentile in magnitude (Figure~\ref{fig:direction}b). These gene sets overlap, so the 20 shifts are not independent.
+
+At 120 versus 60 cells, the average same-guide distance for \gene{COTL1} was 0.911. A clear signal in a large group can be hard to recover in two small ones.
+
+\newpage
+\subsection{Can three guides predict the fourth?}
+
+\noindent\textbf{A fixed cell budget.}
+In each of 20 splits we set aside 40\% of each guide's cells. From the remainder, we took 60 cells of one held-out guide as the reference. We predicted its response from 60 cells of another guide or 20 from each of the three others.
+
+We averaged errors over 100 draws, source choices and held-out guides. We subtracted single-guide error from pooled error, so negative values favour pooling (Figure~\ref{fig:pool}).
+
+\panelplot{pooling}{\textbf{Change in directional error after pooling.} Points show the median change across 20 splits. Lines span the smallest to largest change. Blue marks a lower median and orange a higher one. Filled teal points mark lower error in every split. The splits reuse cells from a single capture.\label{fig:pool}}
+
+\subsubsection*{The answer depends on what we score}
+Median changes favoured pooling for 7 of 16 targets by cosine distance and 14 by mean squared error. The corresponding counts for improvement in every split were two and six. Averaging can reduce squared differences even for unrelated responses (Table~S2).
+
+Only \gene{PDHA1} and \gene{CTBP1} improved in direction in every split (median changes $-0.035$ and $-0.023$). These averages can hide differences among held-out guides. For \gene{COTL1}, pooling reduced squared error in 15 splits and directional error in seven.
+
+\subsubsection*{How much does sequencing depth matter?}
+We removed each programme's linear trend with $\log_2$ UMI count, estimated in calibration controls. The gap between different-guide and same-guide distances shrank for 10 targets, including \gene{MPG} (0.328 to 0.054) and \gene{COTL1} (0.093 to 0.032). It grew for \gene{PDHA1} (0.210 to 0.251).
+
+For \gene{PDHA1}, g3 and g4 lie one base pair apart. Their heme metabolism scores differed by 0.52 control standard deviations and by 0.50 after depth weighting in an exploratory check (Figure~S3).
+
+\newpage
+\subsection{How much carries over to other experiments?}
+Three additional captures~\cite{drepanos} used pooled CRISPRi and knockout controls (Table~\ref{tab:captures}). Day 14 used CRISPRi controls alone. When we added knockout controls from a separate day-14 library, the number of targets above 0.75 fell from 12 to zero. Library differences and control composition both changed in this check.
+
+\begin{table}[ht]
+\centering
+\caption{\textbf{Repeatability across captures.} Weak agreement means a same-guide cosine distance above 0.75. Only on day 14 could we assign all four \gene{COTL1} guides to CRISPRi.}
+\label{tab:captures}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Cell line & Day & Targets assessed & Weak agreement\\
+\midrule
+\tablerows{tables/captures}
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We also tested 151 genes from Jiang et al.~\cite{jiang} with at least 100 cells per guide for three guides in two or more cell line--stimulus combinations. For each guide, we subtracted its two partners' mean response. These differences showed weak similarity across conditions (mean cosine similarity 0.0193, Holm $p=0.0004$).
+
+After adjusting for depth and fitting a shared response direction per gene and condition, residual similarity exceeded the strength-only model's expectation ($p=0.0052$). Omitting TNF-treated MCF7 cells raised $p$ to 0.115. Five of 14 broader simulations showed excess false positives (Supplement~S3).
+
+\section{Discussion}
+\subsection*{What we learned about the answer key}
+We began by asking how well a model could predict a gene's response. We learned to ask first how well that response predicts itself. For \gene{COTL1}, g2 accounts for 795 of 5,265 cells. It gets 15\% of the weight if every cell counts equally and 25\% if every guide does. Those choices give a model different answers to aim for.
+
+The same problem arose when we chose a metric. Pooling lowered median squared error for 14 targets but improved median direction for only seven. A stable average can still miss which processes increase or decrease.
+
+\subsection*{Limitations and what we would change}
+Resampling cells from a single capture cannot measure variation between cultures. The promoter matches emerged after we saw the volcano plot. We would specify the comparisons in advance, repeat them in independent cultures and compare guides at matched knockdown. We would also report agreement between two samples of the same guide alongside prediction error.
+
+\newpage
+\section{Conclusion}
+A gene label alone hides differences in guide strength. We would retain guide identity and measured knockdown in training data. Whether guides change response direction at equal knockdown remains open.
+
+\subsection*{Author Contributions (CRediT)}
+{\small\noindent\textbf{Leonid Klarov.} Conceptualization, Methodology, Software, Formal analysis, Visualization, Writing -- original draft.\par
+\noindent\textbf{Niranjani Adikessavane.} Formal analysis (chromatin and CTCF), Validation, Visualization (figures).\par
+\noindent Both authors prepared the presentation together.\par}
+
+\medskip
+\noindent{\small\textbf{Use of AI tools.} We used Claude Opus 5.5 to help write analysis code and ChatGPT to search for relevant literature, including recent papers. AI tools also helped us draft and edit the report, prepare figures and check calculations. We used OpenAI’s image generator for the graphical abstract. All quantitative plots and tables were produced by code.\par}
+
+\medskip
+\noindent{\small\textbf{Reproducibility.} The command \mbox{\texttt{pixi run reproduce}} checks the saved results, runs the notebooks in Python 3.11 and rebuilds the plots, tables and both PDFs. We used R and Python for the original analysis.\par}
+
+\medskip
+\noindent{\small\textbf{Data availability.} Primary screen (\zlink{21282294}), additional captures (\zlink{20722064}) and Jiang et al.~(\zlink{10520190}).\par}
+
+\begin{thebibliography}{9}
+\fontsize{10.5}{12.2}\selectfont
+\setlength{\itemsep}{2pt}
+\bibitem{challenge} Y. H. Roohani et al.
+\href{https://doi.org/10.1016/j.cell.2025.06.008}{Virtual Cell Challenge: Toward a Turing test for the virtual cell.}
+\emph{Cell} \textbf{188}, 3370--3374 (2025).
+
+\bibitem{gilbert} L. A. Gilbert et al.
+\href{https://doi.org/10.1016/j.cell.2014.09.029}{Genome-scale CRISPR-mediated control of gene repression and activation.}
+\emph{Cell} \textbf{159}, 647--661 (2014).
+
+\bibitem{dixit} A. Dixit et al.
+\href{https://doi.org/10.1016/j.cell.2016.11.038}{Perturb-Seq: Dissecting molecular circuits with scalable single-cell RNA profiling of pooled genetic screens.}
+\emph{Cell} \textbf{167}, 1853--1866.e17 (2016).
+
+\bibitem{jost} M. Jost et al.
+\href{https://doi.org/10.1038/s41587-019-0387-5}{Titrating gene expression using libraries of systematically attenuated CRISPR guide RNAs.}
+\emph{Nature Biotechnology} \textbf{38}, 355--364 (2020).
+
+\bibitem{drepanos} L. M. Drepanos et al.
+\href{https://doi.org/10.64898/2026.07.04.736492}{Direct comparison of CRISPR knockout and interference with Perturb-seq.}
+\emph{bioRxiv}, 10.64898/2026.07.04.736492 (2026). Preprint.
+
+\bibitem{encode} ENCODE Project Consortium.
+\href{https://doi.org/10.1038/s41586-020-2493-4}{Expanded encyclopaedias of DNA elements in the human and mouse genomes.}
+\emph{Nature} \textbf{583}, 699--710 (2020).
+
+\bibitem{hallmark} A. Liberzon et al.
+\href{https://doi.org/10.1016/j.cels.2015.12.004}{The Molecular Signatures Database Hallmark Gene Set Collection.}
+\emph{Cell Systems} \textbf{1}, 417--425 (2015).
+
+\bibitem{jiang} L. Jiang et al.
+\href{https://doi.org/10.1038/s41556-025-01622-z}{Systematic reconstruction of molecular pathway signatures using scalable single-cell perturbation screens.}
+\emph{Nature Cell Biology} \textbf{27}, 505--517 (2025).
+\end{thebibliography}
+\end{document}

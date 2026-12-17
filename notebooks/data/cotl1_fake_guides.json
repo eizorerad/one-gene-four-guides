@@ -1,0 +1,158 @@
+{
+ "figure": "nb011_cotl1_real_fake.png",
+ "slide_inches": [
+  7.45,
+  4.95
+ ],
+ "scale": 1.6,
+ "pixels": [
+  1639,
+  1089
+ ],
+ "smallest_type_pt": 12.0,
+ "texts": [
+  {
+   "text": "guide",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "g1",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "g2",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "g3",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "g4",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "HEME METABOLISM",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "IL6 JAK STAT3 SIGNALING",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "INTERFERON GAMMA RESPONSE",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "TNFA SIGNALING VIA NFKB",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "COTL1:\nreal guides",
+   "slide_pt": 12.8
+  },
+  {
+   "text": "fake guide",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "1",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "2",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "3",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "4",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "control cells as\nfake guides",
+   "slide_pt": 12.8
+  },
+  {
+   "text": "−0.2",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "−0.1",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "0.0",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "0.1",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "0.2",
+   "slide_pt": 12.0
+  },
+  {
+   "text": "control\nSD",
+   "slide_pt": 12.0
+  }
+ ],
+ "source": {
+  "notebook": "notebooks/eng/01_1_map_step_by_step.ipynb",
+  "cells": [
+   2,
+   3,
+   4,
+   6,
+   8,
+   38,
+   39
+  ]
+ },
+ "info": {
+  "followed": "HALLMARK_INTERFERON_GAMMA_RESPONSE",
+  "named_rows": [
+   "HALLMARK_HEME_METABOLISM",
+   "HALLMARK_IL6_JAK_STAT3_SIGNALING",
+   "HALLMARK_INTERFERON_GAMMA_RESPONSE",
+   "HALLMARK_TNFA_SIGNALING_VIA_NFKB"
+  ],
+  "colour_limit": 0.1595921516418457,
+  "rows": 50,
+  "fake_splits": 200,
+  "cells_in_map": {
+   "g1": 1148,
+   "g2": 735,
+   "g3": 1656,
+   "g4": 1486
+  },
+  "null_95_level": {
+   "g1": 0.06117924302816391,
+   "g2": 0.07466726005077362,
+   "g3": 0.053283095359802246,
+   "g4": 0.05520433187484741
+  },
+  "programmes_beyond_null": {
+   "g1": 2,
+   "g2": 20,
+   "g3": 10,
+   "g4": 3
+  },
+  "expected_if_noise": 2.5,
+  "followed_row": {
+   "g1": 0.03365039825439453,
+   "g2": 0.1595921516418457,
+   "g3": 0.03777742385864258,
+   "g4": 0.031271934509277344
+  }
+ },
+ "versions": {
+  "matplotlib": "3.11.1",
+  "numpy": "2.4.6"
+ },
+ "job": "357784",
+ "step": "job_maps.py"
+}

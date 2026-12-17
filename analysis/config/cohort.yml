@@ -1,0 +1,140 @@
+# Frozen cohort (brief §3.2 / §5.1). Guide order within a gene = alphabetical spacer order (fixed before any response is computed).
+# Cell counts are the authors' published coverage table (K562 day 14 CRISPRi, >=100-cell filter); re-verified in the Phase 1 audit.
+cohort_version: 1
+source_coverage_table: data/raw/coverage/K562_Day14_CRISPRi.csv
+genes:
+  COTL1:
+    guides:
+      - {spacer: CCTGCAAGCTGCGAGCGCGG, guide_id: COTL1_CCTGCAAGCTGCGAGCGCGG, cells_published: 1208}
+      - {spacer: CGGCGGGGATGGGAGCGCGG, guide_id: COTL1_CGGCGGGGATGGGAGCGCGG, cells_published: 795}
+      - {spacer: GGTACGCGCCGAGGGCGCAC, guide_id: COTL1_GGTACGCGCCGAGGGCGCAC, cells_published: 1716}
+      - {spacer: TACAACCTGGTGCGCGACGA, guide_id: COTL1_TACAACCTGGTGCGCGACGA, cells_published: 1546}
+  CTBP1:
+    guides:
+      - {spacer: GCGGAGACTCGGCACGGCGG, guide_id: CTBP1_GCGGAGACTCGGCACGGCGG, cells_published: 976}
+      - {spacer: GCGGCGGAGACTCGGCACGG, guide_id: CTBP1_GCGGCGGAGACTCGGCACGG, cells_published: 1086}
+      - {spacer: GTCGTCGGAGCGCGGCTCAG, guide_id: CTBP1_GTCGTCGGAGCGCGGCTCAG, cells_published: 1162}
+      - {spacer: TCAGCGGCGCGGCGGAGACT, guide_id: CTBP1_TCAGCGGCGCGGCGGAGACT, cells_published: 382}
+  EPB41L2:
+    guides:
+      - {spacer: CCCTCTTCAGTCCCAGCCGC, guide_id: EPB41L2_CCCTCTTCAGTCCCAGCCGC, cells_published: 967}
+      - {spacer: CCGGCGGCTGGGACTGAAGA, guide_id: EPB41L2_CCGGCGGCTGGGACTGAAGA, cells_published: 1476}
+      - {spacer: GAGGAGGCAGGCGCGGCTGC, guide_id: EPB41L2_GAGGAGGCAGGCGCGGCTGC, cells_published: 1243}
+      - {spacer: GCCGGCGGCTGGGACTGAAG, guide_id: EPB41L2_GCCGGCGGCTGGGACTGAAG, cells_published: 2117}
+  ETHE1:
+    guides:
+      - {spacer: CGATGGCGGAGGCTGTACTG, guide_id: ETHE1_CGATGGCGGAGGCTGTACTG, cells_published: 1192}
+      - {spacer: CGGCAGCTGAGCCAGCGCGG, guide_id: ETHE1_CGGCAGCTGAGCCAGCGCGG, cells_published: 1035}
+      - {spacer: CTGTACTGAGGGTCGCCCGG, guide_id: ETHE1_CTGTACTGAGGGTCGCCCGG, cells_published: 1468}
+      - {spacer: GATGGCGGAGGCTGTACTGA, guide_id: ETHE1_GATGGCGGAGGCTGTACTGA, cells_published: 1566}
+  GNG5:
+    guides:
+      - {spacer: CCCGGCGGCGGGTGACCAGG, guide_id: GNG5_CCCGGCGGCGGGTGACCAGG, cells_published: 1617}
+      - {spacer: GGAGGAAAACTGAGACCTCC, guide_id: GNG5_GGAGGAAAACTGAGACCTCC, cells_published: 1425}
+      - {spacer: GGAGGGAAGGCAGAGCTTGT, guide_id: GNG5_GGAGGGAAGGCAGAGCTTGT, cells_published: 2059}
+      - {spacer: GGAGTTTCTAAAAGGCCCGG, guide_id: GNG5_GGAGTTTCTAAAAGGCCCGG, cells_published: 1340}
+  IFT25:
+    guides:
+      - {spacer: CGCGACCCCGGACTCCACGG, guide_id: IFT25_CGCGACCCCGGACTCCACGG, cells_published: 1221}
+      - {spacer: GAGCAGGCGGAGCTGCGGGT, guide_id: IFT25_GAGCAGGCGGAGCTGCGGGT, cells_published: 218}
+      - {spacer: GCGCGCGACCCCGGACTCCA, guide_id: IFT25_GCGCGCGACCCCGGACTCCA, cells_published: 1267}
+      - {spacer: GCGGCGAGCAGGCGGAGCTG, guide_id: IFT25_GCGGCGAGCAGGCGGAGCTG, cells_published: 485}
+  MGAT4B:
+    guides:
+      - {spacer: GAACAGGCTCAGAAGGGCAG, guide_id: MGAT4B_GAACAGGCTCAGAAGGGCAG, cells_published: 1395}
+      - {spacer: GAAGAGGAACAGGCTCAGAA, guide_id: MGAT4B_GAAGAGGAACAGGCTCAGAA, cells_published: 1422}
+      - {spacer: GAAGGGCAGAGGCAGGTATC, guide_id: MGAT4B_GAAGGGCAGAGGCAGGTATC, cells_published: 513}
+      - {spacer: TGTACTCAGGGAAGAGGAAC, guide_id: MGAT4B_TGTACTCAGGGAAGAGGAAC, cells_published: 1195}
+  MPG:
+    guides:
+      - {spacer: ACGGAAGCACCCCTAGGACC, guide_id: MPG_ACGGAAGCACCCCTAGGACC, cells_published: 1049}
+      - {spacer: GCTTCGTGGGACTCGGACCC, guide_id: MPG_GCTTCGTGGGACTCGGACCC, cells_published: 760}
+      - {spacer: GGCTCGGGCCGGGGCTTCGT, guide_id: MPG_GGCTCGGGCCGGGGCTTCGT, cells_published: 2534}
+      - {spacer: GTCCGAGTCCCACGAAGCCC, guide_id: MPG_GTCCGAGTCCCACGAAGCCC, cells_published: 1378}
+  NDUFV2:
+    guides:
+      - {spacer: CGCCGCGGAGAAGAACATGG, guide_id: NDUFV2_CGCCGCGGAGAAGAACATGG, cells_published: 262}
+      - {spacer: GAGCGCCGCGGAGAAGAACA, guide_id: NDUFV2_GAGCGCCGCGGAGAAGAACA, cells_published: 304}
+      - {spacer: GCCGCGGAGAAGAACATGGC, guide_id: NDUFV2_GCCGCGGAGAAGAACATGGC, cells_published: 346}
+      - {spacer: GCTGGGGAAGGTGAACAGTG, guide_id: NDUFV2_GCTGGGGAAGGTGAACAGTG, cells_published: 409}
+  PDHA1:
+    guides:
+      - {spacer: ACAACCCAGGAGGCACGACG, guide_id: PDHA1_ACAACCCAGGAGGCACGACG, cells_published: 338}
+      - {spacer: CAACCCAGGAGGCACGACGC, guide_id: PDHA1_CAACCCAGGAGGCACGACGC, cells_published: 903}
+      - {spacer: GGCACCTGAAGGAGACTTGG, guide_id: PDHA1_GGCACCTGAAGGAGACTTGG, cells_published: 816}
+      - {spacer: GGGCACCTGAAGGAGACTTG, guide_id: PDHA1_GGGCACCTGAAGGAGACTTG, cells_published: 1202}
+  RPL29:
+    guides:
+      - {spacer: CCAACACTCACCATAAGCCG, guide_id: RPL29_CCAACACTCACCATAAGCCG, cells_published: 679}
+      - {spacer: CCGCGGCTTATGGTGAGTGT, guide_id: RPL29_CCGCGGCTTATGGTGAGTGT, cells_published: 698}
+      - {spacer: CGCCACCCGTAAGTCGCGGA, guide_id: RPL29_CGCCACCCGTAAGTCGCGGA, cells_published: 607}
+      - {spacer: TATGGTGAGTGTTGGCCGCG, guide_id: RPL29_TATGGTGAGTGTTGGCCGCG, cells_published: 701}
+  SH3KBP1:
+    guides:
+      - {spacer: CAGCAGCAGGAGTCGCCCCG, guide_id: SH3KBP1_CAGCAGCAGGAGTCGCCCCG, cells_published: 1377}
+      - {spacer: CTCGCGGGGAGCAGGAAACC, guide_id: SH3KBP1_CTCGCGGGGAGCAGGAAACC, cells_published: 1273}
+      - {spacer: GAGTCGCCCCGGGGCAGCAG, guide_id: SH3KBP1_GAGTCGCCCCGGGGCAGCAG, cells_published: 1426}
+      - {spacer: GCAGCAGCAGGAGTCGCCCC, guide_id: SH3KBP1_GCAGCAGCAGGAGTCGCCCC, cells_published: 1763}
+  SPAG7:
+    guides:
+      - {spacer: AGCTCAGGATGGAGCCCAGT, guide_id: SPAG7_AGCTCAGGATGGAGCCCAGT, cells_published: 1453}
+      - {spacer: CTTCTCCATGGAGCTCAGGA, guide_id: SPAG7_CTTCTCCATGGAGCTCAGGA, cells_published: 1216}
+      - {spacer: GCCGAGTCTCCTGGTCACCG, guide_id: SPAG7_GCCGAGTCTCCTGGTCACCG, cells_published: 1307}
+      - {spacer: GTGGCTTCTCCATGGAGCTC, guide_id: SPAG7_GTGGCTTCTCCATGGAGCTC, cells_published: 1348}
+  STK24:
+    guides:
+      - {spacer: ACTGCTGGGCTGGAGCCGGG, guide_id: STK24_ACTGCTGGGCTGGAGCCGGG, cells_published: 1306}
+      - {spacer: AGCAGTAGCGGCAGCAGCGG, guide_id: STK24_AGCAGTAGCGGCAGCAGCGG, cells_published: 258}
+      - {spacer: CGGCTCCAGCCCAGCAGTAG, guide_id: STK24_CGGCTCCAGCCCAGCAGTAG, cells_published: 1675}
+      - {spacer: CTGGCCGCTGGAGCCGGAGT, guide_id: STK24_CTGGCCGCTGGAGCCGGAGT, cells_published: 876}
+  TMED4:
+    guides:
+      - {spacer: AGGCGCGATGGCAGGTGTCG, guide_id: TMED4_AGGCGCGATGGCAGGTGTCG, cells_published: 1885}
+      - {spacer: GAGGCGCGATGGCAGGTGTC, guide_id: TMED4_GAGGCGCGATGGCAGGTGTC, cells_published: 1890}
+      - {spacer: TGAGGCGCGATGGCAGGTGT, guide_id: TMED4_TGAGGCGCGATGGCAGGTGT, cells_published: 1895}
+      - {spacer: TGTCGGGGCTGGGCCTCTGC, guide_id: TMED4_TGTCGGGGCTGGGCCTCTGC, cells_published: 1368}
+  TMSB10:
+    guides:
+      - {spacer: AGTGGGAGCACCAGGATCTC, guide_id: TMSB10_AGTGGGAGCACCAGGATCTC, cells_published: 1241}
+      - {spacer: GAGTGGGAGCACCAGGATCT, guide_id: TMSB10_GAGTGGGAGCACCAGGATCT, cells_published: 1767}
+      - {spacer: GCAACGCGAGTGGGAGCACC, guide_id: TMSB10_GCAACGCGAGTGGGAGCACC, cells_published: 1361}
+      - {spacer: GGGCTCGGAACGAGACTGCA, guide_id: TMSB10_GGGCTCGGAACGAGACTGCA, cells_published: 2184}
+distractors:  # three-guide genes with a guide >= 180 cells (optional recognition analysis only; never queries)
+  AKT2:
+    guides:
+      - {spacer: CCCGGCAGCGGCAACGGCGC, guide_id: AKT2_CCCGGCAGCGGCAACGGCGC, cells_published: 664}
+      - {spacer: CGGCGGCGACGCCTCCTCCG, guide_id: AKT2_CGGCGGCGACGCCTCCTCCG, cells_published: 102}
+      - {spacer: CGTTGGGCCTGCCTCGGAGG, guide_id: AKT2_CGTTGGGCCTGCCTCGGAGG, cells_published: 1048}
+  CNIH4:
+    guides:
+      - {spacer: GACGGAAGGAGCGGCGGCGA, guide_id: CNIH4_GACGGAAGGAGCGGCGGCGA, cells_published: 609}
+      - {spacer: GCGACGGAGGAGGAGGATGG, guide_id: CNIH4_GCGACGGAGGAGGAGGATGG, cells_published: 102}
+      - {spacer: GGGCATCCGAGCGGGTTTGA, guide_id: CNIH4_GGGCATCCGAGCGGGTTTGA, cells_published: 3128}
+  MOSMO:
+    guides:
+      - {spacer: GATAAACTGACCATCATCTC, guide_id: MOSMO_GATAAACTGACCATCATCTC, cells_published: 1781}
+      - {spacer: GGCGATGGCGAAGATATCGG, guide_id: MOSMO_GGCGATGGCGAAGATATCGG, cells_published: 2521}
+      - {spacer: GGCGGCGGTTCCGTCTGTGC, guide_id: MOSMO_GGCGGCGGTTCCGTCTGTGC, cells_published: 2348}
+  PYGB:
+    guides:
+      - {spacer: CAGCGGCTTCGCCATCGCGC, guide_id: PYGB_CAGCGGCTTCGCCATCGCGC, cells_published: 1266}
+      - {spacer: CCAGAGCAGCTGCACCATCC, guide_id: PYGB_CCAGAGCAGCTGCACCATCC, cells_published: 1706}
+      - {spacer: GAGATGGAGGAGGAAAGCGG, guide_id: PYGB_GAGATGGAGGAGGAAAGCGG, cells_published: 1465}
+  UBE2E1:
+    guides:
+      - {spacer: AGAGAGAGACACGAGTGGCC, guide_id: UBE2E1_AGAGAGAGACACGAGTGGCC, cells_published: 965}
+      - {spacer: AGCAACAGCAACTATTAAAC, guide_id: UBE2E1_AGCAACAGCAACTATTAAAC, cells_published: 1132}
+      - {spacer: CAGCGAGAGAGAGACACGAG, guide_id: UBE2E1_CAGCGAGAGAGAGACACGAG, cells_published: 1198}
+three_guide_genes_not_used: [OGFOD1]
+one_guide_genes_not_used: [DCAF13, NAMPT, RPL9]
+control_guides:  # intergenic controls; ids as in the object
+  - {guide_id: INTERGENIC_CONTROL_INTERGENIC_CONTROL_AGAGTTACGTCGCTTCGATC, cells_published: 1955}
+  - {guide_id: INTERGENIC_CONTROL__INTERGENIC_CONTROL_ACAATTACTCGGATACGCTC, cells_published: 1453}
+  - {guide_id: INTERGENIC_CONTROL__INTERGENIC_CONTROL_GCTGCAGACTAGCTATCGTA, cells_published: 1921}
+  - {guide_id: INTERGENIC_CONTROL__INTERGENIC_CONTROL_TCAGCTCCAAACGTACGTAC, cells_published: 1138}
+  - {guide_id: INTERGENIC_CONTROL_target_version_10.0_spacer_number_1_spacer_target__INTERGENIC_CONTROL_ACTGTGAGGTTACCTCGATA, cells_published: 1699}
+  - {guide_id: INTERGENIC_CONTROL_target_version_5.0_spacer_number_1_spacer_target__INTERGENIC_CONTROL_ACAGAGTCGCCGCATCGCAC, cells_published: 1259}
+  - {guide_id: INTERGENIC_CONTROL_target_version_6.0_spacer_number_1_spacer_target__INTERGENIC_CONTROL_GAAGCACTAGCCGTACGTAT, cells_published: 1674}
+  - {guide_id: INTERGENIC_CONTROL_target_version_7.0_spacer_number_1_spacer_target__INTERGENIC_CONTROL_TAAATACGGTCGTTAATCCC, cells_published: 1068}
+  - {guide_id: INTERGENIC_CONTROL_target_version_8.0_spacer_number_1_spacer_target__INTERGENIC_CONTROL_TGACACGGACGTATACGGAT, cells_published: 1773}
+  - {guide_id: INTERGENIC_CONTROL_target_version_9.0_spacer_number_1_spacer_target__INTERGENIC_CONTROL_TAAGGACAGGCGTATAACGA, cells_published: 1248}

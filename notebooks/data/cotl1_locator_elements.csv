@@ -1,0 +1,5 @@
+gene,start_offset,end_offset,ccre_class
+COTL1,522,722,Proximal enhancer
+COTL1,232,456,Proximal enhancer
+COTL1,-277,71,Promoter
+COTL1,-584,-357,Proximal enhancer

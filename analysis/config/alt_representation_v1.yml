@@ -1,0 +1,23 @@
+analysis_id: alt_representation_v1
+protocol: docs/protocol/alt-representation-v1.md
+decision: docs/decisions/018-alt-representations.md
+seed: 20260908
+detection_fraction: 0.01
+programme_min_genes: 10
+part1: {construction: 120, reference: 60, repeats: 100}
+model: {construction: 60, reference: 60, repeats: 100, fit_fraction: 0.4, splits: 20, simulations: 250,
+        scenarios: [fitted, original_norms, zero]}
+representations:
+  H: {kind: sets, source: data/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt, universe: hallmark}
+  A: {kind: pca, components: 50, universe: transcriptome, exclude: capture_targets}
+  B: {kind: random_sets, draws: 20, seed_tag: 7001, universe: hallmark_members, sizes: hallmark}
+  C: {kind: sets, source: data/raw/msigdb/c2.cp.reactome.v2025.1.Hs.symbols.gmt, universe: transcriptome,
+      min_members: 15, max_members: 500}
+  D: {kind: genes, universe: hallmark_members}
+bridge:
+  part1: results/runs/20260909T062126Z_notebook01/panel_overview.csv
+  model: results/runs/20260909T125657Z_panel_v1/comparison.csv
+  transfer: results/runs/20260909T151137Z_guide_transfer_v1/summary.csv
+verdicts: {precision_limited_same: 0.75, envelope_splits: 20, same_gap_abs: 0.015, transfer_splits: 20,
+           random_retained: 15, random_sensitive: 5}
+workers: 8

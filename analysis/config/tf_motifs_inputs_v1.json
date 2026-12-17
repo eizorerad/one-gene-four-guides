@@ -1,0 +1,175 @@
+{
+  "files": {
+    "guides": {
+      "path": "results/runs/20260929T183041Z_cohort_guide_coordinates_v1/cohort_guides_hg38.csv",
+      "sha256": "d623ddba8a705d878c864e3ec55b738631e7d1d69065d568502f3cdc1bc06166"
+    },
+    "guide_context": {
+      "path": "results/runs/20260929T215332Z_notebook01_6/guide_features.csv",
+      "sha256": "53578ac5ad422b6781cbe0789f176f18075932fed5c4f01d9280a136c4a8e98d"
+    },
+    "motifs": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/motifs.csv",
+      "sha256": "f66fb86a41e45725e2cb67ca7f3032e962e38b3bab97df0b40faa2813d8a478d"
+    },
+    "motif_hits": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/motif_hits.csv",
+      "sha256": "63db2f79019c425f0afb0f739ae64f56c580a1b5d7850d6a4f184c4ca0962b09"
+    },
+    "motif_overlaps": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/guide_motif_overlaps.csv",
+      "sha256": "2f91e2d66706ce59c3e468d5b3ffaed0b951e4e902b1e0c820834616239e07e2"
+    },
+    "motif_manifest": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/manifest.json",
+      "sha256": "04428b9e1a2ecb6211b36e07089df5978cd256a98795ca2069b20a5a483d7840"
+    },
+    "motif_selection": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/selection_summary.json",
+      "sha256": "401e999b69875264788fa142c40941f21392944fc01754f1196caca7a6d0838e"
+    },
+    "motif_downloads": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/download_manifest.json",
+      "sha256": "0a354040641709e44e08ca02a03ee957cdfedcc802bef8caa93d5407aad62c98"
+    },
+    "motif_diagnostics": {
+      "path": "results/runs/20260930T182114Z_nb10_motifs/scan_diagnostics.json",
+      "sha256": "e1be32adf70ae18265dbf1892d0cc15d49fcf1597072529fc02c0b2691ea8c2d"
+    },
+    "exact_peaks": {
+      "path": "results/runs/20260930T182440Z_nb10_binding/k562_exact_peaks.csv",
+      "sha256": "6c28abb15a19324e66048f05ec4cf2b7e471920834aa7f5e9b7e5417f6673721"
+    },
+    "factor_coverage": {
+      "path": "results/runs/20260930T182440Z_nb10_binding/k562_factor_coverage.csv",
+      "sha256": "1fd7a736b2beeb42702337da527cff3b7e79b3f51493157d75a83d9a0f819d1d"
+    },
+    "binding_manifest": {
+      "path": "results/runs/20260930T182440Z_nb10_binding/binding_manifest.json",
+      "sha256": "431a82b6486191b76c77f57eb45202893fc9d7af06f7f1054ccc3e997cc66373"
+    },
+    "binding_files": {
+      "path": "results/runs/20260930T182440Z_nb10_binding/k562_selected_peak_files.csv",
+      "sha256": "153e13d86486dc566ca8167f6f24cce8e2349bafb8f0a04de2bf836ceafae3bf"
+    },
+    "guide_vectors": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/guide_vectors.csv",
+      "sha256": "dc2d04db908ccaf8e7ec6be7abf967ab0fbf8c06bd5d5ace9fc074104939a578"
+    },
+    "guide_summary": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/guide_summary.csv",
+      "sha256": "f5e33f9adf69ec0dc5c6aa838b893f36d7d61eae594e5a03917e5607a090405c"
+    },
+    "guide_vs_others": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/guide_vs_others.csv",
+      "sha256": "1804f51a940a4054e79becf32ca5e0bc7192c5ee3e87b30a5198a5b9bdd2dab2"
+    },
+    "pair_summary": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/pair_summary.csv",
+      "sha256": "146a7d683e4b385cb2adc6cc10d6c36d3f6181868185d1a6b86c37b908f63c31"
+    },
+    "case_programmes": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/case_programmes.csv",
+      "sha256": "dc366b6efdd7953ca28ffcfea42108c5d8c58b03efd2d62210e041a3ccb7aa32"
+    },
+    "regulon_coherence": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/regulon_coherence.csv",
+      "sha256": "62e7b87791f71ac77f49ebec320291ec9283d068d3ef7a597d0087b09328e540"
+    },
+    "case_gene_contributions": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/case_gene_contributions.csv.gz",
+      "sha256": "fa237a74aec8aa89e5a2dec579e7441840b87590973498271e59e33f95e2e42e"
+    },
+    "hallmark_manifest": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/manifest.json",
+      "sha256": "0f3b8b72503d94d802fb5b3aeb5a371a0ba497045ba87ff909e06e783c06d352"
+    },
+    "hallmark_audit": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/data_audit.json",
+      "sha256": "4a9aed3d65c15aae86656775b6bb3a77c0e7d400f408abdc63de48c4090579fe"
+    },
+    "regulon_source": {
+      "path": "results/runs/20260930T181517Z_tf_hallmark_v1/regulon_source.json",
+      "sha256": "959288beab43b77e401a3a1f72283cf41daa33cba3f723df2d27776ae94e2b16"
+    },
+    "binding_checks": {
+      "path": "results/runs/20260930T183413Z_nb10_binding_check/binding_check.json",
+      "sha256": "cfbb3747300b4d1ee573aa9db5efd4dfe69279643311b928ad04c2076f535dd6"
+    },
+    "expression_checks": {
+      "path": "results/runs/20260930T182720Z_tf_hallmark_check/checks.json",
+      "sha256": "c1acd11d7cda050ade3e5d51a141d49eb767fd77cf4cab30cb5605159b0fbb85"
+    },
+    "expression_check_manifest": {
+      "path": "results/runs/20260930T182720Z_tf_hallmark_check/manifest.json",
+      "sha256": "056a03277d48357ab3501e57e72725df8f2bfba1fb730539464da16c4e0839cf"
+    }
+  },
+  "component_runs": {
+    "motifs": "results/runs/20260930T182114Z_nb10_motifs",
+    "binding": "results/runs/20260930T182440Z_nb10_binding",
+    "hallmark": "results/runs/20260930T181517Z_tf_hallmark_v1",
+    "checks": "results/runs/20260930T182720Z_tf_hallmark_check",
+    "binding_check": "results/runs/20260930T183413Z_nb10_binding_check"
+  },
+  "scan_details": [
+    {
+      "database": "JASPAR",
+      "motifs": 857,
+      "valid_tests_both_strands": 7126750,
+      "candidate_hits": 1051,
+      "sensitivity_hits": 314,
+      "db_q_upper_le_005": 110
+    },
+    {
+      "database": "HOCOMOCO",
+      "motifs": 1106,
+      "valid_tests_both_strands": 9024508,
+      "candidate_hits": 3225,
+      "sensitivity_hits": 1435,
+      "db_q_upper_le_005": 1308
+    }
+  ],
+  "sources": [
+    {
+      "source": "JASPAR",
+      "release": "2026 CORE",
+      "selection": "human 9606 ∩ latest nonredundant; 857 models",
+      "url": "https://jaspar2026.elixir.no/downloads/"
+    },
+    {
+      "source": "HOCOMOCO",
+      "release": "14 CORE",
+      "selection": "human primary subtype 0, quality A/B/C; 1106 models",
+      "url": "https://hocomoco14.autosome.org/downloads_v14"
+    },
+    {
+      "source": "ENCODE",
+      "release": "2026-09-30 snapshot",
+      "selection": "K562 GRCh38, replicated IDR; 77 verified files",
+      "url": "https://www.encodeproject.org/chip-seq/transcription_factor/"
+    },
+    {
+      "source": "OmniPath / CollecTRI",
+      "release": "2026-09-30 snapshot",
+      "selection": "unambiguous signed human edges; complexes retained",
+      "url": "https://r.omnipathdb.org/reference/collectri.html"
+    }
+  ],
+  "commands": [
+    "Set OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1; run inside Slurm.",
+    "micromamba run -n ogfg python scripts/nb10_fetch_motif_sources.py --manifest results/runs/20260930T182114Z_nb10_motifs/download_manifest.json",
+    "micromamba create -p cache/tf_motifs_v1/tools/meme --file envs/nb10_meme_explicit.txt",
+    "micromamba run -n ogfg python scripts/nb10_motifs.py",
+    "micromamba run -n ogfg python scripts/nb10_binding.py --motif-overlaps <NEW_MOTIF_RUN>/guide_motif_overlaps.csv --out results/runs/<NEW_BINDING_RUN>",
+    "micromamba run -n ogfg python scripts/nb10_check_binding.py --run <NEW_BINDING_RUN> --out results/runs/<NEW_BINDING_CHECK_RUN>",
+    "Restore the pinned OmniPath snapshot using URL and SHA256 in regulon_source.json; a changed API response must not silently replace it.",
+    "micromamba run -n ogfg python scripts/nb10_hallmark.py",
+    "micromamba run -n ogfg python scripts/nb10_check_hallmark.py --run <NEW_HALLMARK_RUN>",
+    "micromamba run -n ogfg python scripts/nb10/make_input_index.py --motif-run <M> --binding-run <B> --hallmark-run <H> --check-run <C> --binding-check-run <BC>",
+    "micromamba run -n ogfg python scripts/nb10/build.py",
+    "Commit the intended source/index/notebook before definitive execution.",
+    "micromamba run -n ogfg python scripts/26_run_tenth_notebook.py"
+  ],
+  "interpretation": "Exploratory continuation of 01.6 after outcome inspection; two_for_all integration deferred."
+}

@@ -1,0 +1,64 @@
+NDUFV2
+16
+PDHA1
+16
+TMED4
+17
+EPB41L2
+19
+CTBP1
+27
+MGAT4B
+27
+TMSB10
+28
+ETHE1
+32
+IFT25
+33
+GNG5
+40
+RPL29
+40
+SPAG7
+42
+MPG
+63
+SH3KBP1
+65
+STK24
+67
+COTL1
+203
+Guide footprint
+CTCF peak
+span, bp
+PDHA1
+IFT25
+TMSB10
+RPL29
+GNG5
+TMED4
+COTL1
+MPG
+NDUFV2
+mean
+More CTCF, weaker knockdown $\rightarrow$
+(a)
+Position relative to the transcription start (bp)
+$-$300
+$-$200
+$-$100
+0
+100
+200
+300
+400
++0.41
+(b)
+Rank correlation $\rho$ within a gene
+$-$1.0
+$-$0.5
+0.0
+0.5
+1.0

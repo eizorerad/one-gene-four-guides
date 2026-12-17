@@ -1,0 +1,204 @@
+{
+ "name": "tab_predictors",
+ "kind": "table",
+ "what": "Features of a guide that were tested as predictors of the stronger guide within a gene, with the outcome of each test: position, design score, further features, CTCF signal.",
+ "notebook": "tab_predictors.ipynb",
+ "cell_id": "cell-11",
+ "output_index": 0,
+ "file": "source/tables/tab_predictors.csv",
+ "sha256": "e4a2cfe9e4dbbc215596a52d8dc1f4d5e3dabb1bc61b07f983d1f73f0206319c",
+ "rows": 5,
+ "columns": [
+  "Feature of the guide",
+  "Tested on",
+  "Result",
+  "p",
+  "Corrected p"
+ ],
+ "inputs": [
+  {
+   "file": "knockdown_tests.csv",
+   "sha256": "51d92b8c291284ed5a95611d979aa16170ef0d3b558a8a7e89b849c69fcab0ab",
+   "rows": 4,
+   "columns_used": [
+    "test",
+    "statistic",
+    "p",
+    "p_holm"
+   ]
+  },
+  {
+   "file": "association_A.csv",
+   "sha256": "06ecce5c1cd32da446a64a956d2c82e70a1244fa1a8f6add0a3476e3ce562c29",
+   "rows": 13,
+   "columns_used": [
+    "feature",
+    "set",
+    "kind",
+    "genes",
+    "mean_rho",
+    "same_sign_genes",
+    "p",
+    "p_holm",
+    "q_bh"
+   ]
+  },
+  {
+   "file": "ctcf_endpoints.csv",
+   "sha256": "69cb7584342fa71ecffccb30dc600f813e9e9914de49998f6e5c5f512fc8c30e",
+   "rows": 3,
+   "columns_used": [
+    "set",
+    "genes",
+    "mean_rho",
+    "p",
+    "same_sign",
+    "Holm (family of two)"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "position_genes",
+   "value": "9",
+   "where": "association_A.csv: genes, feature offset"
+  },
+  {
+   "key": "position_rho",
+   "value": "-0.13",
+   "where": "knockdown_tests.csv: row \"offset ...\", column statistic"
+  },
+  {
+   "key": "position_p",
+   "value": "0.53",
+   "where": "knockdown_tests.csv: row \"offset ...\", column p"
+  },
+  {
+   "key": "position_p_corrected",
+   "value": "0.92",
+   "where": "knockdown_tests.csv: row \"offset ...\", column p_holm"
+  },
+  {
+   "key": "score_genes",
+   "value": "9",
+   "where": "association_A.csv: genes, feature on_target"
+  },
+  {
+   "key": "score_rho",
+   "value": "-0.16",
+   "where": "knockdown_tests.csv: row \"RS3seq on-target score ...\", column statistic"
+  },
+  {
+   "key": "score_p",
+   "value": "0.46",
+   "where": "knockdown_tests.csv: row \"RS3seq on-target score ...\", column p"
+  },
+  {
+   "key": "score_p_corrected",
+   "value": "0.92",
+   "where": "knockdown_tests.csv: row \"RS3seq on-target score ...\", column p_holm"
+  },
+  {
+   "key": "pairs",
+   "value": "13",
+   "where": "knockdown_tests.csv: row \"RS3seq in same-site pairs ...\", column test (the number in its name)"
+  },
+  {
+   "key": "pairs_that_follow_the_score",
+   "value": "9",
+   "where": "knockdown_tests.csv: row \"RS3seq in same-site pairs ...\", column statistic"
+  },
+  {
+   "key": "pairs_p",
+   "value": "0.27",
+   "where": "knockdown_tests.csv: row \"RS3seq in same-site pairs ...\", column p"
+  },
+  {
+   "key": "pairs_p_corrected",
+   "value": "0.80",
+   "where": "knockdown_tests.csv: row \"RS3seq in same-site pairs ...\", column p_holm"
+  },
+  {
+   "key": "planned_tests",
+   "value": "3",
+   "where": "knockdown_tests.csv: rows with a value of p_holm"
+  },
+  {
+   "key": "further_features",
+   "value": "8",
+   "where": "association_A.csv: rows of kind secondary"
+  },
+  {
+   "key": "further_genes_fewest",
+   "value": "3",
+   "where": "association_A.csv: genes, smallest among them"
+  },
+  {
+   "key": "further_genes_most",
+   "value": "9",
+   "where": "association_A.csv: genes, largest among them"
+  },
+  {
+   "key": "further_rho_lowest",
+   "value": "-0.21",
+   "where": "association_A.csv: mean_rho, lowest among them"
+  },
+  {
+   "key": "further_rho_highest",
+   "value": "+0.81",
+   "where": "association_A.csv: mean_rho, highest among them"
+  },
+  {
+   "key": "further_p_smallest",
+   "value": "0.021",
+   "where": "association_A.csv: p, smallest among them"
+  },
+  {
+   "key": "further_p_corrected_smallest",
+   "value": "0.21",
+   "where": "association_A.csv: q_bh, smallest among them"
+  },
+  {
+   "key": "further_smallest_p_genes",
+   "value": "3",
+   "where": "association_A.csv: genes of the feature with the smallest p"
+  },
+  {
+   "key": "features_in_false_discovery_rate",
+   "value": "10",
+   "where": "association_A.csv: rows of kind primary or secondary"
+  },
+  {
+   "key": "chromatin_marks_p_smallest",
+   "value": "0.52",
+   "where": "association_A.csv: p, smallest of dnase, h3k4me3, h3k27ac"
+  },
+  {
+   "key": "ctcf_genes",
+   "value": "9",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column genes"
+  },
+  {
+   "key": "ctcf_rho",
+   "value": "+0.41",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column mean_rho"
+  },
+  {
+   "key": "ctcf_p",
+   "value": "0.033",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column p"
+  },
+  {
+   "key": "ctcf_p_corrected",
+   "value": "0.065",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column Holm (family of two)"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

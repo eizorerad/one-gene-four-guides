@@ -1,0 +1,17 @@
+{
+ "protocol": "docs/protocol/alt-representation-v1.md",
+ "runs": {
+  "H": "results/runs/20261017T144849Z_alt_representation_v1_H",
+  "A": "results/runs/20261017T145028Z_alt_representation_v1_A",
+  "B": "results/runs/20261017T165407Z_alt_representation_v1_B",
+  "C": "results/runs/20261017T151035Z_alt_representation_v1_C",
+  "D": "results/runs/20261017T171223Z_alt_representation_v1_D"
+ },
+ "manifest_sha256": {
+  "H": "aa0a8889a8cc4d95f533c63c3cec699c9752f1f50b6f9bb7a67bf63ab25d0913",
+  "A": "cf00aef19c3024a8afc56d34c7a48bf253d8cb7fd98b4134102d80081ccd3096",
+  "B": "c8a1c66d7a5bc46abd56c37079f964e01e3f5ac45831a33be5d05d12599c2201",
+  "C": "191ec5f5d79ca9a21e937c7a37918c883511ba3870e25b0c8dc528c2e62cc24b",
+  "D": "369e727cf6511b1519c711e5e6e2354249da9418b54801e04e825468a464b689"
+ }
+}

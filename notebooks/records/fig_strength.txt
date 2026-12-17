@@ -1,0 +1,29 @@
+g1
+g2
+g3
+g4
+Filled symbols indicate unequal knockdown
+Open symbols indicate an inconclusive test
+5% of the control level
+COTL1
+CTBP1
+EPB41L2
+ETHE1
+GNG5
+IFT25
+MGAT4B
+MPG
+NDUFV2
+PDHA1
+RPL29
+SH3KBP1
+SPAG7
+STK24
+TMED4
+TMSB10
+Target RNA (log2 fold change)
+0
+$-$2
+$-$4
+$-$6
+$-$8

@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# Preserve the exact bytes of the SHA-256 checked study exports.
+checks/** -text whitespace=cr-at-eol
+data/** -text whitespace=cr-at-eol
+notebooks/data/** -text whitespace=cr-at-eol
+source/data/** -text whitespace=cr-at-eol
+analysis/config/** -text
+analysis/tests/fixtures/** -text
+*.gz binary
+*.png binary
+*.pdf binary

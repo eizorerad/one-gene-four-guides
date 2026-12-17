@@ -1,0 +1,6 @@
+Feature of the guide,Tested on,Result,p,Corrected p
+Position against the gene start,9 genes,ρ = -0.13,0.53,0.92
+Design score of the guide,9 genes,ρ = -0.16,0.46,0.92
+"Design score, pairs at one site",13 pairs,9 of 13 follow the score,0.27,0.80
+Eight further features (smallest p),3 to 9 genes,ρ from -0.21 to +0.81,0.021,0.21
+CTCF signal at the guide,9 genes,ρ = +0.41,0.033,0.065

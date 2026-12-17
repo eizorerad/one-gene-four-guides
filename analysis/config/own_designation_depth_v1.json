@@ -1,0 +1,53 @@
+{
+  "protocol": "docs/protocol/own-designation-depth-v1.md",
+  "decision": "docs/decisions/029-own-designation-depth.md",
+  "consultation": "018",
+  "seed": 20260908,
+  "outer_partitions": 200,
+  "assessment_splits": 20,
+  "fit_fraction": 0.4,
+  "folds": 5,
+  "original_min_cells": 200,
+  "dominant_ratio": 4.0,
+  "panel_minimum": 4,
+  "bridge_atol": 1e-10,
+  "independent_score_atol": 0.0001,
+  "historical": {
+    "K562_Day14_CRISPRi": {
+      "code": 0,
+      "raw": "data/raw/zenodo_21282294/K562_Day14_CRISPRi.Rds",
+      "analysis": "results/runs/20261017T175646Z_timecourse_K562_Day14_CRISPRi",
+      "export_reference": "results/runs/20261017T180412Z_depth_adjusted_transfer_v1",
+      "export_hash_field": "inputs",
+      "manifest_sha256": {
+        "analysis": "a5afd695be0ba965823ab8317d07a7a692400ffaaddae31c5f568e17150924a3",
+        "export_reference": "eafea8def3623bca74bbef12ba1c00bab563b96d4807b5d65e39b03237deb619"
+      }
+    },
+    "K562_Day7": {
+      "code": 1,
+      "raw": "data/raw/zenodo_20722064/K562_Day7.Rds",
+      "analysis": "results/runs/20261017T180043Z_timecourse_K562_Day7",
+      "export_reference": "results/runs/20261017T155100Z_timecourse_convert_K562_Day7",
+      "export_hash_field": "outputs",
+      "manifest_sha256": {
+        "analysis": "186eff564e0e18e6b0ebfeeeb410c8bdf2ae1a61f455fdb17076645aa266dfe2",
+        "export_reference": "7da8ecf9daf5e44a609d851e90ca45ea021bc5718bfb26a1597ec79fd6e1bb90"
+      }
+    },
+    "A549_Day7": {
+      "code": 2,
+      "raw": "data/raw/zenodo_20722064/A549_Day7.Rds",
+      "analysis": "results/runs/20261017T180329Z_timecourse_A549_Day7",
+      "export_reference": "results/runs/20261017T155630Z_timecourse_convert_A549_Day7",
+      "export_hash_field": "outputs",
+      "manifest_sha256": {
+        "analysis": "c05b9dbdef7ef7dd2947cdda980df8f35149407e110d7a6764b4bd88469dc0df",
+        "export_reference": "eb16080525c32cb998891cca066794474edfa560e92f0f0c4d76eb677e38e03e"
+      }
+    }
+  },
+  "adjusted_reference": "results/runs/20261017T180412Z_depth_adjusted_transfer_v1",
+  "cache_root": "data/processed/own_designation_depth_v1",
+  "adjusted_reference_manifest_sha256": "eafea8def3623bca74bbef12ba1c00bab563b96d4807b5d65e39b03237deb619"
+}

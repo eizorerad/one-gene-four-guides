@@ -1,0 +1,17 @@
+gene,peak_in_window,experiments_with_a_peak_in_window,which,largest_support_in_window,nearest_peak_bp,nearest_peak_from,nearest_peak_to,nearest_peak_experiments,nearest_support2_site_bp,guides_under_a_peak,experiments_over_a_footprint
+COTL1,no,0,,0,-585,-854,-585,DWE,-4152,0,
+CTBP1,no,0,,0,14866,14866,15162,DWE EGM,14923,0,
+EPB41L2,yes,2,BPJ EGM,2,0,-136,131,BPJ EGM,0,4,BPJ EGM
+ETHE1,no,0,,0,-719,-958,-719,EGM,7427,0,
+GNG5,no,0,,0,-35102,-35525,-35102,AKO DMA EGM,-35216,0,
+IFT25,no,0,,0,-698,-974,-698,BPJ DMA DWE EGM,-735,0,
+MGAT4B,no,0,,0,4740,4740,5009,AKO BPJ DMA DWE EGM,4751,0,
+MPG,no,0,,0,-1777,-2200,-1777,AKO BPJ EGM,-1810,0,
+NDUFV2,yes,1,EGM,1,198,198,437,EGM,821,0,
+PDHA1,no,0,,0,-1416,-1655,-1416,EGM,-8554,0,
+RPL29,yes,1,EGM,1,-17,-256,-17,EGM,-5626,0,
+SH3KBP1,no,0,,0,-849,-1272,-849,AKO BPJ DMA EGM,-934,0,
+SPAG7,no,0,,0,10817,10817,11095,AKO BPJ DMA DWE EGM,10849,0,
+STK24,no,0,,0,19939,19939,20122,BPJ DMA,20007,0,
+TMED4,no,0,,0,-5917,-6186,-5917,AKO DMA DWE EGM,-5924,0,
+TMSB10,yes,1,BPJ,1,-5,-248,-5,BPJ,20072,0,

@@ -1,0 +1,46 @@
+{
+  "notebook": "ms09_recurrence.ipynb",
+  "decision": "docs/decisions/100-mixscale-series-protocol.md",
+  "sources": [
+    "scripts/ms/recurrence.py",
+    "scripts/ms/planted_sensitivity.py",
+    "src/ogfg/ms_recurrence.py",
+    "config/mixscale_series_v1.yml",
+    "docs/decisions/100-mixscale-series-protocol.md",
+    "docs/decisions/102-recurrence-depth-reading.md"
+  ],
+  "runs": {
+    "recurrence": "20261024T052432Z_ms_recurrence",
+    "planted": "20261024T053323Z_ms_planted_sensitivity"
+  },
+  "order": [
+    "intro",
+    "[setup]",
+    "s1_objects",
+    "s1_read",
+    "s2_f4",
+    "[f4]",
+    "s2_read",
+    "s3_variants",
+    "[panel_statistics]",
+    "[fig_panel]",
+    "s3_read",
+    "s3b_classes",
+    "[classes]",
+    "s3b_read",
+    "s4_f5",
+    "[f5]",
+    "s4_read",
+    "s5_planted",
+    "[planted]",
+    "[fig_planted]",
+    "s5_read",
+    "s6_illustrations",
+    "[illustrations]",
+    "s6_read",
+    "summary",
+    "questions",
+    "[save]",
+    "sources"
+  ]
+}

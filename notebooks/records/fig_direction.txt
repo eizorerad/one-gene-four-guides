@@ -1,0 +1,52 @@
+1 = perpendicular
+0 = same direction
+same guide, second sample of cells
+another guide of the same gene
+Diamonds mark CTBP1 and PDHA1
+Descriptive threshold (0.75)
+(a)
+CTBP1
+RPL29
+PDHA1
+NDUFV2
+MPG
+SPAG7
+STK24
+EPB41L2
+IFT25
+SH3KBP1
+COTL1
+GNG5
+MGAT4B
+TMSB10
+ETHE1
+TMED4
+Mean cosine distance
+0.00
+0.25
+0.50
+0.75
+1.00
+2
+20
+10
+3
+Expected by
+chance (2.5)
+(b)
+COTL1 guide and cell count
+g1
+1,148
+g2
+735
+g3
+1,656
+g4
+1,486
+Programmes above the 95th
+control percentile (of 50)
+0
+5
+10
+15
+20

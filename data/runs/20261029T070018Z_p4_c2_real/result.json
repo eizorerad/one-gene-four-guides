@@ -1,0 +1,57 @@
+{
+  "reading": "rejection, narrow reading",
+  "admission_reading": "narrow",
+  "decision": {
+    "T": 0.005569265823249079,
+    "p": 0.0052,
+    "exceedances": 25,
+    "B": 4999,
+    "p_mc_interval": [
+      0.0032389200614674866,
+      0.007373668891428027
+    ],
+    "rank": 1,
+    "rank_at_cap": false
+  },
+  "primary": {
+    "T": 0.004728505225388282,
+    "p": 0.018,
+    "exceedances": 89,
+    "B": 4999,
+    "p_mc_interval": [
+      0.014321489345347568,
+      0.021863709434576516
+    ],
+    "rank": 2,
+    "rank_at_cap": false
+  },
+  "equal_weight": {
+    "T": 0.009687422050355485,
+    "p": 0.005,
+    "rank": 0,
+    "at_cap": false
+  },
+  "selection_ranks": [
+    2,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    2,
+    1,
+    1
+  ],
+  "seconds": 578.7625613212585
+}

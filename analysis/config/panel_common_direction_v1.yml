@@ -1,0 +1,20 @@
+analysis_id: panel_common_direction_v1
+targets: [COTL1, CTBP1, EPB41L2, ETHE1, GNG5, IFT25, MGAT4B, MPG, NDUFV2, PDHA1, RPL29, SH3KBP1, SPAG7, STK24, TMED4, TMSB10]
+settings:
+  seed: 20260908
+  construction: 60
+  reference: 60
+  repeats: 100
+  fit_fraction: 0.4
+  splits: 20
+  simulations: 250
+  scenarios: [fitted, original_norms, zero]
+  detection_fraction: 0.01
+  programme_min_genes: 10
+previous_run: results/runs/20260909T123453Z_notebook06
+protocol: docs/protocol/panel-common-direction-v1.md
+decision: docs/decisions/008-panel-and-script-workflow.md
+limits:
+  wall_seconds: 1200
+  numerical_threads: 1
+  max_tracked_file_bytes: 5000000

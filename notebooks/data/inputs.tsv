@@ -1,0 +1,34 @@
+name	sha256	bytes	what
+guide_features.csv	53578ac5ad422b6781cbe0789f176f18075932fed5c4f01d9280a136c4a8e98d	40311	64 guides: position, knockdown with interval, cells
+heterogeneity.csv	b75e57e88e120bea491dd9ee52702798cf99e00bce5501d60ad590b0fa317cfe	3649	16 genes: do the four guides differ in knockdown
+association_A.csv	06ecce5c1cd32da446a64a956d2c82e70a1244fa1a8f6add0a3476e3ce562c29	2298	features against knockdown depth within genes
+knockdown_tests.csv	51d92b8c291284ed5a95611d979aa16170ef0d3b558a8a7e89b849c69fcab0ab	439	the four association tests with Holm p
+knockdown_verdicts.csv	a5a93cfb5f1ba3a8e01a2e4e5d398c999bcc1fd4f0c650c7c6e80c49a01aa05c	1858	16 genes: knockdown verdicts
+guide_table.csv	cf1d977f933a3d4eb751b11441583246daebad85bb1f8768bd1bc4b5c8387f87	12738	64 guides: cells, knockdown
+data_overview.csv	155243227e1a116e5acc9340bab71633b222d6de6bdd92f7892ddb1be442faeb	306	the capture in numbers
+panel_N120.csv	2a7cd8b31199dab83638d2012af2b53bb2c4a8f4f3f2b0742ce65641529a5483	4505	16 genes: same and other distance at 120 + 60 cells
+cotl1_map.csv	f0c23728063075b09ec5e491183ce2a26243ab5ecfec9a8500147fdc3b612a34	3819	COTL1 programme map, 50 programmes x 4 guides
+pdha1_rpl29_maps.csv	f96986751fcf42fdd128fa5dcd1863d72b3e94c44355212a1cf11dc7f983a4b0	8161	PDHA1 and RPL29 programme maps
+cotl1_fake_guides.json	7720b70e04a7b446e028b835d4e1e9100c19f3168812af3ddc2bc487cb24fe5c	2369	fake-guide level and counts of the COTL1 map
+moved_genes_panel_summary.csv	37f201b3dbf419a22d0797dd96adc978d33a6a7eeb05283d9cfa6a07705700ba	9064	80 panels (16 genes x g1-g4 and controls): genes moved
+moved_genes_gene_patterns.csv	90f8d768acc7e059f8a86aa6978c1df11095ec6a3baab2886ce7cbd342bb6689	612	16 genes: moved genes per guide and the pattern
+moved_genes_cells_per_guide.csv	a1a065b15850dd3f4e0164c30176787464b89a582fa2d3744e117806af7c0c2d	799	16 genes: cells per guide and the equal N
+volcano_COTL1.csv.gz	1f6184815f77b6b15d06d0f6d2c2906fa61235eee0bf61df18b116d3fbc52710	2842035	COTL1: every tested gene in g1-g4 and controls
+near_match_recount.tsv	3ebabcbdd9d96b1d2222a7c294985948e6c5464fe27dab4fef9d6bc2146089de	168	decreases by class of promoter near-match
+near_match_by_guide.tsv	247fddddf0f8948d4e1bc46150902ba7fc150b55d8d1333455e784a6bd13e02f	3211	64 guides: decreases at near-match promoters
+near_match_pairs.tsv	513b2c5447b6263c0c69d0a314c18b0ac7d0bff5c60c45e85d390a06527ba2c6	3284	30 guide-gene pairs with a near-match site
+ctcf_near_tss.csv	ed74f35ed031f67fd511f8b2990c25f4f8bbcce5b035269d924aa510b9728966	1037	16 genes: CTCF peaks near the gene start and under the guides
+ctcf_guides.csv	356629896e2f3d2c2ddb30031a79b7bb597537df7a0bcb0e47b1ba29626ea9dd	16966	64 guides: CTCF signal at the guide, position, knockdown
+ctcf_guide_level.csv	ea3ebb8737818e42768d9714e2adf3cfa1fef8cde080bc5a95e1f1e81eed35fb	6103	64 guides: knockdown and CTCF signal at the footprint
+ctcf_endpoints.csv	69cb7584342fa71ecffccb30dc600f813e9e9914de49998f6e5c5f512fc8c30e	244	CTCF against knockdown: mean rho, p, Holm
+ctcf_signal_tests.csv	3b61e9878ea690754de9546843d328f9aa185f05e46ff941f2feb6b66febb3db	860	CTCF against knockdown: all sets
+ctcf_mrna_by_guide.csv	c6df839f11244a874ad983f41bd93f265aeca086367568b9c95fd8ab1ca21764	7575	64 guides: change of CTCF RNA
+ctcf_mrna_summary.csv	bc80d7ac905183b3c32d2c72ff2d9ca5f2041a94e6818ad535998a98fa558c0f	304	CTCF regulon readout: candidates among guides
+ctcf_mrna_power.csv	e7068a1ebe61ebd92d64b156d3af93f323aaa3d2e378fb40d53b98fd84e7907f	91	power of the CTCF RNA readout
+cotl1_locator_lanes.csv	4ccebfc89ce9c92351f0802ee0a26ce200625755e598f054ed09447bc218b0dc	203579	COTL1 locator: DNase, H3K4me3, H3K27ac, CTCF per base
+cotl1_locator_cpg.csv	756c052fb1caa47f145ae877422bb54c4dad6e63c60d74baee309a237b6e7078	2528	COTL1 locator: DNA methylation per CpG (WGBS)
+cotl1_locator_elements.csv	931f6b0b1573fa962bdef690423017b04970922158e078ba434291b6bc9bf77e	161	COTL1 locator: regulatory elements
+cotl1_locator_ctcf_peaks.csv	c9ada97d40a6d0f3738a3c3738950507594c63b95497ef5a0ec89712b81ca347	279	COTL1 locator: CTCF peaks in range
+ctcf_gene_overview.csv	1e26df02f6be6c9711015affb0b325ded40195653a275ebbfbd19199a3daa188	2251	16 genes: CTCF peaks in the map window, guides inside a peak, CTCF regions within 100 kb
+ctcf_collinearity.csv	3f34997b3c3c1ad2bafbe9aa535525604e383671c6c58b5bb4abbefdfb14dd84	1324	within genes: CTCF signal against guide position and other features (rho)
+ctcf_per_experiment.csv	077def08cfb111e28db18952017949aced9a1db66dc8f45d4510bc27d6f4ae9b	689	CTCF against knockdown, one row per CTCF experiment

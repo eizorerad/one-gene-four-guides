@@ -1,0 +1,7 @@
+{
+  "collection_run": "results/runs/20261018T193546Z_external_direction_collect",
+  "collection_manifest_sha256": "137db11508995b94aa7b7813e4b15b3b0c16b56fa2de758f1c806ef80a1b36be",
+  "cache_index": "results/runs/20261018T193546Z_external_direction_collect/cache_index.csv",
+  "preparation_job": "235529",
+  "protocol": "docs/protocol/external-composition-v1.md"
+}

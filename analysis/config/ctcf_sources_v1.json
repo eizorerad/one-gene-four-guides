@@ -1,0 +1,478 @@
+{
+ "_about": "Public K562 CTCF, cohesin (RAD21, SMC3) ChIP-seq and Hi-C loop/domain files of the CTCF task (agent/ctcf/TASK.md, decision 300). Metadata copied from each file's ENCODE portal record by scripts/ctcf/build_sources_config.py; scripts/ctcf/fetch_ctcf_k562.py downloads every file into data/raw/ctcf_k562/ and checks size and md5. All GRCh38. Motif collections are not downloaded: the JASPAR 2026 and HOCOMOCO 14 files of notebook 10 (cache/tf_motifs_v1/raw, sha256 in results/runs/20260930T182114Z_nb10_motifs/download_manifest.json) are reused.",
+ "retrieved": "2026-10-29",
+ "retrieved_utc": "2026-10-29T18:38:04+00:00",
+ "total_bytes": 3245842360,
+ "encode_files": [
+  {
+   "accession": "ENCFF979PWH",
+   "kind": "CTCF signal",
+   "role": "fold change over control, reps 1+2, ENCSR000AKO (Broad)",
+   "experiment": "ENCSR000AKO",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 502671302,
+   "md5sum": "4a1da9d7819bc622c27cd60950d28abb",
+   "date_created": "2020-09-26",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF979PWH/@@download/ENCFF979PWH.bigWig",
+   "filename": "ENCFF979PWH.bigWig"
+  },
+  {
+   "accession": "ENCFF736UDR",
+   "kind": "CTCF signal",
+   "role": "fold change over control, reps 1+2, ENCSR000BPJ (HAIB); the CTCF track of the ENCODE4 K562 cCREs",
+   "experiment": "ENCSR000BPJ",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 558925400,
+   "md5sum": "efdffd41fd1dcb4d82c394e64586e8c5",
+   "date_created": "2020-09-26",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF736UDR/@@download/ENCFF736UDR.bigWig",
+   "filename": "ENCFF736UDR.bigWig"
+  },
+  {
+   "accession": "ENCFF682MFJ",
+   "kind": "CTCF signal",
+   "role": "fold change over control, reps 1+2, ENCSR000EGM (Stanford)",
+   "experiment": "ENCSR000EGM",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 739750131,
+   "md5sum": "85d87e61e8bf715abadd94b89adfc9ce",
+   "date_created": "2020-09-25",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF682MFJ/@@download/ENCFF682MFJ.bigWig",
+   "filename": "ENCFF682MFJ.bigWig"
+  },
+  {
+   "accession": "ENCFF534ITO",
+   "kind": "CTCF signal",
+   "role": "fold change over control, reps 1+2, ENCSR000DWE (UW)",
+   "experiment": "ENCSR000DWE",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 326130045,
+   "md5sum": "99c77c260949465526160ce2b1048f43",
+   "date_created": "2020-09-25",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF534ITO/@@download/ENCFF534ITO.bigWig",
+   "filename": "ENCFF534ITO.bigWig"
+  },
+  {
+   "accession": "ENCFF110AJS",
+   "kind": "CTCF signal",
+   "role": "fold change over control, reps 1+2+3, ENCSR000DMA (UTA)",
+   "experiment": "ENCSR000DMA",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2,
+    3
+   ],
+   "file_size": 295329814,
+   "md5sum": "bf98be016013f7ca207ddc3d5f543617",
+   "date_created": "2020-09-26",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF110AJS/@@download/ENCFF110AJS.bigWig",
+   "filename": "ENCFF110AJS.bigWig"
+  },
+  {
+   "accession": "ENCFF769AUF",
+   "kind": "CTCF peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000AKO (as notebook 10)",
+   "experiment": "ENCSR000AKO",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 919491,
+   "md5sum": "7d086cac19c5311a77b7e21e3d931435",
+   "date_created": "2020-09-26",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF769AUF/@@download/ENCFF769AUF.bed.gz",
+   "filename": "ENCFF769AUF.bed.gz"
+  },
+  {
+   "accession": "ENCFF792OOT",
+   "kind": "CTCF peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000BPJ (as notebook 10)",
+   "experiment": "ENCSR000BPJ",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 701728,
+   "md5sum": "ad87c1cbdd578aeaf1adf55455a4b6ce",
+   "date_created": "2020-09-26",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF792OOT/@@download/ENCFF792OOT.bed.gz",
+   "filename": "ENCFF792OOT.bed.gz"
+  },
+  {
+   "accession": "ENCFF901CBP",
+   "kind": "CTCF peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000EGM (as notebook 10)",
+   "experiment": "ENCSR000EGM",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 890277,
+   "md5sum": "1217ff33657577191b73110a4348f6e4",
+   "date_created": "2020-09-25",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF901CBP/@@download/ENCFF901CBP.bed.gz",
+   "filename": "ENCFF901CBP.bed.gz"
+  },
+  {
+   "accession": "ENCFF778KEG",
+   "kind": "CTCF peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000DWE (as notebook 10)",
+   "experiment": "ENCSR000DWE",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 633611,
+   "md5sum": "c662234b931bec17ce175f59945c2e2b",
+   "date_created": "2020-09-25",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF778KEG/@@download/ENCFF778KEG.bed.gz",
+   "filename": "ENCFF778KEG.bed.gz"
+  },
+  {
+   "accession": "ENCFF871HJT",
+   "kind": "CTCF peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000DMA (as notebook 10)",
+   "experiment": "ENCSR000DMA",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2,
+    3
+   ],
+   "file_size": 813027,
+   "md5sum": "7e858c2e1a231dbe8d822bcf1f35d0d2",
+   "date_created": "2020-09-26",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF871HJT/@@download/ENCFF871HJT.bed.gz",
+   "filename": "ENCFF871HJT.bed.gz"
+  },
+  {
+   "accession": "ENCFF652NKM",
+   "kind": "RAD21 signal",
+   "role": "fold change over control, reps 1+2, ENCSR000BKV (HAIB, untagged)",
+   "experiment": "ENCSR000BKV",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 369331508,
+   "md5sum": "30f0050202e3d78ae04b5efa0b0a5e98",
+   "date_created": "2020-12-10",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF652NKM/@@download/ENCFF652NKM.bigWig",
+   "filename": "ENCFF652NKM.bigWig"
+  },
+  {
+   "accession": "ENCFF960TEU",
+   "kind": "RAD21 peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000BKV (HAIB, untagged)",
+   "experiment": "ENCSR000BKV",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 671078,
+   "md5sum": "33cb157dd43456cdce5341bff6b2ed05",
+   "date_created": "2020-12-10",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF960TEU/@@download/ENCFF960TEU.bed.gz",
+   "filename": "ENCFF960TEU.bed.gz"
+  },
+  {
+   "accession": "ENCFF872XHJ",
+   "kind": "RAD21 peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000FAD (Yale, untagged)",
+   "experiment": "ENCSR000FAD",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 276524,
+   "md5sum": "7381080231db6bade0edee20376a20ff",
+   "date_created": "2020-12-12",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF872XHJ/@@download/ENCFF872XHJ.bed.gz",
+   "filename": "ENCFF872XHJ.bed.gz"
+  },
+  {
+   "accession": "ENCFF439DYW",
+   "kind": "RAD21 peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR942XQI (Stanford, tagged RAD21)",
+   "experiment": "ENCSR942XQI",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 931321,
+   "md5sum": "7434a5979f3196b2ec6963fafb747df2",
+   "date_created": "2022-08-24",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF439DYW/@@download/ENCFF439DYW.bed.gz",
+   "filename": "ENCFF439DYW.bed.gz"
+  },
+  {
+   "accession": "ENCFF057JFH",
+   "kind": "RAD21 peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR879KXD (Stanford, tagged RAD21)",
+   "experiment": "ENCSR879KXD",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 566848,
+   "md5sum": "0e638759eb09e8d0825d3d124b2c77d6",
+   "date_created": "2020-07-02",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF057JFH/@@download/ENCFF057JFH.bed.gz",
+   "filename": "ENCFF057JFH.bed.gz"
+  },
+  {
+   "accession": "ENCFF469OWD",
+   "kind": "SMC3 signal",
+   "role": "fold change over control, reps 1+2, ENCSR000EGW (Stanford), 2021 processing",
+   "experiment": "ENCSR000EGW",
+   "file_format": "bigWig",
+   "file_format_type": null,
+   "output_type": "fold change over control",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 441656072,
+   "md5sum": "9fe543fd57cc20af22d2b786a50dcc95",
+   "date_created": "2021-01-06",
+   "preferred_default": null,
+   "url": "https://www.encodeproject.org/files/ENCFF469OWD/@@download/ENCFF469OWD.bigWig",
+   "filename": "ENCFF469OWD.bigWig"
+  },
+  {
+   "accession": "ENCFF289LLT",
+   "kind": "SMC3 peaks",
+   "role": "conservative IDR thresholded peaks, ENCSR000EGW (Stanford), 2021 processing",
+   "experiment": "ENCSR000EGW",
+   "file_format": "bed",
+   "file_format_type": "narrowPeak",
+   "output_type": "conservative IDR thresholded peaks",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 454877,
+   "md5sum": "c98b3608449cae78eefcd286ec815692",
+   "date_created": "2021-01-06",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF289LLT/@@download/ENCFF289LLT.bed.gz",
+   "filename": "ENCFF289LLT.bed.gz"
+  },
+  {
+   "accession": "ENCFF134HIZ",
+   "kind": "Hi-C loops",
+   "role": "loops, in situ Hi-C ENCSR545YBD, preferred default (2021 processing)",
+   "experiment": "ENCSR545YBD",
+   "file_format": "bedpe",
+   "file_format_type": null,
+   "output_type": "loops",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "file_size": 584314,
+   "md5sum": "608ce57b0552eab6171240adae331bb3",
+   "date_created": "2021-10-28",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF134HIZ/@@download/ENCFF134HIZ.bedpe.gz",
+   "filename": "ENCFF134HIZ.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF693XIL",
+   "kind": "Hi-C loops",
+   "role": "loops, in situ Hi-C ENCSR545YBD, preferred default (2022 processing)",
+   "experiment": "ENCSR545YBD",
+   "file_format": "bedpe",
+   "file_format_type": null,
+   "output_type": "loops",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "file_size": 900362,
+   "md5sum": "ae663464bdbe60998e422254ea0dac2c",
+   "date_created": "2022-10-10",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF693XIL/@@download/ENCFF693XIL.bedpe.gz",
+   "filename": "ENCFF693XIL.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF173VDJ",
+   "kind": "Hi-C domains",
+   "role": "contact domains, in situ Hi-C ENCSR545YBD, preferred default (2021 processing)",
+   "experiment": "ENCSR545YBD",
+   "file_format": "bedpe",
+   "file_format_type": null,
+   "output_type": "contact domains",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "file_size": 311882,
+   "md5sum": "7747095d4dcb54304101f3ce57817674",
+   "date_created": "2021-10-28",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF173VDJ/@@download/ENCFF173VDJ.bedpe.gz",
+   "filename": "ENCFF173VDJ.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF271SAF",
+   "kind": "Hi-C domains",
+   "role": "contact domains, in situ Hi-C ENCSR545YBD, preferred default (2022 processing)",
+   "experiment": "ENCSR545YBD",
+   "file_format": "bedpe",
+   "file_format_type": null,
+   "output_type": "contact domains",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "file_size": 299666,
+   "md5sum": "80e31b2bf8af3c8bff0e4c71a1a9c8dd",
+   "date_created": "2022-10-10",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF271SAF/@@download/ENCFF271SAF.bedpe.gz",
+   "filename": "ENCFF271SAF.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF256ZMD",
+   "kind": "Hi-C loops",
+   "role": "loops, intact Hi-C ENCSR479XDG, preferred default",
+   "experiment": "ENCSR479XDG",
+   "file_format": "bedpe",
+   "file_format_type": null,
+   "output_type": "loops",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 2869470,
+   "md5sum": "47a1aa77c97c340234a1da38a21b8c62",
+   "date_created": "2022-05-15",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF256ZMD/@@download/ENCFF256ZMD.bedpe.gz",
+   "filename": "ENCFF256ZMD.bedpe.gz"
+  },
+  {
+   "accession": "ENCFF126GED",
+   "kind": "Hi-C domains",
+   "role": "contact domains, intact Hi-C ENCSR479XDG, preferred default",
+   "experiment": "ENCSR479XDG",
+   "file_format": "bedpe",
+   "file_format_type": null,
+   "output_type": "contact domains",
+   "assembly": "GRCh38",
+   "biological_replicates": [
+    1,
+    2
+   ],
+   "file_size": 223612,
+   "md5sum": "132294d495cc92f9155d0d12dab8c2e6",
+   "date_created": "2022-05-15",
+   "preferred_default": true,
+   "url": "https://www.encodeproject.org/files/ENCFF126GED/@@download/ENCFF126GED.bedpe.gz",
+   "filename": "ENCFF126GED.bedpe.gz"
+  }
+ ]
+}

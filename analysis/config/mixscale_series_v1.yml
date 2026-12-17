@@ -1,0 +1,97 @@
+# Mixscale notebook series (Jiang et al. 2025, Zenodo 10520190; CRISPRi; six lines x five stimuli),
+# protocol docs/protocol/mixscale-series-v1.md. Frozen by decision 100 (sha256 sibling); fixed from cell counts, NT-only
+# summaries and synthetic calibrations before any response vector of this series. Changes after the freeze: amendment + decision + consultation.
+protocol: docs/protocol/mixscale-series-v1.md
+contract_snapshot: docs/protocol/snapshots/mixscale-task-d16c13f.md
+exports: data/interim/mixscale_<line>_<pathway>
+convert_runs: {TGFB: results/runs/20261023T132507Z_ms_convert_TGFB, IFNG: results/runs/20261023T133001Z_ms_convert_IFNG,
+               IFNB: results/runs/20261023T133531Z_ms_convert_IFNB, TNFA: results/runs/20261023T134346Z_ms_convert_TNFA,
+               INS: results/runs/20261023T135229Z_ms_convert_INS}
+audit_run: results/runs/20261023T142046Z_ms_audit
+seed: 20260908
+repeats: 100
+splits: 20
+fit_share: 0.4
+lines: [A549, BXPC3, HAP1, HT29, K562, MCF7]     # line index 0..5
+pathways: [IFNB, IFNG, INS, TGFB, TNFA]          # pathway index 0..4
+primary_arm: K562
+secondary_arms: [A549, BXPC3, HAP1, HT29, MCF7]
+gene_number: "100 * pathway index + index of the target in the sorted targets of the pathway object (notebook 13)"
+guide_number: "k - 1 from <target>g<k>"
+gene_global: "index in the sorted list of all 218 targeting genes"
+stratum_index: "5 * line index + pathway index"
+budgets:            # reference + build cells per guide
+  B120: {reference: 60, build: 120, need: 180, role: primary_part1}
+  B60m: {reference: 60, build: 60, fit_reserve: "floor(0.4 n)", rule: "n - floor(0.4 n) >= 120 (n >= 199)", role: primary_model_transfer}
+  B60: {reference: 60, build: 60, need: 120, role: secondary_coverage}
+pool_rule: {tolerance: 0.015, ours: 5060, threshold: 0.75, minimum_pool: {B120: 832, B60: 613, B60m: 613}}
+classes:
+  M: "NT-subtracted measurement (Part 1, closed form, Tests 1-2, model, envelope, transfer, representations, replicate / cross-line same): pool rule at the analysis budget + integrity"
+  W: "within-gene contrasts and cross-stratum recurrence: integrity only; each guide >= 100 cells"
+class_W_min_cells_per_guide: 100
+strata_M_B120: [BXPC3_IFNB, HAP1_IFNB, HT29_IFNB, MCF7_IFNB, BXPC3_IFNG, HT29_IFNG, BXPC3_INS, HAP1_INS, HT29_INS, K562_INS, MCF7_INS, A549_TGFB, HT29_TGFB, BXPC3_TNFA, HAP1_TNFA, HT29_TNFA, K562_TNFA, MCF7_TNFA]   # 18; A549_TNFA smallest pool 828
+strata_M_B60: [A549_INS, A549_TGFB, A549_TNFA, BXPC3_IFNB, BXPC3_IFNG, BXPC3_INS, BXPC3_TNFA, HAP1_IFNB, HAP1_INS, HAP1_TGFB, HAP1_TNFA, HT29_IFNB, HT29_IFNG, HT29_INS, HT29_TGFB, HT29_TNFA, K562_INS, K562_TNFA, MCF7_IFNB, MCF7_INS, MCF7_TNFA]   # 21
+strata_W: all 30 (integrity passed in every stratum)
+control_pools: {recipe: alt_representation.control_pools, seed_pattern: "SeedSequence([20260908, k]) per NT guide sorted by name"}
+representation:
+  normalisation: log1p(1e4 * x / L), L all-gene total (= recomputed CSC column sums)
+  measurable_min_fraction_calibration_nt: 0.01
+  gmt: data/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt
+  symbol_match: exact
+  exclude_target: true
+  min_genes: 10
+  per_stratum: true
+  cross_stratum: "programmes retained in both strata after target exclusion; each in its own stratum's z units"
+  sensitivity_common_membership: "both strata scored on the intersection of measurable members per programme"
+  depth_adjusted: depth_adjust.residualise on calibration NT (secondary variant)
+  sensitivity_stimulus_dropped:
+    IFNB: [HALLMARK_INTERFERON_ALPHA_RESPONSE, HALLMARK_INTERFERON_GAMMA_RESPONSE]
+    IFNG: [HALLMARK_INTERFERON_ALPHA_RESPONSE, HALLMARK_INTERFERON_GAMMA_RESPONSE]
+    TNFA: [HALLMARK_TNFA_SIGNALING_VIA_NFKB, HALLMARK_INFLAMMATORY_RESPONSE]
+    TGFB: [HALLMARK_TGF_BETA_SIGNALING]
+    INS: [HALLMARK_PI3K_AKT_MTOR_SIGNALING, HALLMARK_MTORC1_SIGNALING]
+threshold_same: 0.75
+test1: {reproduced_if_f_above: 0.5, min_units: 10}
+test2: {mad_reproduced: 0.05, mad_fail: 0.08, r_reproduced: 0.95, r_fail: 0.90, min_guides: 30, min_sd_pred: 0.10}
+knockdown: {informative_detection: 0.10, bootstrap: 2000, seed_tag: 1601}
+l7_thinning: {min_umi: 6000, kept: [0.5, 0.25], seed_tag: 77, count: "programmes whose mean decreases from kept 1 to 0.5", reproduced_min_programmes: 45, fail_below: 35, arm_rule: "majority of available strata; >= 2 available strata (thinning) and >= 2 strata with >= 10 guides (rho)", min_nt_cells: 100, guide_level: "Spearman within stratum (>= 10 guides), median over strata", rho_reproduced: 0.5}
+l3: {aggregation: "per-split mean over repeats of the paired delta-cos (k = 2 minus k = 1)", sensitivity: median, gain_set: "all 20 splits negative", D_membership: "unknown if an unavailable split could make the unit above in 20/20; indeterminate if unknown memberships could change the verdict", coverage_gate: "as l5a"}
+l5a: {envelope: "highest 95 % quantile over 20 splits of original_norms", min_model_units: 10, min_available_splits: 15, bounds: "lower |D| / units; upper (|D| + units with any unavailable split) / units"}
+l8: {statistic: "Cochran Q of the three guides knockdowns", se: "guide-only bootstrap (2,000)", correction: Holm}
+l6_panels: {test: rank_sum_two_sided, bh_q: 0.05, one_guide: {leader_min: 20, ratio: 5}, sibling_direct_check: true, depth_matched_controls: "10 bins of log10 UMI at calibration quantiles"}
+l9: {associations: [signed_tss_offset, spacer_gc], knockdown: "centred within gene x stratum; equal weights over strata informative for all three guides", estimand: "mean over genes of the within-gene Spearman correlation (01.6 implementation); p by permuting the three guides within genes", holm: true, planted: [0.3, 0.5, 0.7]}
+class_W_tests:   # protocol §7, revised after consultation 101 and calibrations v2-v4; code src/ogfg/ms_recurrence.py
+  calibration_runs: [20261023T150555Z, 20261023T151357Z, 20261023T153350Z, 20261023T153353Z, 20261023T153356Z, 20261023T155318Z, 20261023T155321Z, 20261023T155324Z, 20261023T160005Z, 20261023T160008Z, 20261023T160011Z, 20261023T160014Z]   # _ms_recurrence_calibration
+  eligibility: "integrity passed; each of the gene's three guides >= 100 cells in the stratum"
+  objects:
+    private_response: "guide mean minus the pooled mean of the two sibling guides"
+    nt_axis: "u = (pooled mean - construction NT mean) / norm (undefined if norm <= 1e-12)"
+    within_axis: "first right singular vector of the 3 x P private responses (unidentified if s1 <= s2 (1 + 1e-8))"
+    whitening: "per pair: ((Sigma_s + Sigma_t) / 2)^(-1/2) on the common programmes; Sigma = OAS-shrunk covariance of calibration-NT z"
+    residual_T2b: "private response off its own stratum's NT axis (descriptive only)"
+    residual_T2c: "private response off its own stratum's within-gene axis (NT-free; descriptive)"
+    residual_T2d: "private response off span(within-gene axis, NT axis), each stratum's own (exploratory primary residual)"
+    residual_T2e: "T2d on pairs whose strata are both anchored (whitened ||d|| >= 3 x noise length); not used"
+  statistics: {T1: "cos(p_gs, p_gt)", T2a: "cosine of centred strength triples (p . u)", T2a_KD: "cosine of centred knockdown triples",
+               T2b: "cos(rho_gs, rho_gt), descriptive", T2c: "cos(sigma_gs, sigma_gt), descriptive", T2d: "exploratory"}
+  nulls:
+    pairing: "guide identities permuted independently per stratum"
+    sign_flip: "each stratum's vector set (T1, residuals) or centred triple (T2a, KD) times an independent random sign"
+  decision: {all: "intersection-union: max(p_pairing, p_flip)", T2d: "exploratory (N2x)", T2c: descriptive, T2b: descriptive, T2e: "not used", T2f: "not used"}
+  draws: 10000
+  seed_tag: 9500
+  undefined: "stratum with undefined / unidentified axis leaves the statistic for that gene; a pair with any undefined 3 x 3 entry is dropped in observed and null alike"
+  tests: {N1: T1, N2a: T2a, N2a_KD: T2a_KD, N3: "T1 on same-line, different-pathway pairs", N2x_exploratory: T2d}
+  family_F4_holm: [N1, N2a, N2a_KD, N3]
+  per_gene_F5: {statistic: T2d, exploratory: true, min_strata: 8, correction: BH, sensitivity: BY, q: 0.05, note: "q-values are exploratory summaries without guaranteed FDR"}
+  planted_sensitivity: {lambda: [0.0, 0.5, 1.0, 2.0], vector: "orthogonal to the joint span of the gene's stratum directions where possible", sparse: "one guide in 25 % of genes", widespread: "every guide", draws: 200, null_draws: 1000}
+  sensitivities: [depth_adjusted, common_membership, strata_admitted_B60_only, stimulus_programmes_dropped,
+                  within_platform_rep2_only, within_platform_rep1_only, replicate_balanced, unwhitened,
+                  within_guide_covariance_whitening, without_sublibrary_flagged_strata]
+  sublibrary_flagged_strata: [A549_TGFB, BXPC3_IFNG, BXPC3_TNFA, HAP1_TGFB, HT29_TGFB]
+worked_examples:
+  ms01_gene: "available at B120 in K562 TNFA; most M-gated B120 strata; ties alphabetical -> FOS (10, tied with IRF1)"
+  ms03_pair: "ms02 K562 model units, split 0 B60m: among same <= 0.75, largest E and smallest |E|"
+  dominant_guide: "largest R from ms02's k = 1 decomposition, excluding the pair"
+  ms09_genes: "among genes with >= 8 eligible strata: smallest intersection-union p of T2d (ties: largest T2d), and the median T2d"
+function_panels: see protocol section 5.1

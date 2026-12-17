@@ -1,0 +1,405 @@
+{
+ "name": "fig_cotl1",
+ "kind": "figure",
+ "what": "COTL1: volcano plots of the four guides and of control cells at 795 cells each, and the share of genes that went down by how closely a promoter site matches the guide, over all 64 guides.",
+ "notebook": "fig_cotl1.ipynb",
+ "cell_id": "cell-08",
+ "output_index": 0,
+ "file": "source/figures/fig_cotl1.png",
+ "sha256": "28236d2a9565deae90d554edbf27e67bc4845258b2541050ac68166d50369263",
+ "pixels": [
+  1890,
+  685
+ ],
+ "mm": [
+  160,
+  58
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0,
+  9.0
+ ],
+ "text_objects": 66,
+ "inputs": [
+  {
+   "file": "volcano_COTL1.csv.gz",
+   "sha256": "1f6184815f77b6b15d06d0f6d2c2906fa61235eee0bf61df18b116d3fbc52710",
+   "rows": 42240,
+   "columns_used": [
+    "gene",
+    "log2fc",
+    "z",
+    "log10q",
+    "panel",
+    "is_target",
+    "moved",
+    "site_mismatches",
+    "near_target"
+   ]
+  },
+  {
+   "file": "moved_genes_panel_summary.csv",
+   "sha256": "37f201b3dbf419a22d0797dd96adc978d33a6a7eeb05283d9cfa6a07705700ba",
+   "rows": 80,
+   "columns_used": [
+    "gene",
+    "panel",
+    "N",
+    "down",
+    "up",
+    "hits",
+    "target log2fc (N cells)"
+   ]
+  },
+  {
+   "file": "near_match_recount.tsv",
+   "sha256": "3ebabcbdd9d96b1d2222a7c294985948e6c5464fe27dab4fef9d6bc2146089de",
+   "rows": 4,
+   "columns_used": [
+    "class",
+    "pairs",
+    "down",
+    "share"
+   ]
+  },
+  {
+   "file": "near_match_by_guide.tsv",
+   "sha256": "247fddddf0f8948d4e1bc46150902ba7fc150b55d8d1333455e784a6bd13e02f",
+   "rows": 64,
+   "columns_used": [
+    "target",
+    "guide",
+    "panel_down",
+    "pairs_exact",
+    "down_exact",
+    "pairs_1to2",
+    "down_1to2",
+    "pairs_3",
+    "down_3",
+    "down_1to3",
+    "down_at_any_site"
+   ]
+  },
+  {
+   "file": "near_match_pairs.tsv",
+   "sha256": "513b2c5447b6263c0c69d0a314c18b0ac7d0bff5c60c45e85d390a06527ba2c6",
+   "rows": 30,
+   "columns_used": [
+    "class",
+    "guide",
+    "target",
+    "gene",
+    "mismatches",
+    "went_down",
+    "same_place_as_own_site"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "genes_tested_per_panel",
+   "value": "8,448",
+   "where": "volcano_COTL1.csv.gz: rows per panel"
+  },
+  {
+   "key": "cells_per_panel",
+   "value": "795",
+   "where": "moved_genes_panel_summary.csv: N, rows of COTL1"
+  },
+  {
+   "key": "q_threshold",
+   "value": "0.05",
+   "where": "volcano_COTL1.csv.gz: moved is log10q below log10 of 0.05"
+  },
+  {
+   "key": "rows_where_moved_is_not_q_below_threshold",
+   "value": "0",
+   "where": "volcano_COTL1.csv.gz: moved against log10q, all 42,240 rows"
+  },
+  {
+   "key": "moved_g1",
+   "value": "0",
+   "where": "volcano_COTL1.csv.gz: moved, panel g1, target left out"
+  },
+  {
+   "key": "moved_g2",
+   "value": "53",
+   "where": "volcano_COTL1.csv.gz: moved, panel g2, target left out"
+  },
+  {
+   "key": "moved_g3",
+   "value": "4",
+   "where": "volcano_COTL1.csv.gz: moved, panel g3, target left out"
+  },
+  {
+   "key": "moved_g4",
+   "value": "2",
+   "where": "volcano_COTL1.csv.gz: moved, panel g4, target left out"
+  },
+  {
+   "key": "moved_controls",
+   "value": "0",
+   "where": "volcano_COTL1.csv.gz: moved, panel controls, target left out"
+  },
+  {
+   "key": "down_g2",
+   "value": "23",
+   "where": "volcano_COTL1.csv.gz: moved with z below 0, panel g2"
+  },
+  {
+   "key": "up_g2",
+   "value": "30",
+   "where": "volcano_COTL1.csv.gz: moved with z above 0, panel g2"
+  },
+  {
+   "key": "down_up_g3",
+   "value": "4, 0",
+   "where": "volcano_COTL1.csv.gz: moved by sign of z, panel g3"
+  },
+  {
+   "key": "down_up_g4",
+   "value": "0, 2",
+   "where": "volcano_COTL1.csv.gz: moved by sign of z, panel g4"
+  },
+  {
+   "key": "panels_equal_to_summary",
+   "value": "5",
+   "where": "moved_genes_panel_summary.csv: hits, down, up of COTL1"
+  },
+  {
+   "key": "moved_with_other_sign_of_change",
+   "value": "0",
+   "where": "volcano_COTL1.csv.gz: sign of z against sign of log2fc"
+  },
+  {
+   "key": "target_change_g1",
+   "value": "-0.52",
+   "where": "volcano_COTL1.csv.gz: log2fc of COTL1, panel g1"
+  },
+  {
+   "key": "target_change_g2",
+   "value": "-3.19",
+   "where": "volcano_COTL1.csv.gz: log2fc of COTL1, panel g2"
+  },
+  {
+   "key": "target_change_g3",
+   "value": "-2.77",
+   "where": "volcano_COTL1.csv.gz: log2fc of COTL1, panel g3"
+  },
+  {
+   "key": "target_change_g4",
+   "value": "-3.54",
+   "where": "volcano_COTL1.csv.gz: log2fc of COTL1, panel g4"
+  },
+  {
+   "key": "target_change_controls",
+   "value": "-0.11",
+   "where": "volcano_COTL1.csv.gz: log2fc of COTL1, panel controls"
+  },
+  {
+   "key": "target_change_equal_in_summary",
+   "value": "5",
+   "where": "moved_genes_panel_summary.csv: target log2fc (N cells), rows of COTL1"
+  },
+  {
+   "key": "target_above_the_scale",
+   "value": "g2, g3, g4",
+   "where": "volcano_COTL1.csv.gz: log10q of COTL1 beyond the top of the y axis"
+  },
+  {
+   "key": "ringed_g2",
+   "value": "ANKIB1, KRIT1, NCL, NR6A1, TTLL12",
+   "where": "volcano_COTL1.csv.gz: moved genes with site_mismatches, panel g2"
+  },
+  {
+   "key": "ringed_g2_went_down",
+   "value": "5",
+   "where": "volcano_COTL1.csv.gz: ringed genes of g2 with z below 0"
+  },
+  {
+   "key": "ringed_g2_two_letters_differ",
+   "value": "TTLL12",
+   "where": "volcano_COTL1.csv.gz: site_mismatches = 2, ringed genes of g2"
+  },
+  {
+   "key": "ringed_g2_three_letters_differ",
+   "value": "ANKIB1, KRIT1, NCL, NR6A1",
+   "where": "volcano_COTL1.csv.gz: site_mismatches = 3, ringed genes of g2"
+  },
+  {
+   "key": "ringed_g3",
+   "value": "WDFY3",
+   "where": "volcano_COTL1.csv.gz: moved genes with site_mismatches, panel g3"
+  },
+  {
+   "key": "ringed_g3_letters_differ",
+   "value": "2",
+   "where": "volcano_COTL1.csv.gz: site_mismatches of WDFY3, panel g3"
+  },
+  {
+   "key": "ringed_g1_g4_controls",
+   "value": "0",
+   "where": "volcano_COTL1.csv.gz: moved genes with site_mismatches, panels g1, g4, controls"
+  },
+  {
+   "key": "genes_with_near_copy_g2",
+   "value": "19",
+   "where": "volcano_COTL1.csv.gz: genes with site_mismatches, panel g2"
+  },
+  {
+   "key": "genes_with_near_copy_g2_by_letters",
+   "value": "3, 16",
+   "where": "near_match_by_guide.tsv: pairs_1to2, pairs_3, row COTL1 g2"
+  },
+  {
+   "key": "neighbour_genes_moved",
+   "value": "0",
+   "where": "volcano_COTL1.csv.gz: near_target and moved, all panels"
+  },
+  {
+   "key": "guides",
+   "value": "64",
+   "where": "near_match_by_guide.tsv: rows"
+  },
+  {
+   "key": "pairs_in_all",
+   "value": "540,608",
+   "where": "near_match_recount.tsv: pairs, sum (64 guides x 8,447 genes)"
+  },
+  {
+   "key": "exact_copy_down",
+   "value": "5",
+   "where": "near_match_recount.tsv: down, exact copy"
+  },
+  {
+   "key": "exact_copy_pairs",
+   "value": "8",
+   "where": "near_match_recount.tsv: pairs, exact copy"
+  },
+  {
+   "key": "one_or_two_down",
+   "value": "8",
+   "where": "near_match_recount.tsv: down, 1 to 2 mismatches"
+  },
+  {
+   "key": "one_or_two_pairs",
+   "value": "22",
+   "where": "near_match_recount.tsv: pairs, 1 to 2 mismatches"
+  },
+  {
+   "key": "three_down",
+   "value": "5",
+   "where": "near_match_recount.tsv: down, 3 mismatches"
+  },
+  {
+   "key": "three_pairs",
+   "value": "140",
+   "where": "near_match_recount.tsv: pairs, 3 mismatches"
+  },
+  {
+   "key": "no_near_copy_down",
+   "value": "2,388",
+   "where": "near_match_recount.tsv: down, no site"
+  },
+  {
+   "key": "no_near_copy_pairs",
+   "value": "540,438",
+   "where": "near_match_recount.tsv: pairs, no site"
+  },
+  {
+   "key": "exact_copy_share",
+   "value": "62.5%",
+   "where": "near_match_recount.tsv: down / pairs, exact copy"
+  },
+  {
+   "key": "one_or_two_share",
+   "value": "36.4%",
+   "where": "near_match_recount.tsv: down / pairs, 1 to 2 mismatches"
+  },
+  {
+   "key": "three_share",
+   "value": "3.6%",
+   "where": "near_match_recount.tsv: down / pairs, 3 mismatches"
+  },
+  {
+   "key": "no_near_copy_share",
+   "value": "0.44%",
+   "where": "near_match_recount.tsv: down / pairs, no site"
+  },
+  {
+   "key": "shares_equal_to_saved_column",
+   "value": "4",
+   "where": "near_match_recount.tsv: share"
+  },
+  {
+   "key": "sums_over_guides_equal_to_recount",
+   "value": "6",
+   "where": "near_match_by_guide.tsv: sums of the 64 rows against near_match_recount.tsv"
+  },
+  {
+   "key": "exact_copies_at_own_site",
+   "value": "8",
+   "where": "near_match_pairs.tsv: same_place_as_own_site, class exact copy"
+  },
+  {
+   "key": "exact_copies_targets",
+   "value": "IFT25, MGAT4B",
+   "where": "near_match_pairs.tsv: target, class exact copy"
+  },
+  {
+   "key": "one_or_two_down_guides",
+   "value": "3",
+   "where": "near_match_by_guide.tsv: guides with down_1to2 above 0"
+  },
+  {
+   "key": "one_or_two_down_of_STK24_g2",
+   "value": "6",
+   "where": "near_match_by_guide.tsv: down_1to2, row STK24 g2"
+  },
+  {
+   "key": "COTL1_g2_down",
+   "value": "23",
+   "where": "near_match_by_guide.tsv: panel_down, row COTL1 g2"
+  },
+  {
+   "key": "COTL1_g2_down_with_near_copy",
+   "value": "5",
+   "where": "near_match_by_guide.tsv: down_1to3, row COTL1 g2"
+  },
+  {
+   "key": "COTL1_g2_down_one_or_two",
+   "value": "1",
+   "where": "near_match_by_guide.tsv: down_1to2, row COTL1 g2"
+  },
+  {
+   "key": "COTL1_g2_down_three",
+   "value": "4",
+   "where": "near_match_by_guide.tsv: down_3, row COTL1 g2"
+  },
+  {
+   "key": "COTL1_g2_down_at_any_site",
+   "value": "5",
+   "where": "near_match_by_guide.tsv: down_at_any_site, row COTL1 g2"
+  },
+  {
+   "key": "TTLL12_letters_differ",
+   "value": "2",
+   "where": "near_match_pairs.tsv: mismatches, COTL1 g2 and TTLL12"
+  },
+  {
+   "key": "TTLL12_went_down",
+   "value": "yes",
+   "where": "near_match_pairs.tsv: went_down, COTL1 g2 and TTLL12"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

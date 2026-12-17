@@ -1,0 +1,20 @@
+# Frozen protocol parameters (brief Appendix E, §5). Any change after the freeze needs a decision record.
+protocol_version: 2
+hallmark_release: 2025.1.Hs
+normalisation: {target_sum: 10000, transform: log1p}
+measurable_gene_min_detection_fraction: 0.01      # detected (count > 0) in >= 1 % of calibration-control cells
+programme_min_genes: 10
+exclude_target_from_programmes: true
+sensitivity_exclusions: {all_library_targets: true, neighbour_tss_kb: [2, 5, 10]}
+control_pools: {names: [calibration, construction, evaluation], shares: [0.3333, 0.3334, 0.3333], stratify_by: control_guide, seed: 20260908}
+reserve_cells_per_guide: 60
+grid_N: [12, 30, 60, 120, 150]
+extended_grid_N: [6, 12]
+primary_N: 120
+repetitions: 100
+base_seed: 20260908
+arms: [single, pool3, same_guide]
+optional_arms: [single_by_knockdown_budgeted]
+metrics: [cosine_disagreement, rmse, magnitude, per_programme_delta]
+recognition: {enabled: false, distractors: [AKT2, CNIH4, MOSMO, PYGB, UBE2E1], metrics: [top1, mrr, cosine_margin]}
+bootstrap: {unit: gene, B: 1000, seed: 7}

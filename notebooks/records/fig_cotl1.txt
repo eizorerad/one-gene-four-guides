@@ -1,0 +1,66 @@
+$-$0.52
+g1 (0)
+0 down, 0 up
+(a)
+$-$3
+0
+3
+Evidence ($-$log10 q)
+$\mathdefault{0}$
+$\mathdefault{10}$
+$\mathdefault{20}$
+$\mathdefault{30}$
+NR6A1
+TTLL12
+$-$3.19 $\uparrow$
+g2 (53)
+23 down, 30 up
+$-$3
+0
+3
+WDFY3
+$-$2.77 $\uparrow$
+g3 (4)
+4 down, 0 up
+$-$3
+0
+3
+$-$3.54 $\uparrow$
+g4 (2)
+0 down, 2 up
+$-$3
+0
+3
+$-$0.11
+controls (0)
+0 down, 0 up
+$-$3
+0
+3
+$q < 0.05$
+other
+COTL1
+match
+$q = 0.05$
+exact match
+5 of 8
+62.5%
+1 or 2 mismatches
+8 of 22
+36.4%
+3 mismatches
+5 of 140
+3.6%
+no match
+2,388 of 540,438
+0.44%
+(b)
+Decreased RNA (%)
+$\mathdefault{0}$
+$\mathdefault{25}$
+$\mathdefault{50}$
+$\mathdefault{75}$
+$\mathdefault{100}$
+COTL1 g2, 23 decreases
+5 promoter matches
+Log2 fold change vs. matched controls

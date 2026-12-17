@@ -1,0 +1,22 @@
+panel	gene	ncbi_gene_id	role_ru	source_url
+heme_synthesis	ALAS1	211	Первый шаг синтеза гема; широко используемая изоформа	https://www.ncbi.nlm.nih.gov/gene/211
+heme_synthesis	ALAS2	212	Первый шаг синтеза гема; эритроидная изоформа	https://www.ncbi.nlm.nih.gov/gene/212
+heme_synthesis	ALAD	210	Второй шаг синтеза гема	https://www.ncbi.nlm.nih.gov/gene/210
+heme_synthesis	HMBS	3145	Третий шаг синтеза гема	https://www.ncbi.nlm.nih.gov/gene/3145
+heme_synthesis	UROS	7390	Четвёртый шаг синтеза гема	https://www.ncbi.nlm.nih.gov/gene/7390
+heme_synthesis	UROD	7389	Декарбоксилирование уропорфириногена	https://www.ncbi.nlm.nih.gov/gene/7389
+heme_synthesis	CPOX	1371	Шестой шаг синтеза гема	https://www.ncbi.nlm.nih.gov/gene/1371
+heme_synthesis	PPOX	5498	Предпоследний шаг синтеза гема	https://www.ncbi.nlm.nih.gov/gene/5498
+heme_synthesis	FECH	2235	Включение железа в протопорфирин IX	https://www.ncbi.nlm.nih.gov/gene/2235
+iron_uptake	TFRC	7037	Рецептор для клеточного поглощения железа	https://www.ncbi.nlm.nih.gov/gene/7037
+iron_uptake	SLC11A2	4891	Перенос двухвалентных металлов; участие в усвоении железа	https://www.ncbi.nlm.nih.gov/gene/4891
+iron_uptake	SLC25A37	51312	Ввоз железа в митохондрии	https://www.ncbi.nlm.nih.gov/gene/51312
+iron_uptake	SLC25A28	81894	Предполагаемый перенос железа в митохондрии	https://www.ncbi.nlm.nih.gov/gene/81894
+erythroid_membrane	GYPA	2993	Гликофорин A эритроцитарной мембраны	https://www.ncbi.nlm.nih.gov/gene/2993
+erythroid_membrane	GYPB	2994	Гликофорин B эритроцитарной мембраны	https://www.ncbi.nlm.nih.gov/gene/2994
+erythroid_membrane	SLC4A1	6521	Обмен хлорида и бикарбоната; эритроцитарная мембрана	https://www.ncbi.nlm.nih.gov/gene/6521
+erythroid_membrane	EPB42	2038	Белок 4.2 эритроцитарной мембраны	https://www.ncbi.nlm.nih.gov/gene/2038
+erythroid_membrane	ANK1	286	Связь мембранных белков с цитоскелетом	https://www.ncbi.nlm.nih.gov/gene/286
+erythroid_membrane	RHAG	6005	Эритроцитарный мембранный гликопротеин	https://www.ncbi.nlm.nih.gov/gene/6005
+erythroid_membrane	SPTA1	6708	Альфа-спектрин эритроцитарного цитоскелета	https://www.ncbi.nlm.nih.gov/gene/6708
+erythroid_membrane	SPTB	6710	Бета-спектрин; стабильность эритроцитарной мембраны	https://www.ncbi.nlm.nih.gov/gene/6710

@@ -1,0 +1,12 @@
+{
+  "protocol": "docs/protocol/external-regulatory-v1.md",
+  "acquisition": "results/runs/20261018T212426Z_dolcetto_acquire_v1",
+  "analysis": "results/runs/20261018T212948Z_dolcetto_spread_v1",
+  "analysis_manifest_sha256": "c2cc06f40f2088670c7a17f14c768f9ff27f52b16862d9af8f6d50c136c750b3",
+  "check": "results/runs/20261018T213208Z_dolcetto_spread_check",
+  "check_manifest_sha256": "9a5e4c742c1fa2e68839d90a64db65e73a6666b5961e3e13ff7b9a51b35639ad",
+  "report": "results/runs/20261018T213437Z_dolcetto_spread_report",
+  "report_manifest_sha256": "7919120c5595abf66a671702399c885757ebcb5c3648c7b943ba81a7f9f029fd",
+  "audit": "results/runs/20261018T213653Z_dolcetto_gate_audit",
+  "audit_manifest_sha256": "41d5c7736f53f22de7426ef9a547e2f78f3d5a3edc2f369bb9e4d000f27c80ce"
+}

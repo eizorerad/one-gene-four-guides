@@ -1,0 +1,279 @@
+{
+ "name": "figS_maps",
+ "kind": "figure",
+ "what": "Two programme maps, four guides by 50 programmes each. Panel (a): COTL1, with a frame around each cell beyond the level of the fake guides. Panel (b): PDHA1, with the heme metabolism programme named.",
+ "notebook": "figS_maps.ipynb",
+ "cell_id": "cell-07",
+ "output_index": 0,
+ "file": "source/figures/figS_maps.png",
+ "sha256": "63242d0432f45aeaa198b7e56660b1d1cef290230fff7cbc1782439e1df3ffef",
+ "pixels": [
+  1890,
+  827
+ ],
+ "mm": [
+  160,
+  70
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0,
+  9.0
+ ],
+ "text_objects": 37,
+ "inputs": [
+  {
+   "file": "cotl1_map.csv",
+   "sha256": "f0c23728063075b09ec5e491183ce2a26243ab5ecfec9a8500147fdc3b612a34",
+   "rows": 50,
+   "columns_used": [
+    "programme",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+   ]
+  },
+  {
+   "file": "pdha1_rpl29_maps.csv",
+   "sha256": "f96986751fcf42fdd128fa5dcd1863d72b3e94c44355212a1cf11dc7f983a4b0",
+   "rows": 100,
+   "columns_used": [
+    "target",
+    "programme",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+   ]
+  },
+  {
+   "file": "cotl1_fake_guides.json",
+   "sha256": "7720b70e04a7b446e028b835d4e1e9100c19f3168812af3ddc2bc487cb24fe5c",
+   "rows": null,
+   "columns_used": null
+  },
+  {
+   "file": "ctcf_guides.csv",
+   "sha256": "356629896e2f3d2c2ddb30031a79b7bb597537df7a0bcb0e47b1ba29626ea9dd",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "offset",
+    "kd"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "programmes_cotl1",
+   "value": "50",
+   "where": "cotl1_map.csv: rows"
+  },
+  {
+   "key": "programmes_pdha1",
+   "value": "50",
+   "where": "pdha1_rpl29_maps.csv: rows of PDHA1"
+  },
+  {
+   "key": "programmes_in_the_same_place_in_both_maps",
+   "value": "50",
+   "where": "cotl1_map.csv and pdha1_rpl29_maps.csv: column programme"
+  },
+  {
+   "key": "cotl1_g1_cells",
+   "value": "1,148",
+   "where": "cotl1_fake_guides.json: info.cells_in_map.g1"
+  },
+  {
+   "key": "cotl1_g2_cells",
+   "value": "735",
+   "where": "cotl1_fake_guides.json: info.cells_in_map.g2"
+  },
+  {
+   "key": "cotl1_g3_cells",
+   "value": "1,656",
+   "where": "cotl1_fake_guides.json: info.cells_in_map.g3"
+  },
+  {
+   "key": "cotl1_g4_cells",
+   "value": "1,486",
+   "where": "cotl1_fake_guides.json: info.cells_in_map.g4"
+  },
+  {
+   "key": "cotl1_largest_shift_programme",
+   "value": "interferon gamma response",
+   "where": "cotl1_map.csv: largest size of the map"
+  },
+  {
+   "key": "cotl1_largest_shift_guide",
+   "value": "g2",
+   "where": "cotl1_map.csv: largest size of the map"
+  },
+  {
+   "key": "cotl1_largest_shift",
+   "value": "+0.160",
+   "where": "cotl1_map.csv: g2, interferon gamma response"
+  },
+  {
+   "key": "cotl1_colour_limit",
+   "value": "0.160",
+   "where": "cotl1_fake_guides.json: info.colour_limit"
+  },
+  {
+   "key": "cotl1_scale_end",
+   "value": "0.16",
+   "where": "cotl1_map.csv: largest size of the map, as the colour scale prints it"
+  },
+  {
+   "key": "fake_level_per_cent",
+   "value": "95%",
+   "where": "cotl1_fake_guides.json: info.expected_if_noise over info.rows: 2.5 of 50 pass by chance, 5%; the level is the rest"
+  },
+  {
+   "key": "cotl1_g1_beyond_fake",
+   "value": "2",
+   "where": "cotl1_map.csv: g1, size above info.null_95_level.g1"
+  },
+  {
+   "key": "cotl1_g2_beyond_fake",
+   "value": "20",
+   "where": "cotl1_map.csv: g2, size above info.null_95_level.g2"
+  },
+  {
+   "key": "cotl1_g3_beyond_fake",
+   "value": "10",
+   "where": "cotl1_map.csv: g3, size above info.null_95_level.g3"
+  },
+  {
+   "key": "cotl1_g4_beyond_fake",
+   "value": "3",
+   "where": "cotl1_map.csv: g4, size above info.null_95_level.g4"
+  },
+  {
+   "key": "cotl1_frames",
+   "value": "35",
+   "where": "cotl1_map.csv: cells beyond the level of their guide, all four guides"
+  },
+  {
+   "key": "cotl1_g2_beyond_fake_up",
+   "value": "19",
+   "where": "cotl1_map.csv: g2, beyond the level and above zero"
+  },
+  {
+   "key": "cotl1_g2_beyond_fake_down",
+   "value": "1",
+   "where": "cotl1_map.csv: g2, beyond the level and below zero"
+  },
+  {
+   "key": "cotl1_cells_below_zero",
+   "value": "65",
+   "where": "cotl1_map.csv: values below zero, of 200"
+  },
+  {
+   "key": "pdha1_heme_g3",
+   "value": "+0.434",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, heme metabolism, g3"
+  },
+  {
+   "key": "pdha1_heme_g4",
+   "value": "-0.086",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, heme metabolism, g4"
+  },
+  {
+   "key": "pdha1_heme_g1",
+   "value": "+0.015",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, heme metabolism, g1"
+  },
+  {
+   "key": "pdha1_heme_g2",
+   "value": "+0.047",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, heme metabolism, g2"
+  },
+  {
+   "key": "pdha1_g3_largest_programme",
+   "value": "heme metabolism",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, g3, largest value"
+  },
+  {
+   "key": "pdha1_programme_with_the_largest_gap_g3_over_g4",
+   "value": "heme metabolism",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, g3 less g4, largest"
+  },
+  {
+   "key": "pdha1_largest_shift_programme",
+   "value": "cholesterol homeostasis",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, largest size of the map"
+  },
+  {
+   "key": "pdha1_largest_shift_guide",
+   "value": "g2",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, largest size of the map"
+  },
+  {
+   "key": "pdha1_largest_shift",
+   "value": "+0.597",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, g2, cholesterol homeostasis"
+  },
+  {
+   "key": "pdha1_scale_end",
+   "value": "0.60",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, largest size of the map, as the colour scale prints it"
+  },
+  {
+   "key": "pdha1_cells_below_zero",
+   "value": "163",
+   "where": "pdha1_rpl29_maps.csv: PDHA1, values below zero, of 200"
+  },
+  {
+   "key": "pdha1_g3_position",
+   "value": "44",
+   "where": "ctcf_guides.csv: offset, row PDHA1 g3"
+  },
+  {
+   "key": "pdha1_g4_position",
+   "value": "43",
+   "where": "ctcf_guides.csv: offset, row PDHA1 g4"
+  },
+  {
+   "key": "pdha1_g3_g4_base_pairs_apart",
+   "value": "1",
+   "where": "ctcf_guides.csv: offset, rows PDHA1 g3 and g4"
+  },
+  {
+   "key": "pdha1_guides_by_knockdown_deepest_first",
+   "value": "g1, g2, g3, g4",
+   "where": "ctcf_guides.csv: kd, rows of PDHA1, sorted"
+  },
+  {
+   "key": "pdha1_g1_knockdown",
+   "value": "-3.60",
+   "where": "ctcf_guides.csv: kd, row PDHA1 g1"
+  },
+  {
+   "key": "pdha1_g2_knockdown",
+   "value": "-3.44",
+   "where": "ctcf_guides.csv: kd, row PDHA1 g2"
+  },
+  {
+   "key": "pdha1_g3_knockdown",
+   "value": "-2.64",
+   "where": "ctcf_guides.csv: kd, row PDHA1 g3"
+  },
+  {
+   "key": "pdha1_g4_knockdown",
+   "value": "-2.10",
+   "where": "ctcf_guides.csv: kd, row PDHA1 g4"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

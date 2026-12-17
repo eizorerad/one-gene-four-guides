@@ -1,0 +1,178 @@
+{
+ "name": "fig_strength",
+ "kind": "figure",
+ "what": "Knockdown of the target gene by each of its four guides, 16 genes, with the saved interval of each guide; filled marks and bold names where the four guides differ beyond noise.",
+ "notebook": "fig_strength.ipynb",
+ "cell_id": "cell-07",
+ "output_index": 0,
+ "file": "source/figures/fig_strength.png",
+ "sha256": "eb25a8a74642ef73af9d376faad3f447d7a67b8242786274a2774d05254e937a",
+ "pixels": [
+  1890,
+  650
+ ],
+ "mm": [
+  160,
+  55
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0
+ ],
+ "text_objects": 29,
+ "inputs": [
+  {
+   "file": "guide_table.csv",
+   "sha256": "cf1d977f933a3d4eb751b11441583246daebad85bb1f8768bd1bc4b5c8387f87",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "cells",
+    "kd",
+    "kd_low",
+    "kd_high",
+    "floored"
+   ]
+  },
+  {
+   "file": "heterogeneity.csv",
+   "sha256": "b75e57e88e120bea491dd9ee52702798cf99e00bce5501d60ad590b0fa317cfe",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "min_kd",
+    "max_kd",
+    "p",
+    "heterogeneous",
+    "verdict"
+   ]
+  },
+  {
+   "file": "knockdown_verdicts.csv",
+   "sha256": "a5a93cfb5f1ba3a8e01a2e4e5d398c999bcc1fd4f0c650c7c6e80c49a01aa05c",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "p",
+    "verdict"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "genes",
+   "value": "16",
+   "where": "heterogeneity.csv: rows"
+  },
+  {
+   "key": "guides",
+   "value": "64",
+   "where": "guide_table.csv: rows"
+  },
+  {
+   "key": "guides_per_gene",
+   "value": "4",
+   "where": "guide_table.csv: guides counted per gene"
+  },
+  {
+   "key": "genes_guides_differ",
+   "value": "9",
+   "where": "heterogeneity.csv: column heterogeneous, true"
+  },
+  {
+   "key": "genes_not_resolved",
+   "value": "7",
+   "where": "heterogeneity.csv: column heterogeneous, false"
+  },
+  {
+   "key": "genes_guides_differ_names",
+   "value": "COTL1, GNG5, IFT25, MPG, NDUFV2, PDHA1, RPL29, TMED4, TMSB10",
+   "where": "heterogeneity.csv: genes with heterogeneous true"
+  },
+  {
+   "key": "genes_not_resolved_names",
+   "value": "CTBP1, EPB41L2, ETHE1, MGAT4B, SH3KBP1, SPAG7, STK24",
+   "where": "heterogeneity.csv: genes with heterogeneous false"
+  },
+  {
+   "key": "genes_where_the_rule_holds",
+   "value": "16",
+   "where": "heterogeneity.csv: heterogeneous is true exactly where p is below 0.05 / 16"
+  },
+  {
+   "key": "not_resolved_verdict_not_resolvable",
+   "value": "6",
+   "where": "heterogeneity.csv: verdict \"not resolvable\" among the 7 genes"
+  },
+  {
+   "key": "not_resolved_verdict_suggestive",
+   "value": "1",
+   "where": "heterogeneity.csv: verdict \"suggestive\" among the 7 genes"
+  },
+  {
+   "key": "genes_with_the_same_verdict_in_both_tables",
+   "value": "16",
+   "where": "heterogeneity.csv and knockdown_verdicts.csv: column verdict"
+  },
+  {
+   "key": "knockdown_weakest_guide",
+   "value": "COTL1 g1",
+   "where": "guide_table.csv: kd, largest value"
+  },
+  {
+   "key": "knockdown_weakest",
+   "value": "-0.43",
+   "where": "guide_table.csv: kd, row COTL1 g1"
+  },
+  {
+   "key": "knockdown_strongest_guide",
+   "value": "SPAG7 g2",
+   "where": "guide_table.csv: kd, smallest value"
+  },
+  {
+   "key": "knockdown_strongest",
+   "value": "-5.48",
+   "where": "guide_table.csv: kd, row SPAG7 g2"
+  },
+  {
+   "key": "knockdown_cotl1_g2",
+   "value": "-3.18",
+   "where": "guide_table.csv: kd, row COTL1 g2"
+  },
+  {
+   "key": "knockdown_cotl1_g3",
+   "value": "-2.70",
+   "where": "guide_table.csv: kd, row COTL1 g3"
+  },
+  {
+   "key": "knockdown_cotl1_g4",
+   "value": "-3.65",
+   "where": "guide_table.csv: kd, row COTL1 g4"
+  },
+  {
+   "key": "five_percent_level_log2",
+   "value": "-4.32",
+   "where": "log2(0.05); guide_table.csv: floored is true exactly where kd is at or below it"
+  },
+  {
+   "key": "guides_at_or_below_five_percent",
+   "value": "4",
+   "where": "guide_table.csv: column floored, true"
+  },
+  {
+   "key": "interval_lowest_end",
+   "value": "-8.00",
+   "where": "guide_table.csv: kd_low, smallest value (the lowest value the saved interval can take)"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

@@ -1,0 +1,5 @@
+test,genes,p_iut,p_holm,rejects,p_iut_depth,p_holm_depth,rejects_depth,category
+N1,151,9.9990e-05,0.0004,True,9.9990e-05,0.0004,True,rejects in both
+N2a,151,9.9990e-05,0.0004,True,9.9990e-05,0.0004,True,rejects in both
+N2a_KD,114,9.9990e-05,0.0004,True,9.9990e-05,0.0004,True,identical (not applicable)
+N3,28,9.9990e-05,0.0004,True,9.9990e-05,0.0004,True,rejects in both

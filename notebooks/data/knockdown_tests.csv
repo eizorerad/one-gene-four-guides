@@ -1,0 +1,5 @@
+test,statistic,p,p_holm
+offset (distance from TSS): mean within-gene rho,-0.1333333333333333,0.5316973415132924,0.9172954135229324
+RS3seq on-target score: mean within-gene rho,-0.1555555555555555,0.4586477067614662,0.9172954135229324
+RS3seq in same-site pairs: pairs where the higher score is deeper (of 13),9.0,0.266845703125,0.800537109375
+knockdown depth vs response length: mean within-gene rho,-0.0578337906502248,0.7671711641441793,

@@ -1,0 +1,29 @@
+[workspace]
+name = "guide-analysis"
+version = "1.0.0"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.11.*"
+numpy = "2.4.6.*"
+scipy = "1.17.1.*"
+pandas = "2.3.3.*"
+matplotlib-base = "3.10.*"
+pyyaml = "6.*"
+ipython = "9.*"
+r-base = "4.4.3.*"
+r-matrix = "1.7.*"
+r-seuratobject = "5.4.0.*"
+pytest = "8.*"
+
+[activation.env]
+OMP_NUM_THREADS = "1"
+OPENBLAS_NUM_THREADS = "1"
+MKL_NUM_THREADS = "1"
+NUMEXPR_NUM_THREADS = "1"
+MPLBACKEND = "Agg"
+PYTHONDONTWRITEBYTECODE = "1"
+
+[tasks]
+convert = "python pipeline/convert.py"

@@ -1,0 +1,312 @@
+{
+ "name": "fig_position",
+ "kind": "figure",
+ "what": "Where the four guides of each of the 16 genes sit against the gene start, with the called CTCF peaks near it, and the rank correlation of CTCF signal with knockdown within the nine genes whose guides differ.",
+ "notebook": "fig_position.ipynb",
+ "cell_id": "cell-11",
+ "output_index": 0,
+ "file": "source/figures/fig_position.png",
+ "sha256": "2b83185326c993395908d476ef45afcafb198ddde7196761c2521f5f5641cd6e",
+ "pixels": [
+  1890,
+  732
+ ],
+ "mm": [
+  160,
+  62
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0,
+  9.0
+ ],
+ "text_objects": 64,
+ "inputs": [
+  {
+   "file": "ctcf_guides.csv",
+   "sha256": "356629896e2f3d2c2ddb30031a79b7bb597537df7a0bcb0e47b1ba29626ea9dd",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "offset",
+    "footprint_from",
+    "footprint_to",
+    "kd",
+    "ctcf_log2fc_consensus_fp"
+   ]
+  },
+  {
+   "file": "guide_features.csv",
+   "sha256": "53578ac5ad422b6781cbe0789f176f18075932fed5c4f01d9280a136c4a8e98d",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "cut_tss_offset"
+   ]
+  },
+  {
+   "file": "ctcf_near_tss.csv",
+   "sha256": "ed74f35ed031f67fd511f8b2990c25f4f8bbcce5b035269d924aa510b9728966",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "peak_in_window",
+    "nearest_peak_bp",
+    "nearest_peak_from",
+    "nearest_peak_to",
+    "guides_under_a_peak"
+   ]
+  },
+  {
+   "file": "ctcf_gene_overview.csv",
+   "sha256": "1e26df02f6be6c9711015affb0b325ded40195653a275ebbfbd19199a3daa188",
+   "rows": 16,
+   "columns_used": [
+    "gene",
+    "set A",
+    "peaks in map window",
+    "guides with spacer in a peak",
+    "regions within ±100 kb"
+   ]
+  },
+  {
+   "file": "ctcf_guide_level.csv",
+   "sha256": "ea3ebb8737818e42768d9714e2adf3cfa1fef8cde080bc5a95e1f1e81eed35fb",
+   "rows": 64,
+   "columns_used": [
+    "gene",
+    "guide",
+    "kd",
+    "ctcf_log2fc_consensus_fp"
+   ]
+  },
+  {
+   "file": "ctcf_endpoints.csv",
+   "sha256": "69cb7584342fa71ecffccb30dc600f813e9e9914de49998f6e5c5f512fc8c30e",
+   "rows": 3,
+   "columns_used": [
+    "set",
+    "genes",
+    "mean_rho",
+    "p",
+    "same_sign",
+    "Holm (family of two)"
+   ]
+  },
+  {
+   "file": "ctcf_signal_tests.csv",
+   "sha256": "3b61e9878ea690754de9546843d328f9aa185f05e46ff941f2feb6b66febb3db",
+   "rows": 6,
+   "columns_used": [
+    "outcome",
+    "set",
+    "mean_rho",
+    "null_abs_q95"
+   ]
+  },
+  {
+   "file": "ctcf_collinearity.csv",
+   "sha256": "3f34997b3c3c1ad2bafbe9aa535525604e383671c6c58b5bb4abbefdfb14dd84",
+   "rows": 48,
+   "columns_used": [
+    "gene",
+    "against",
+    "rho"
+   ]
+  },
+  {
+   "file": "ctcf_per_experiment.csv",
+   "sha256": "077def08cfb111e28db18952017949aced9a1db66dc8f45d4510bc27d6f4ae9b",
+   "rows": 5,
+   "columns_used": [
+    "experiment",
+    "set",
+    "mean_rho",
+    "p"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "genes",
+   "value": "16",
+   "where": "ctcf_guides.csv: different values of gene"
+  },
+  {
+   "key": "guides",
+   "value": "64",
+   "where": "ctcf_guides.csv: rows"
+  },
+  {
+   "key": "span_median_bp",
+   "value": "32.5",
+   "where": "ctcf_guides.csv: offset, largest minus smallest per gene, median of the 16 genes"
+  },
+  {
+   "key": "span_widest_bp",
+   "value": "203",
+   "where": "ctcf_guides.csv: offset, largest span"
+  },
+  {
+   "key": "span_widest_gene",
+   "value": "COTL1",
+   "where": "ctcf_guides.csv: offset, gene of the largest span"
+  },
+  {
+   "key": "span_smallest_bp",
+   "value": "16",
+   "where": "ctcf_guides.csv: offset, smallest span"
+  },
+  {
+   "key": "position_smallest_bp",
+   "value": "2",
+   "where": "ctcf_guides.csv: offset, smallest"
+  },
+  {
+   "key": "position_largest_bp",
+   "value": "220",
+   "where": "ctcf_guides.csv: offset, largest"
+  },
+  {
+   "key": "footprint_bp",
+   "value": "23",
+   "where": "ctcf_guides.csv: footprint_from to footprint_to, both ends counted"
+  },
+  {
+   "key": "window_from_bp",
+   "value": "-350",
+   "where": "the window of the saved peak count (checked above)"
+  },
+  {
+   "key": "window_to_bp",
+   "value": "450",
+   "where": "the window of the saved peak count (checked above)"
+  },
+  {
+   "key": "genes_without_ctcf_peak",
+   "value": "12",
+   "where": "ctcf_near_tss.csv: peak_in_window = no"
+  },
+  {
+   "key": "genes_with_ctcf_peak",
+   "value": "4",
+   "where": "ctcf_near_tss.csv: peak_in_window = yes"
+  },
+  {
+   "key": "genes_with_ctcf_peak_names",
+   "value": "EPB41L2, NDUFV2, RPL29, TMSB10",
+   "where": "ctcf_near_tss.csv: gene where peak_in_window = yes"
+  },
+  {
+   "key": "guides_inside_ctcf_peak",
+   "value": "4",
+   "where": "ctcf_near_tss.csv: guides_under_a_peak, sum over the 16 genes"
+  },
+  {
+   "key": "guides_inside_ctcf_peak_gene",
+   "value": "EPB41L2",
+   "where": "ctcf_near_tss.csv: gene where guides_under_a_peak is above 0"
+  },
+  {
+   "key": "guides_inside_ctcf_peak_overview",
+   "value": "4",
+   "where": "ctcf_gene_overview.csv: guides with spacer in a peak, sum over the 16 genes"
+  },
+  {
+   "key": "nearest_peak_closest_bp",
+   "value": "585",
+   "where": "ctcf_near_tss.csv: nearest_peak_bp, smallest distance among the 12 genes without a peak"
+  },
+  {
+   "key": "nearest_peak_closest_gene",
+   "value": "COTL1",
+   "where": "ctcf_near_tss.csv: gene of that smallest distance"
+  },
+  {
+   "key": "ctcf_sites_within_100kb_fewest",
+   "value": "2",
+   "where": "ctcf_gene_overview.csv: regions within ±100 kb, smallest"
+  },
+  {
+   "key": "ctcf_sites_within_100kb_most",
+   "value": "15",
+   "where": "ctcf_gene_overview.csv: regions within ±100 kb, largest"
+  },
+  {
+   "key": "genes_in_ctcf_test",
+   "value": "9",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column genes"
+  },
+  {
+   "key": "genes_in_ctcf_test_names",
+   "value": "COTL1, GNG5, IFT25, MPG, NDUFV2, PDHA1, RPL29, TMED4, TMSB10",
+   "where": "ctcf_gene_overview.csv: gene where set A is true"
+  },
+  {
+   "key": "rho_mean",
+   "value": "+0.41",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column mean_rho"
+  },
+  {
+   "key": "rho_mean_3_decimals",
+   "value": "+0.407",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column mean_rho"
+  },
+  {
+   "key": "genes_with_positive_rho",
+   "value": "7",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column same_sign"
+  },
+  {
+   "key": "genes_with_positive_rho_dots",
+   "value": "7",
+   "where": "ctcf_guide_level.csv: rho of ctcf_log2fc_consensus_fp with kd per gene, values above 0"
+  },
+  {
+   "key": "p_before_correction",
+   "value": "0.033",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column p"
+  },
+  {
+   "key": "p_after_correction",
+   "value": "0.065",
+   "where": "ctcf_endpoints.csv: row \"A: Q significant\", column Holm (family of two)"
+  },
+  {
+   "key": "shuffling_band_95",
+   "value": "0.37",
+   "where": "ctcf_signal_tests.csv: null_abs_q95, outcome kd, set \"A: Q significant\""
+  },
+  {
+   "key": "genes_where_ctcf_follows_position",
+   "value": "6",
+   "where": "ctcf_collinearity.csv: against = offset, the nine genes, rho of 0.77 or more in size"
+  },
+  {
+   "key": "single_experiments",
+   "value": "5",
+   "where": "ctcf_per_experiment.csv: rows"
+  },
+  {
+   "key": "single_experiment_smallest_p",
+   "value": "0.20",
+   "where": "ctcf_per_experiment.csv: p, smallest"
+  },
+  {
+   "key": "single_experiment_largest_mean_rho",
+   "value": "+0.25",
+   "where": "ctcf_per_experiment.csv: mean_rho, largest"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}

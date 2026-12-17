@@ -1,0 +1,304 @@
+{
+ "name": "fig_direction",
+ "kind": "figure",
+ "what": "Panel (a): for each of the 16 targets, the distance between two samples of one guide and the distance between two guides of the gene, with the descriptive line at 0.75. Panel (b): for the four guides of COTL1, the number of programmes, of 50, beyond the level of the fake guides.",
+ "notebook": "fig_direction.ipynb",
+ "cell_id": "cell-07",
+ "output_index": 0,
+ "file": "source/figures/fig_direction.png",
+ "sha256": "d82bdfe3af97756dfc39387bcaeb84df819c7f486f729d394e356ebb48757fa9",
+ "pixels": [
+  1890,
+  650
+ ],
+ "mm": [
+  160,
+  55
+ ],
+ "dpi": 300,
+ "smallest_type_pt": 7.5,
+ "type_sizes_pt": [
+  7.5,
+  8.0,
+  9.0
+ ],
+ "text_objects": 46,
+ "inputs": [
+  {
+   "file": "panel_N120.csv",
+   "sha256": "2a7cd8b31199dab83638d2012af2b53bb2c4a8f4f3f2b0742ce65641529a5483",
+   "rows": 16,
+   "columns_used": [
+    "target",
+    "same",
+    "other",
+    "E",
+    "E_null_max",
+    "E_above_null",
+    "E_depth_adjusted"
+   ]
+  },
+  {
+   "file": "cotl1_fake_guides.json",
+   "sha256": "7720b70e04a7b446e028b835d4e1e9100c19f3168812af3ddc2bc487cb24fe5c",
+   "rows": null,
+   "columns_used": null
+  },
+  {
+   "file": "cotl1_map.csv",
+   "sha256": "f0c23728063075b09ec5e491183ce2a26243ab5ecfec9a8500147fdc3b612a34",
+   "rows": 50,
+   "columns_used": [
+    "programme",
+    "g1",
+    "g2",
+    "g3",
+    "g4"
+   ]
+  }
+ ],
+ "numbers_asserted": [
+  {
+   "key": "targets",
+   "value": "16",
+   "where": "panel_N120.csv: rows"
+  },
+  {
+   "key": "targets_above_the_line",
+   "value": "12",
+   "where": "panel_N120.csv: same above 0.75"
+  },
+  {
+   "key": "targets_below_the_line",
+   "value": "4",
+   "where": "panel_N120.csv: same at or below 0.75"
+  },
+  {
+   "key": "targets_below_the_line_names",
+   "value": "CTBP1, NDUFV2, PDHA1, RPL29",
+   "where": "panel_N120.csv: targets with same at or below 0.75"
+  },
+  {
+   "key": "line_drawn_at",
+   "value": "0.75",
+   "where": "the descriptive line of the project: a constant of this notebook, not a value of a table"
+  },
+  {
+   "key": "same_largest_below_the_line_target",
+   "value": "NDUFV2",
+   "where": "panel_N120.csv: same, largest value at or below 0.75"
+  },
+  {
+   "key": "same_largest_below_the_line",
+   "value": "0.433",
+   "where": "panel_N120.csv: same, row NDUFV2"
+  },
+  {
+   "key": "same_closest_to_the_line_target",
+   "value": "MPG",
+   "where": "panel_N120.csv: same, value closest to 0.75"
+  },
+  {
+   "key": "same_mpg",
+   "value": "0.754",
+   "where": "panel_N120.csv: same, row MPG"
+  },
+  {
+   "key": "same_ctbp1",
+   "value": "0.279",
+   "where": "panel_N120.csv: same, row CTBP1"
+  },
+  {
+   "key": "other_ctbp1",
+   "value": "0.364",
+   "where": "panel_N120.csv: other, row CTBP1"
+  },
+  {
+   "key": "same_pdha1",
+   "value": "0.377",
+   "where": "panel_N120.csv: same, row PDHA1"
+  },
+  {
+   "key": "other_pdha1",
+   "value": "0.587",
+   "where": "panel_N120.csv: other, row PDHA1"
+  },
+  {
+   "key": "same_smallest_target",
+   "value": "CTBP1",
+   "where": "panel_N120.csv: same, smallest value"
+  },
+  {
+   "key": "same_largest_target",
+   "value": "TMED4",
+   "where": "panel_N120.csv: same, largest value"
+  },
+  {
+   "key": "same_largest",
+   "value": "0.990",
+   "where": "panel_N120.csv: same, row TMED4"
+  },
+  {
+   "key": "other_largest_target",
+   "value": "MPG",
+   "where": "panel_N120.csv: other, largest value"
+  },
+  {
+   "key": "other_largest",
+   "value": "1.082",
+   "where": "panel_N120.csv: other, row MPG"
+  },
+  {
+   "key": "targets_other_farther_than_same",
+   "value": "15",
+   "where": "panel_N120.csv: other above same"
+  },
+  {
+   "key": "targets_other_above_one",
+   "value": "8",
+   "where": "panel_N120.csv: other above 1"
+  },
+  {
+   "key": "targets_same_above_one",
+   "value": "0",
+   "where": "panel_N120.csv: same above 1"
+  },
+  {
+   "key": "candidates_below_the_line",
+   "value": "2",
+   "where": "panel_N120.csv: same at or below 0.75, rows CTBP1 and PDHA1"
+  },
+  {
+   "key": "targets_beyond_the_permutation_test",
+   "value": "10",
+   "where": "panel_N120.csv: column E_above_null, true"
+  },
+  {
+   "key": "below_the_line_and_beyond_the_permutation_test",
+   "value": "CTBP1, PDHA1",
+   "where": "panel_N120.csv: same at or below 0.75 and E_above_null true"
+  },
+  {
+   "key": "same_cotl1",
+   "value": "0.911",
+   "where": "panel_N120.csv: same, row COTL1"
+  },
+  {
+   "key": "excess_cotl1",
+   "value": "0.093",
+   "where": "panel_N120.csv: E (other less same), row COTL1"
+  },
+  {
+   "key": "excess_cotl1_depth_adjusted",
+   "value": "0.032",
+   "where": "panel_N120.csv: E_depth_adjusted, row COTL1"
+  },
+  {
+   "key": "excess_ctbp1",
+   "value": "0.085",
+   "where": "panel_N120.csv: E (other less same), row CTBP1"
+  },
+  {
+   "key": "excess_ctbp1_depth_adjusted",
+   "value": "0.068",
+   "where": "panel_N120.csv: E_depth_adjusted, row CTBP1"
+  },
+  {
+   "key": "excess_pdha1",
+   "value": "0.210",
+   "where": "panel_N120.csv: E (other less same), row PDHA1"
+  },
+  {
+   "key": "excess_pdha1_depth_adjusted",
+   "value": "0.251",
+   "where": "panel_N120.csv: E_depth_adjusted, row PDHA1"
+  },
+  {
+   "key": "cotl1_programmes",
+   "value": "50",
+   "where": "cotl1_map.csv: rows"
+  },
+  {
+   "key": "cotl1_programmes_saved",
+   "value": "50",
+   "where": "cotl1_fake_guides.json: info.rows"
+  },
+  {
+   "key": "cotl1_g1_programmes_beyond_fake",
+   "value": "2",
+   "where": "cotl1_map.csv: g1, size above info.null_95_level.g1"
+  },
+  {
+   "key": "cotl1_g2_programmes_beyond_fake",
+   "value": "20",
+   "where": "cotl1_map.csv: g2, size above info.null_95_level.g2"
+  },
+  {
+   "key": "cotl1_g3_programmes_beyond_fake",
+   "value": "10",
+   "where": "cotl1_map.csv: g3, size above info.null_95_level.g3"
+  },
+  {
+   "key": "cotl1_g4_programmes_beyond_fake",
+   "value": "3",
+   "where": "cotl1_map.csv: g4, size above info.null_95_level.g4"
+  },
+  {
+   "key": "cotl1_guides_where_recount_equals_saved_count",
+   "value": "4",
+   "where": "cotl1_fake_guides.json: info.programmes_beyond_null against the recount from cotl1_map.csv"
+  },
+  {
+   "key": "programmes_beyond_fake_if_noise",
+   "value": "2.5",
+   "where": "cotl1_fake_guides.json: info.expected_if_noise"
+  },
+  {
+   "key": "fake_level_per_cent",
+   "value": "95%",
+   "where": "cotl1_fake_guides.json: info.expected_if_noise over info.rows: 2.5 of 50 pass by chance, 5%; the level is the rest"
+  },
+  {
+   "key": "fake_guide_splits",
+   "value": "200",
+   "where": "cotl1_fake_guides.json: info.fake_splits"
+  },
+  {
+   "key": "cotl1_g1_fake_level",
+   "value": "0.061",
+   "where": "cotl1_fake_guides.json: info.null_95_level.g1"
+  },
+  {
+   "key": "cotl1_g2_fake_level",
+   "value": "0.075",
+   "where": "cotl1_fake_guides.json: info.null_95_level.g2"
+  },
+  {
+   "key": "cotl1_g3_fake_level",
+   "value": "0.053",
+   "where": "cotl1_fake_guides.json: info.null_95_level.g3"
+  },
+  {
+   "key": "cotl1_g4_fake_level",
+   "value": "0.055",
+   "where": "cotl1_fake_guides.json: info.null_95_level.g4"
+  },
+  {
+   "key": "cotl1_largest_shift_guide",
+   "value": "g2",
+   "where": "cotl1_map.csv: largest size of the map"
+  },
+  {
+   "key": "cotl1_largest_shift",
+   "value": "+0.160",
+   "where": "cotl1_map.csv: g2, largest size of the map"
+  }
+ ],
+ "software": {
+  "python": "3.11.18",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "matplotlib": "3.9.4",
+  "pillow": "11.3.0"
+ }
+}
