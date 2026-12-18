@@ -1,0 +1,37 @@
+110 regions (85 guides, 25 promoters) x 525 factors
+  50/525 factors done
+  !! E2F4 (ENCFF039ECH): <urlopen error [Errno 104] Connection reset by peer>
+  !! E2F7 (ENCFF450JXG): <urlopen error [Errno 104] Connection reset by peer>
+  !! ELF2 (ENCFF142SOC): <urlopen error [Errno 104] Connection reset by peer>
+  !! ELK3 (ENCFF064LME): <urlopen error [Errno 104] Connection reset by peer>
+  100/525 factors done
+  !! HDAC2 (ENCFF182MPT): <urlopen error [Errno 104] Connection reset by peer>
+  !! GTF2B (ENCFF987FJR): <urlopen error [Errno 104] Connection reset by peer>
+  !! HMBOX1 (ENCFF242EXR): <urlopen error [Errno 104] Connection reset by peer>
+  150/525 factors done
+  !! LEF1 (ENCFF970TWU): <urlopen error [Errno 104] Connection reset by peer>
+  !! KLF1 (ENCFF089MSM): <urlopen error [Errno 104] Connection reset by peer>
+  !! MCM2 (ENCFF239WEU): <urlopen error [Errno 104] Connection reset by peer>
+  200/525 factors done
+  !! NFE2L1 (ENCFF265ZFH): <urlopen error [Errno 104] Connection reset by peer>
+  !! NFYB (ENCFF978CBG): <urlopen error [Errno 104] Connection reset by peer>
+  !! NKRF (ENCFF901FPN): <urlopen error [Errno 104] Connection reset by peer>
+  250/525 factors done
+  !! RFX5 (ENCFF969MJS): <urlopen error [Errno 104] Connection reset by peer>
+  300/525 factors done
+  !! SIRT6 (ENCFF821XJU): <urlopen error [Errno 104] Connection reset by peer>
+  !! SMAD4 (ENCFF934NEX): <urlopen error [Errno 104] Connection reset by peer>
+  !! SNAPC5 (ENCFF060JTC): <urlopen error [Errno 104] Connection reset by peer>
+  !! SRSF7 (ENCFF056YCN): <urlopen error [Errno 104] Connection reset by peer>
+  !! SUPT5H (ENCFF677KHI): <urlopen error [Errno 104] Connection reset by peer>
+  350/525 factors done
+  !! TBL1XR1 (ENCFF894WRC): <urlopen error [Errno 104] Connection reset by peer>
+  !! TEAD2 (ENCFF572YJZ): <urlopen error [Errno 104] Connection reset by peer>
+  400/525 factors done
+  450/525 factors done
+  !! ZNF445 (ENCFF544JBZ): <urlopen error [Errno 104] Connection reset by peer>
+  !! ZNF57 (ENCFF945IST): <urlopen error [Errno 104] Connection reset by peer>
+  500/525 factors done
+502 factors retrieved; mean occupancy 0.129
+wrote results/chromatin/guide_tf_occupancy.csv (85, 502) and results/chromatin/promoter_tf_occupancy.csv (25, 502)
+TF_OCCUPANCY_OK
