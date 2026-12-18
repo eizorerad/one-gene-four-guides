@@ -39,7 +39,9 @@ Nine figure and table notebooks and the walkthrough ran successfully. The articl
 
 We ran the reporting step again in a separate Linux workspace using the numerical outputs of the completed full analysis. The comparison against the release passed, as did all 188 tests with the ENCODE tracks available. The final run used the revised COTL1 schematic and rebuilt the nine figure and table notebooks plus the walkthrough.
 
-On Apple Silicon we installed the locked environment in a clean copy and ran `pixi run --locked reproduce`. The [article](article.pdf) and [supplement](supplement.pdf) have eight and three pages. The text extracted from both PDFs, including the values in the tables, matched the Linux build. PDF metadata and small rendering differences can vary across systems.
+On Apple Silicon we installed the locked environment in a clean copy and ran `pixi run --locked reproduce`. At [revision f6d596f](https://github.com/eizorerad/one-gene-four-guides/commit/f6d596f9ca4ef5eda27a787abc3ea59f68fe26e2), the text extracted from both PDFs, including the values in the tables, matched the Linux build. PDF metadata and small rendering differences can vary across systems.
+
+After shortening the opening and the disclosure, we repeated the locked build on Apple Silicon. Only those two passages changed in the eight-page [article](article.pdf). The three-page [supplement](supplement.pdf) was unchanged.
 
 ## Scope
 
