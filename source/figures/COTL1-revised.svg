@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="101.6mm" height="101.6mm" viewBox="0 0 1200 1200" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Pooling can mask guide-specific responses</title>
+  <desc id="figure-description">Four CRISPRi guides target COTL1. In human K562 cells, g2 (orange) and g4 (purple) both show strong target repression. More expression changes are observed with g2 and fewer with g4. Pooling can obscure these differences. The symbols are qualitative and do not represent gene counts or proportions, relative knockdown strength or a causal mechanism.</desc>
+  <g id="canvas" inkscape:label="01   Background" inkscape:groupmode="layer">
+    <rect id="white-paper" x="0" y="0" width="1200" height="1200" fill="#FFFFFF"/>
+  </g>
+  <g id="target" inkscape:label="02   COTL1" inkscape:groupmode="layer">
+    <g id="cotl1-locus" inkscape:label="COTL1 · gene track">
+      <line id="gene-track" x1="179" y1="60" x2="1021" y2="60" stroke="#292E37" stroke-width="5.8"/>
+      <rect id="gene-block-1" x="293" y="39" width="63" height="42" fill="#292E37"/>
+      <rect id="gene-block-2" x="459" y="30" width="282" height="60" fill="#292E37"/>
+      <rect id="gene-block-3" x="823" y="39" width="48" height="42" fill="#292E37"/>
+      <rect id="gene-block-4" x="916" y="39" width="50" height="42" fill="#292E37"/>
+      <text id="target-symbol" x="598" y="76" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="45" font-weight="700" font-style="italic" fill="#FFFFFF">COTL1</text>
+    </g>
+  </g>
+  <g id="guides" inkscape:label="03   CRISPRi" inkscape:groupmode="layer">
+    <g id="g1-guide" inkscape:label="g1 · CRISPRi guide" transform="translate(0 -77)">
+      <g id="g1-spacer" inkscape:label="Guide strand">
+        <line id="g1-backbone" x1="104" y1="249" x2="214.8" y2="249" stroke="#B3B6BB" stroke-width="5.7"/>
+        <line id="g1-base-1" x1="122" y1="249" x2="122" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g1-base-2" x1="134.6" y1="249" x2="134.6" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g1-base-3" x1="147.2" y1="249" x2="147.2" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g1-base-4" x1="159.8" y1="249" x2="159.8" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g1-base-5" x1="172.4" y1="249" x2="172.4" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g1-base-6" x1="185" y1="249" x2="185" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g1-base-7" x1="197.6" y1="249" x2="197.6" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+      </g>
+      <g id="g1-stem-loop" inkscape:label="Stem and loop">
+        <line id="g1-stem-a" x1="213" y1="251.7" x2="213" y2="221.7" stroke="#B3B6BB" stroke-width="3.65"/>
+        <line id="g1-stem-b" x1="231" y1="251.7" x2="231" y2="221.7" stroke="#B3B6BB" stroke-width="3.65"/>
+        <path id="g1-pair-1" d="M 213 233.1 q 9 3 18 0" fill="none" stroke="#B3B6BB" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <path id="g1-pair-2" d="M 213 243.7 q 9 3 18 0" fill="none" stroke="#B3B6BB" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <ellipse id="g1-loop" cx="222" cy="212" rx="15.3" ry="12" fill="none" stroke="#B3B6BB" stroke-width="3.8"/>
+      </g>
+      <text id="g1-name" x="171" y="296.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="39" font-weight="700" fill="#69717D">g1</text>
+    </g>
+    <g id="g2-guide" inkscape:label="g2 · CRISPRi guide" transform="translate(0 -77)">
+      <g id="g2-spacer" inkscape:label="Guide strand">
+        <line id="g2-backbone" x1="390" y1="249" x2="500.8" y2="249" stroke="#CD5515" stroke-width="5.7"/>
+        <line id="g2-base-1" x1="408" y1="249" x2="408" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+        <line id="g2-base-2" x1="420.6" y1="249" x2="420.6" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+        <line id="g2-base-3" x1="433.2" y1="249" x2="433.2" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+        <line id="g2-base-4" x1="445.8" y1="249" x2="445.8" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+        <line id="g2-base-5" x1="458.4" y1="249" x2="458.4" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+        <line id="g2-base-6" x1="471" y1="249" x2="471" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+        <line id="g2-base-7" x1="483.6" y1="249" x2="483.6" y2="235.5" stroke="#CD5515" stroke-width="3.5"/>
+      </g>
+      <g id="g2-stem-loop" inkscape:label="Stem and loop">
+        <line id="g2-stem-a" x1="499" y1="251.7" x2="499" y2="221.7" stroke="#CD5515" stroke-width="3.65"/>
+        <line id="g2-stem-b" x1="517" y1="251.7" x2="517" y2="221.7" stroke="#CD5515" stroke-width="3.65"/>
+        <path id="g2-pair-1" d="M 499 233.1 q 9 3 18 0" fill="none" stroke="#CD5515" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <path id="g2-pair-2" d="M 499 243.7 q 9 3 18 0" fill="none" stroke="#CD5515" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <ellipse id="g2-loop" cx="508" cy="212" rx="15.3" ry="12" fill="none" stroke="#CD5515" stroke-width="3.8"/>
+      </g>
+      <text id="g2-name" x="457" y="296.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="39" font-weight="700" fill="#CD5515">g2</text>
+    </g>
+    <g id="g3-guide" inkscape:label="g3 · CRISPRi guide" transform="translate(0 -77)">
+      <g id="g3-spacer" inkscape:label="Guide strand">
+        <line id="g3-backbone" x1="676" y1="249" x2="786.8" y2="249" stroke="#B3B6BB" stroke-width="5.7"/>
+        <line id="g3-base-1" x1="694" y1="249" x2="694" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g3-base-2" x1="706.6" y1="249" x2="706.6" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g3-base-3" x1="719.2" y1="249" x2="719.2" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g3-base-4" x1="731.8" y1="249" x2="731.8" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g3-base-5" x1="744.4" y1="249" x2="744.4" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g3-base-6" x1="757" y1="249" x2="757" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+        <line id="g3-base-7" x1="769.6" y1="249" x2="769.6" y2="235.5" stroke="#B3B6BB" stroke-width="3.5"/>
+      </g>
+      <g id="g3-stem-loop" inkscape:label="Stem and loop">
+        <line id="g3-stem-a" x1="785" y1="251.7" x2="785" y2="221.7" stroke="#B3B6BB" stroke-width="3.65"/>
+        <line id="g3-stem-b" x1="803" y1="251.7" x2="803" y2="221.7" stroke="#B3B6BB" stroke-width="3.65"/>
+        <path id="g3-pair-1" d="M 785 233.1 q 9 3 18 0" fill="none" stroke="#B3B6BB" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <path id="g3-pair-2" d="M 785 243.7 q 9 3 18 0" fill="none" stroke="#B3B6BB" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <ellipse id="g3-loop" cx="794" cy="212" rx="15.3" ry="12" fill="none" stroke="#B3B6BB" stroke-width="3.8"/>
+      </g>
+      <text id="g3-name" x="743" y="296.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="39" font-weight="700" fill="#69717D">g3</text>
+    </g>
+    <g id="g4-guide" inkscape:label="g4 · CRISPRi guide" transform="translate(0 -77)">
+      <g id="g4-spacer" inkscape:label="Guide strand">
+        <line id="g4-backbone" x1="962" y1="249" x2="1072.8" y2="249" stroke="#824494" stroke-width="5.7"/>
+        <line id="g4-base-1" x1="980" y1="249" x2="980" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+        <line id="g4-base-2" x1="992.6" y1="249" x2="992.6" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+        <line id="g4-base-3" x1="1005.2" y1="249" x2="1005.2" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+        <line id="g4-base-4" x1="1017.8" y1="249" x2="1017.8" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+        <line id="g4-base-5" x1="1030.4" y1="249" x2="1030.4" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+        <line id="g4-base-6" x1="1043" y1="249" x2="1043" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+        <line id="g4-base-7" x1="1055.6" y1="249" x2="1055.6" y2="235.5" stroke="#824494" stroke-width="3.5"/>
+      </g>
+      <g id="g4-stem-loop" inkscape:label="Stem and loop">
+        <line id="g4-stem-a" x1="1071" y1="251.7" x2="1071" y2="221.7" stroke="#824494" stroke-width="3.65"/>
+        <line id="g4-stem-b" x1="1089" y1="251.7" x2="1089" y2="221.7" stroke="#824494" stroke-width="3.65"/>
+        <path id="g4-pair-1" d="M 1071 233.1 q 9 3 18 0" fill="none" stroke="#824494" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <path id="g4-pair-2" d="M 1071 243.7 q 9 3 18 0" fill="none" stroke="#824494" stroke-width="3.1" stroke-linecap="butt" stroke-linejoin="round"/>
+        <ellipse id="g4-loop" cx="1080" cy="212" rx="15.3" ry="12" fill="none" stroke="#824494" stroke-width="3.8"/>
+      </g>
+      <text id="g4-name" x="1029" y="296.5" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="39" font-weight="700" fill="#824494">g4</text>
+    </g>
+    <g id="select-g2" inkscape:label="g2 to K562 cells">
+      <path id="select-g2-shaft" d="M 450 242 C 385 251 321 262 288 308 L 282.55 315.68" fill="none" stroke="#CD5515" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="select-g2-tip" d="M 274.00 328.00 L 279.06 301.08 Q 283.92 313.71 297.46 313.85 Z" fill="#CD5515"/>
+    </g>
+    <g id="select-g4" inkscape:label="g4 to K562 cells">
+      <path id="select-g4-shaft" d="M 1024 242 C 990 253 958 274 946 306 L 942.67 314.11" fill="none" stroke="#824494" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="select-g4-tip" d="M 937.00 328.00 L 936.08 300.62 Q 943.58 311.89 956.82 309.09 Z" fill="#824494"/>
+    </g>
+  </g>
+  <g id="k562" inkscape:label="04   K562 cells" inkscape:groupmode="layer">
+    <text id="cell-type" x="600" y="353" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="42" font-weight="700" fill="#252B36">K562 cells</text>
+    <g id="g2-population" inkscape:label="g2 · K562 population" transform="translate(19 -115) scale(1.005)">
+      <g id="g2-cell-03" inkscape:label="g2 · Upper right cell">
+        <path id="g2-cell-03-cytoplasm" d="M 263.2 549.4 C 268.6 505.5 297.4 471.2 337.8 471.2 C 370.7 471.2 399.9 492.7 399.9 524.4 C 399.9 549.2 382.6 582.6 366.5 591.5 C 348.1 601.6 323.5 605.8 301.5 605.8 C 274.3 605.8 257.9 592.6 263.2 549.4 Z" fill="#FCF0E9"/>
+        <path id="g2-cell-03-membrane" d="M 263.2 549.4 C 268.6 505.5 297.4 471.2 337.8 471.2 C 370.7 471.2 399.9 492.7 399.9 524.4 C 399.9 549.2 382.6 582.6 366.5 591.5 C 348.1 601.6 323.5 605.8 301.5 605.8 C 274.3 605.8 257.9 592.6 263.2 549.4 Z" fill="none" stroke="#CD5515" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g2-cell-03-nucleus" inkscape:label="Nucleus">
+          <path id="g2-cell-03-nucleoplasm" d="M 283.8 548.1 C 283.1 536.3 293.9 519.2 308.4 509.8 C 330.1 495.7 357.5 494.4 373.1 507.5 C 388 520 384.4 539.5 367.8 553.4 C 355.3 564 328.7 574.7 307.9 573.1 C 293 572 284.6 562.7 283.8 548.1 Z" fill="#D4CAE5"/>
+          <path id="g2-cell-03-envelope" d="M 283.8 548.1 C 283.1 536.3 293.9 519.2 308.4 509.8 C 330.1 495.7 357.5 494.4 373.1 507.5 C 388 520 384.4 539.5 367.8 553.4 C 355.3 564 328.7 574.7 307.9 573.1 C 293 572 284.6 562.7 283.8 548.1 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g2-cell-03-chromatin" inkscape:label="Chromatin">
+            <circle id="g2-cell-03-focus-01" cx="340.5" cy="508.3" r="1.82" fill="#baabd4"/>
+            <circle id="g2-cell-03-focus-02" cx="355.5" cy="509" r="1.64" fill="#baaad1"/>
+            <circle id="g2-cell-03-focus-03" cx="322.5" cy="512" r="1.82" fill="#b7abd4"/>
+            <circle id="g2-cell-03-focus-04" cx="352.9" cy="519.4" r="1.91" fill="#beb2d4"/>
+            <circle id="g2-cell-03-focus-05" cx="338.1" cy="520.9" r="2.07" fill="#beb2d4"/>
+            <circle id="g2-cell-03-focus-06" cx="304.1" cy="525.1" r="2.07" fill="#b9acd3"/>
+            <circle id="g2-cell-03-focus-07" cx="323.5" cy="524.5" r="1.73" fill="#bbaed5"/>
+            <circle id="g2-cell-03-focus-08" cx="367.8" cy="532.9" r="2.75" fill="#bcb1d5"/>
+            <circle id="g2-cell-03-focus-09" cx="323.8" cy="537.5" r="1.17" fill="#c4b8d8"/>
+            <circle id="g2-cell-03-focus-10" cx="294.9" cy="540.1" r="2.07" fill="#bcb0d7"/>
+            <circle id="g2-cell-03-focus-11" cx="359.9" cy="547.3" r="1.3" fill="#c1b5d4"/>
+            <circle id="g2-cell-03-focus-12" cx="330.2" cy="558.5" r="1.53" fill="#beb3d7"/>
+          </g>
+          <circle id="g2-cell-03-nucleolus-1" cx="342.3" cy="541" r="7.18" fill="#afa1c8"/>
+          <circle id="g2-cell-03-nucleolus-2" cx="311.8" cy="553.3" r="6.51" fill="#b4a6cd"/>
+        </g>
+      </g>
+      <g id="g2-cell-02" inkscape:label="g2 · Upper left cell">
+        <path id="g2-cell-02-cytoplasm" d="M 144.9 523.3 C 144.9 485.2 176.9 455.9 214.1 455.9 C 243.1 455.9 259.4 474.6 272.2 507.1 C 279.4 525.2 275.5 551.8 262.9 572.9 C 254.3 587.1 238.5 595.2 219.8 594.5 C 198.5 593.8 181.7 585.4 164.2 567.1 C 151.8 554.1 144.9 539.8 144.9 523.3 Z" fill="#FCF0E9"/>
+        <path id="g2-cell-02-membrane" d="M 144.9 523.3 C 144.9 485.2 176.9 455.9 214.1 455.9 C 243.1 455.9 259.4 474.6 272.2 507.1 C 279.4 525.2 275.5 551.8 262.9 572.9 C 254.3 587.1 238.5 595.2 219.8 594.5 C 198.5 593.8 181.7 585.4 164.2 567.1 C 151.8 554.1 144.9 539.8 144.9 523.3 Z" fill="none" stroke="#CD5515" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g2-cell-02-nucleus" inkscape:label="Nucleus">
+          <path id="g2-cell-02-nucleoplasm" d="M 173.9 510.5 C 176 490.5 198.7 470.5 220.6 470.5 C 241.3 470.5 253.4 482.5 251.8 500.6 C 250.2 520.9 220.5 540.8 200.5 540.8 C 182 540.8 172.1 527.3 173.9 510.5 Z" fill="#D4CAE5"/>
+          <path id="g2-cell-02-envelope" d="M 173.9 510.5 C 176 490.5 198.7 470.5 220.6 470.5 C 241.3 470.5 253.4 482.5 251.8 500.6 C 250.2 520.9 220.5 540.8 200.5 540.8 C 182 540.8 172.1 527.3 173.9 510.5 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g2-cell-02-chromatin" inkscape:label="Chromatin">
+            <circle id="g2-cell-02-focus-01" cx="207" cy="481.9" r="1.91" fill="#c0b6d9"/>
+            <circle id="g2-cell-02-focus-02" cx="192.8" cy="490.2" r="1.99" fill="#bcb0d6"/>
+            <circle id="g2-cell-02-focus-03" cx="206" cy="497" r="1.17" fill="#c4b5d4"/>
+            <circle id="g2-cell-02-focus-04" cx="191.3" cy="500.9" r="1.3" fill="#c5bcdb"/>
+            <circle id="g2-cell-02-focus-05" cx="184.2" cy="505.6" r="2.8" fill="#b2a5cd"/>
+            <circle id="g2-cell-02-focus-06" cx="203.9" cy="506.6" r="1.91" fill="#b9b0d5"/>
+            <circle id="g2-cell-02-focus-07" cx="197.7" cy="518.1" r="2.75" fill="#b2a7d0"/>
+            <circle id="g2-cell-02-focus-08" cx="233.2" cy="516.4" r="1.73" fill="#c3b8d6"/>
+            <circle id="g2-cell-02-focus-09" cx="215.5" cy="517.2" r="1.53" fill="#c0b6d9"/>
+            <circle id="g2-cell-02-focus-10" cx="214.5" cy="522.2" r="1.53" fill="#c3b9da"/>
+            <circle id="g2-cell-02-focus-11" cx="188.2" cy="528.2" r="1.82" fill="#bcb2d6"/>
+            <circle id="g2-cell-02-focus-12" cx="200.7" cy="529.9" r="2.5" fill="#b2a7d0"/>
+          </g>
+          <circle id="g2-cell-02-nucleolus-1" cx="229.3" cy="489.9" r="7.67" fill="#b0a2ca"/>
+        </g>
+        <path id="g2-cell-02-cotl1-rna" d="M 233.0 553.3 c 1.9 -3.7 4.1 -4 6.1 -0.7 s 3.9 3.2 5.8 0 s 3.9 -3.2 5.8 0 s 3.8 3.2 5.6 -0.7" fill="none" stroke="#235773" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="g2-cell-05" inkscape:label="g2 · Lower right cell">
+        <path id="g2-cell-05-cytoplasm" d="M 285.1 645.9 C 285.1 615.3 317.9 587.8 355.4 587.8 C 392 587.8 412.3 622 412.3 657.1 C 412.3 693.1 387.6 722.8 350.4 722.8 C 318.9 722.8 292.6 701.8 289 680.9 C 287.8 673.6 285.1 658.7 285.1 645.9 Z" fill="#FCF0E9"/>
+        <path id="g2-cell-05-membrane" d="M 285.1 645.9 C 285.1 615.3 317.9 587.8 355.4 587.8 C 392 587.8 412.3 622 412.3 657.1 C 412.3 693.1 387.6 722.8 350.4 722.8 C 318.9 722.8 292.6 701.8 289 680.9 C 287.8 673.6 285.1 658.7 285.1 645.9 Z" fill="none" stroke="#CD5515" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g2-cell-05-nucleus" inkscape:label="Nucleus">
+          <path id="g2-cell-05-nucleoplasm" d="M 303.6 657.8 C 303.6 634.4 322.8 613.3 342.7 613.3 C 358.4 613.3 370.1 625.5 368.2 643.6 C 366 664.8 343.9 688.9 326.6 688.9 C 311.4 688.9 303.6 674.8 303.6 657.8 Z" fill="#D4CAE5"/>
+          <path id="g2-cell-05-envelope" d="M 303.6 657.8 C 303.6 634.4 322.8 613.3 342.7 613.3 C 358.4 613.3 370.1 625.5 368.2 643.6 C 366 664.8 343.9 688.9 326.6 688.9 C 311.4 688.9 303.6 674.8 303.6 657.8 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g2-cell-05-chromatin" inkscape:label="Chromatin">
+            <circle id="g2-cell-05-focus-01" cx="349.2" cy="623.4" r="2.43" fill="#b4a8d4"/>
+            <circle id="g2-cell-05-focus-02" cx="336.5" cy="625.1" r="2.86" fill="#b5a8d4"/>
+            <circle id="g2-cell-05-focus-03" cx="348.8" cy="631.6" r="1.73" fill="#c0b4da"/>
+            <circle id="g2-cell-05-focus-04" cx="318.5" cy="636.8" r="2.23" fill="#b4a8d2"/>
+            <circle id="g2-cell-05-focus-05" cx="342" cy="640.2" r="2.15" fill="#baacd5"/>
+            <circle id="g2-cell-05-focus-06" cx="328.9" cy="642.6" r="2.5" fill="#b7aad1"/>
+            <circle id="g2-cell-05-focus-07" cx="358.7" cy="643.5" r="1.82" fill="#beb4d8"/>
+            <circle id="g2-cell-05-focus-08" cx="313.5" cy="652.5" r="2.63" fill="#b9add4"/>
+            <circle id="g2-cell-05-focus-09" cx="352.7" cy="657" r="2.56" fill="#b8aad2"/>
+            <circle id="g2-cell-05-focus-10" cx="338.6" cy="658.1" r="2.23" fill="#bfb3d7"/>
+            <circle id="g2-cell-05-focus-11" cx="320.8" cy="662.8" r="1.99" fill="#bfb2d7"/>
+            <circle id="g2-cell-05-focus-12" cx="329.5" cy="676.9" r="2.37" fill="#b6aad0"/>
+          </g>
+        </g>
+        <path id="g2-cell-05-cotl1-rna" d="M 373.4 652.9 c 1.9 -3.7 4.1 -4 6.1 -0.7 s 3.9 3.2 5.8 0 s 3.9 -3.2 5.8 0 s 3.8 3.2 5.6 -0.7" fill="none" stroke="#235773" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="g2-cell-01" inkscape:label="g2 · Left cell">
+        <path id="g2-cell-01-cytoplasm" d="M 57.4 600.3 C 59.1 562.3 88.8 533.7 124 533.7 C 151.8 533.7 162.3 553 176.8 574.6 C 192.1 597.7 191.4 616.2 175.8 637.1 C 160.1 658.3 141.3 666.4 117.8 666.4 C 82.1 666.4 55.7 637.7 57.4 600.3 Z" fill="#FCF0E9"/>
+        <path id="g2-cell-01-membrane" d="M 57.4 600.3 C 59.1 562.3 88.8 533.7 124 533.7 C 151.8 533.7 162.3 553 176.8 574.6 C 192.1 597.7 191.4 616.2 175.8 637.1 C 160.1 658.3 141.3 666.4 117.8 666.4 C 82.1 666.4 55.7 637.7 57.4 600.3 Z" fill="none" stroke="#CD5515" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g2-cell-01-nucleus" inkscape:label="Nucleus">
+          <path id="g2-cell-01-nucleoplasm" d="M 77.1 605.9 C 84.8 585.7 105.8 554.5 130.8 554.5 C 144.3 554.5 153.6 562.8 153.6 576.5 C 153.6 592.7 134.6 611.4 117.7 625.7 C 106.7 635.1 94.5 639 83.8 634.7 C 74.2 630.7 71.9 619.5 77.1 605.9 Z" fill="#D4CAE5"/>
+          <path id="g2-cell-01-envelope" d="M 77.1 605.9 C 84.8 585.7 105.8 554.5 130.8 554.5 C 144.3 554.5 153.6 562.8 153.6 576.5 C 153.6 592.7 134.6 611.4 117.7 625.7 C 106.7 635.1 94.5 639 83.8 634.7 C 74.2 630.7 71.9 619.5 77.1 605.9 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g2-cell-01-chromatin" inkscape:label="Chromatin">
+            <circle id="g2-cell-01-focus-01" cx="119.9" cy="565.3" r="2.15" fill="#b6acd0"/>
+            <circle id="g2-cell-01-focus-02" cx="136.2" cy="566.5" r="2.56" fill="#b4aad0"/>
+            <circle id="g2-cell-01-focus-03" cx="105" cy="571.9" r="1.91" fill="#c3b7d8"/>
+            <circle id="g2-cell-01-focus-04" cx="143.5" cy="576" r="2.3" fill="#b6acd1"/>
+            <circle id="g2-cell-01-focus-05" cx="118" cy="577.6" r="2.23" fill="#b5abd3"/>
+            <circle id="g2-cell-01-focus-06" cx="103.2" cy="585" r="2.15" fill="#b8acd4"/>
+            <circle id="g2-cell-01-focus-07" cx="132.1" cy="584.9" r="2.07" fill="#baacd6"/>
+            <circle id="g2-cell-01-focus-08" cx="141.1" cy="589.9" r="2.07" fill="#baacd5"/>
+            <circle id="g2-cell-01-focus-09" cx="94.4" cy="595.2" r="2.43" fill="#b8add4"/>
+            <circle id="g2-cell-01-focus-10" cx="116" cy="596" r="1.99" fill="#b7aad2"/>
+            <circle id="g2-cell-01-focus-11" cx="131.9" cy="601.1" r="2.07" fill="#bbadd2"/>
+            <circle id="g2-cell-01-focus-12" cx="117" cy="609" r="1.99" fill="#bcb0d6"/>
+            <circle id="g2-cell-01-focus-13" cx="82.3" cy="617.3" r="1.42" fill="#c2bad9"/>
+          </g>
+          <circle id="g2-cell-01-nucleolus-1" cx="97.4" cy="614.5" r="7.74" fill="#aea0c8"/>
+        </g>
+        <path id="g2-cell-01-cotl1-rna" d="M 140.9 627.3 c 1.9 -3.7 4.1 -4 6.1 -0.7 s 3.9 3.2 5.8 0 s 3.9 -3.2 5.8 0 s 3.8 3.2 5.6 -0.7" fill="none" stroke="#235773" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="g2-cell-04" inkscape:label="g2 · Lower left cell">
+        <path id="g2-cell-04-cytoplasm" d="M 152.2 678 C 152.2 663.7 157.2 651.5 165.3 639.6 C 182.7 614 205.5 601.5 231.2 601.5 C 267.8 601.5 289.4 629.8 289.4 666.4 C 289.4 704.6 249.3 738.4 213.3 738.4 C 178.4 738.4 152.2 712.6 152.2 678 Z" fill="#FCF0E9"/>
+        <path id="g2-cell-04-membrane" d="M 152.2 678 C 152.2 663.7 157.2 651.5 165.3 639.6 C 182.7 614 205.5 601.5 231.2 601.5 C 267.8 601.5 289.4 629.8 289.4 666.4 C 289.4 704.6 249.3 738.4 213.3 738.4 C 178.4 738.4 152.2 712.6 152.2 678 Z" fill="none" stroke="#CD5515" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g2-cell-04-nucleus" inkscape:label="Nucleus">
+          <path id="g2-cell-04-nucleoplasm" d="M 188.4 665.3 C 192.1 640.3 217.3 624.1 237.5 624.1 C 257.6 624.1 270.7 637.1 268 655.5 C 264.7 677.2 241.9 700.5 214.7 700.5 C 194.9 700.5 185.5 685.6 188.4 665.3 Z" fill="#D4CAE5"/>
+          <path id="g2-cell-04-envelope" d="M 188.4 665.3 C 192.1 640.3 217.3 624.1 237.5 624.1 C 257.6 624.1 270.7 637.1 268 655.5 C 264.7 677.2 241.9 700.5 214.7 700.5 C 194.9 700.5 185.5 685.6 188.4 665.3 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g2-cell-04-chromatin" inkscape:label="Chromatin">
+            <circle id="g2-cell-04-focus-01" cx="239.9" cy="633.1" r="2.07" fill="#b5aad2"/>
+            <circle id="g2-cell-04-focus-02" cx="225" cy="634" r="1.99" fill="#baaed4"/>
+            <circle id="g2-cell-04-focus-03" cx="249" cy="634.5" r="1.42" fill="#bdb0d2"/>
+            <circle id="g2-cell-04-focus-04" cx="257.5" cy="641.5" r="1.3" fill="#c4b9d8"/>
+            <circle id="g2-cell-04-focus-05" cx="210" cy="643" r="2.3" fill="#b4a6cf"/>
+            <circle id="g2-cell-04-focus-06" cx="244.9" cy="646" r="1.91" fill="#baaed3"/>
+            <circle id="g2-cell-04-focus-07" cx="220.8" cy="647.6" r="2.07" fill="#b3a6d0"/>
+            <circle id="g2-cell-04-focus-08" cx="232.5" cy="648" r="2.3" fill="#baaed4"/>
+            <circle id="g2-cell-04-focus-09" cx="256" cy="653.1" r="1.91" fill="#c0b5d6"/>
+            <circle id="g2-cell-04-focus-10" cx="201.9" cy="657.1" r="2.07" fill="#b8abd1"/>
+            <circle id="g2-cell-04-focus-11" cx="221.7" cy="659.5" r="1.82" fill="#baaed2"/>
+            <circle id="g2-cell-04-focus-12" cx="203" cy="671.2" r="2.15" fill="#b6aace"/>
+            <circle id="g2-cell-04-focus-13" cx="218" cy="674" r="1.99" fill="#beb1d6"/>
+            <circle id="g2-cell-04-focus-14" cx="213.3" cy="688.6" r="2.43" fill="#baaad2"/>
+          </g>
+          <circle id="g2-cell-04-nucleolus-1" cx="239.4" cy="669.5" r="7.67" fill="#b0a2ca"/>
+        </g>
+      </g>
+    </g>
+    <g id="g4-population" inkscape:label="g4 · K562 population" transform="translate(66 -115) scale(1.005)">
+      <g id="g4-cell-01" inkscape:label="g4 · Upper left cell">
+        <path id="g4-cell-01-cytoplasm" d="M 717.8 536.7 C 717.8 502.7 746.2 475.1 778.7 475.1 C 815.6 475.1 836.6 502.1 836.6 537.4 C 836.6 571.3 819.7 597.4 787.6 597.4 C 752.4 597.4 717.8 573.7 717.8 536.7 Z" fill="#F5EFF8"/>
+        <path id="g4-cell-01-membrane" d="M 717.8 536.7 C 717.8 502.7 746.2 475.1 778.7 475.1 C 815.6 475.1 836.6 502.1 836.6 537.4 C 836.6 571.3 819.7 597.4 787.6 597.4 C 752.4 597.4 717.8 573.7 717.8 536.7 Z" fill="none" stroke="#824494" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g4-cell-01-nucleus" inkscape:label="Nucleus">
+          <path id="g4-cell-01-nucleoplasm" d="M 743 537.3 C 743.4 511 765.8 488.3 790.5 488.3 C 806.3 488.3 817.5 500 815.1 517.4 C 813.3 531.2 800.3 543.1 786.7 555.1 C 778.8 562 771.8 565.8 763.7 565.8 C 750.6 565.8 742.8 552.7 743 537.3 Z" fill="#D4CAE5"/>
+          <path id="g4-cell-01-envelope" d="M 743 537.3 C 743.4 511 765.8 488.3 790.5 488.3 C 806.3 488.3 817.5 500 815.1 517.4 C 813.3 531.2 800.3 543.1 786.7 555.1 C 778.8 562 771.8 565.8 763.7 565.8 C 750.6 565.8 742.8 552.7 743 537.3 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g4-cell-01-chromatin" inkscape:label="Chromatin">
+            <circle id="g4-cell-01-focus-01" cx="792.7" cy="500.7" r="2.5" fill="#b5a8cd"/>
+            <circle id="g4-cell-01-focus-02" cx="776.5" cy="501.1" r="2.37" fill="#b4a8ce"/>
+            <circle id="g4-cell-01-focus-03" cx="761.9" cy="511.1" r="2.07" fill="#b8acd1"/>
+            <circle id="g4-cell-01-focus-04" cx="781.6" cy="515.2" r="2.8" fill="#ac9ec8"/>
+            <circle id="g4-cell-01-focus-05" cx="805.5" cy="513.8" r="1.53" fill="#bfb4d7"/>
+            <circle id="g4-cell-01-focus-06" cx="790" cy="515.3" r="2.43" fill="#b8aad0"/>
+            <circle id="g4-cell-01-focus-07" cx="804.4" cy="518.9" r="1.91" fill="#bfb3d7"/>
+            <circle id="g4-cell-01-focus-08" cx="770" cy="520.8" r="2.15" fill="#bfb4d7"/>
+            <circle id="g4-cell-01-focus-09" cx="754.6" cy="524" r="2.23" fill="#b8abd1"/>
+            <circle id="g4-cell-01-focus-10" cx="781.3" cy="533.8" r="2.43" fill="#baacd1"/>
+            <circle id="g4-cell-01-focus-11" cx="795.4" cy="533.1" r="1.91" fill="#bbb0d5"/>
+            <circle id="g4-cell-01-focus-12" cx="758.5" cy="538.6" r="2.56" fill="#bcaed4"/>
+            <circle id="g4-cell-01-focus-13" cx="771.1" cy="553.1" r="2.07" fill="#b7abd1"/>
+            <circle id="g4-cell-01-focus-14" cx="757.4" cy="554.4" r="1.64" fill="#c4b8da"/>
+          </g>
+        </g>
+      </g>
+      <g id="g4-cell-02" inkscape:label="g4 · Upper middle cell">
+        <path id="g4-cell-02-cytoplasm" d="M 834 535 C 834 511.5 847.4 488.5 863.4 472.9 C 875.9 460.6 891.7 454.3 909.1 454.3 C 943.1 454.3 971.4 486.4 971.4 525.3 C 971.4 564.5 940.5 601.1 898.9 601.1 C 863.2 601.1 834 578.2 834 535 Z" fill="#F5EFF8"/>
+        <path id="g4-cell-02-membrane" d="M 834 535 C 834 511.5 847.4 488.5 863.4 472.9 C 875.9 460.6 891.7 454.3 909.1 454.3 C 943.1 454.3 971.4 486.4 971.4 525.3 C 971.4 564.5 940.5 601.1 898.9 601.1 C 863.2 601.1 834 578.2 834 535 Z" fill="none" stroke="#824494" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g4-cell-02-nucleus" inkscape:label="Nucleus">
+          <path id="g4-cell-02-nucleoplasm" d="M 852 538.6 C 853.7 518.6 867.8 496.7 885 482.6 C 896.4 473.2 907.6 469.5 918.4 471.5 C 932.4 474.2 936.5 489.9 926 508.7 C 915.8 527.1 890.9 548.4 875.6 554.4 C 859.2 560.7 850.8 553.2 852 538.6 Z" fill="#D4CAE5"/>
+          <path id="g4-cell-02-envelope" d="M 852 538.6 C 853.7 518.6 867.8 496.7 885 482.6 C 896.4 473.2 907.6 469.5 918.4 471.5 C 932.4 474.2 936.5 489.9 926 508.7 C 915.8 527.1 890.9 548.4 875.6 554.4 C 859.2 560.7 850.8 553.2 852 538.6 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g4-cell-02-chromatin" inkscape:label="Chromatin">
+            <circle id="g4-cell-02-focus-01" cx="914.5" cy="480.2" r="1.53" fill="#bcb1d6"/>
+            <circle id="g4-cell-02-focus-02" cx="891.3" cy="487.3" r="1.91" fill="#bbaed3"/>
+            <circle id="g4-cell-02-focus-03" cx="908.9" cy="494.3" r="2.5" fill="#b4a6d0"/>
+            <circle id="g4-cell-02-focus-04" cx="922.3" cy="495.7" r="1.42" fill="#c0b4d6"/>
+            <circle id="g4-cell-02-focus-05" cx="878" cy="498.5" r="2.3" fill="#bab0d4"/>
+            <circle id="g4-cell-02-focus-06" cx="897.8" cy="499.8" r="1.82" fill="#c5badb"/>
+            <circle id="g4-cell-02-focus-07" cx="883.1" cy="505.1" r="2.23" fill="#b7a9d2"/>
+            <circle id="g4-cell-02-focus-08" cx="917.4" cy="505.8" r="2.3" fill="#b4a6ce"/>
+            <circle id="g4-cell-02-focus-09" cx="889.5" cy="508" r="1.42" fill="#c1b5d8"/>
+            <circle id="g4-cell-02-focus-10" cx="874.4" cy="512.4" r="1.64" fill="#beb1d4"/>
+            <circle id="g4-cell-02-focus-11" cx="866.6" cy="516.7" r="2.23" fill="#b7abd0"/>
+            <circle id="g4-cell-02-focus-12" cx="900.6" cy="516.9" r="2.5" fill="#b5a7d0"/>
+            <circle id="g4-cell-02-focus-13" cx="898.5" cy="527.5" r="1.3" fill="#c2b5d5"/>
+            <circle id="g4-cell-02-focus-14" cx="859.1" cy="541.6" r="1.91" fill="#b6aacf"/>
+            <circle id="g4-cell-02-focus-15" cx="867.9" cy="545.1" r="2.07" fill="#bbb0d5"/>
+          </g>
+          <circle id="g4-cell-02-nucleolus-1" cx="878.4" cy="529.7" r="6.33" fill="#b3a6cb"/>
+        </g>
+        <path id="g4-cell-02-cotl1-rna" d="M 918.3 549.2 c 1.9 -3.7 4.1 -4 6.1 -0.7 s 3.9 3.2 5.8 0 s 3.9 -3.2 5.8 0 s 3.8 3.2 5.6 -0.7" fill="none" stroke="#235773" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="g4-cell-03" inkscape:label="g4 · Right cell">
+        <path id="g4-cell-03-cytoplasm" d="M 927.8 602.7 C 927.1 572.2 959.7 542.7 995.7 542.7 C 1033.1 542.7 1063.5 576.3 1063.5 616 C 1063.5 653.4 1037.9 682 1001.9 682 C 975.7 682 955.4 670.2 943.7 649.7 C 934.5 633.6 928.1 618.8 927.8 602.7 Z" fill="#F5EFF8"/>
+        <path id="g4-cell-03-membrane" d="M 927.8 602.7 C 927.1 572.2 959.7 542.7 995.7 542.7 C 1033.1 542.7 1063.5 576.3 1063.5 616 C 1063.5 653.4 1037.9 682 1001.9 682 C 975.7 682 955.4 670.2 943.7 649.7 C 934.5 633.6 928.1 618.8 927.8 602.7 Z" fill="none" stroke="#824494" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g4-cell-03-nucleus" inkscape:label="Nucleus">
+          <path id="g4-cell-03-nucleoplasm" d="M 962.7 613.6 C 962.7 588.8 983.3 566.2 1008.3 566.2 C 1028.8 566.2 1042.9 579.7 1040.1 597.4 C 1037.9 611.2 1021.5 626.2 1005.8 635.1 C 982.1 648.6 962.7 641.6 962.7 613.6 Z" fill="#D4CAE5"/>
+          <path id="g4-cell-03-envelope" d="M 962.7 613.6 C 962.7 588.8 983.3 566.2 1008.3 566.2 C 1028.8 566.2 1042.9 579.7 1040.1 597.4 C 1037.9 611.2 1021.5 626.2 1005.8 635.1 C 982.1 648.6 962.7 641.6 962.7 613.6 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g4-cell-03-chromatin" inkscape:label="Chromatin">
+            <circle id="g4-cell-03-focus-01" cx="999.5" cy="578" r="2.3" fill="#b2a4cf"/>
+            <circle id="g4-cell-03-focus-02" cx="981.3" cy="588.5" r="1.82" fill="#b8aad1"/>
+            <circle id="g4-cell-03-focus-03" cx="997.8" cy="593" r="2.15" fill="#bcacd4"/>
+            <circle id="g4-cell-03-focus-04" cx="981.3" cy="598.3" r="1.91" fill="#bbacd4"/>
+            <circle id="g4-cell-03-focus-05" cx="973.5" cy="605" r="2.43" fill="#b4a4d1"/>
+            <circle id="g4-cell-03-focus-06" cx="1007.1" cy="608" r="2.63" fill="#aea2ca"/>
+            <circle id="g4-cell-03-focus-07" cx="988.8" cy="613.7" r="2.5" fill="#b8aad1"/>
+            <circle id="g4-cell-03-focus-08" cx="1022" cy="612" r="1.99" fill="#c1b4d8"/>
+            <circle id="g4-cell-03-focus-09" cx="1011" cy="616" r="1.99" fill="#beb2d5"/>
+            <circle id="g4-cell-03-focus-10" cx="971" cy="620.5" r="2.3" fill="#b8acd4"/>
+            <circle id="g4-cell-03-focus-11" cx="981.3" cy="628.9" r="2.37" fill="#b2a5cd"/>
+            <circle id="g4-cell-03-focus-12" cx="995.7" cy="628.7" r="1.91" fill="#b8aad3"/>
+          </g>
+          <circle id="g4-cell-03-nucleolus-1" cx="1022.3" cy="588.9" r="7.74" fill="#aea1c7"/>
+        </g>
+      </g>
+      <g id="g4-cell-04" inkscape:label="g4 · Lower left cell">
+        <path id="g4-cell-04-cytoplasm" d="M 692.7 664.6 C 692.7 641.5 707.1 616.9 724.7 600.7 C 736.2 590.3 746.5 586.6 763 589.3 C 787.4 593.3 811.9 602.9 819.5 627 C 827.7 653.1 817.4 689.4 799.3 708.3 C 788.1 720 772.3 727 755.3 727 C 722.3 727 692.7 699.5 692.7 664.6 Z" fill="#F5EFF8"/>
+        <path id="g4-cell-04-membrane" d="M 692.7 664.6 C 692.7 641.5 707.1 616.9 724.7 600.7 C 736.2 590.3 746.5 586.6 763 589.3 C 787.4 593.3 811.9 602.9 819.5 627 C 827.7 653.1 817.4 689.4 799.3 708.3 C 788.1 720 772.3 727 755.3 727 C 722.3 727 692.7 699.5 692.7 664.6 Z" fill="none" stroke="#824494" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g4-cell-04-nucleus" inkscape:label="Nucleus">
+          <path id="g4-cell-04-nucleoplasm" d="M 714.8 681.4 C 717.3 662.4 735.8 648.7 754.2 640.5 C 771.9 632.6 789.5 632.1 798.1 644.4 C 810.1 661.5 798.1 684 779.8 696.9 C 766.3 706.5 745.9 713.1 731.5 709.1 C 719.6 705.8 713.2 694.1 714.8 681.4 Z" fill="#D4CAE5"/>
+          <path id="g4-cell-04-envelope" d="M 714.8 681.4 C 717.3 662.4 735.8 648.7 754.2 640.5 C 771.9 632.6 789.5 632.1 798.1 644.4 C 810.1 661.5 798.1 684 779.8 696.9 C 766.3 706.5 745.9 713.1 731.5 709.1 C 719.6 705.8 713.2 694.1 714.8 681.4 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g4-cell-04-chromatin" inkscape:label="Chromatin">
+            <circle id="g4-cell-04-focus-01" cx="774.4" cy="649" r="2.23" fill="#beb0d5"/>
+            <circle id="g4-cell-04-focus-02" cx="754.5" cy="650.5" r="1.73" fill="#beb3d5"/>
+            <circle id="g4-cell-04-focus-03" cx="781.5" cy="651.5" r="2.07" fill="#b9acd5"/>
+            <circle id="g4-cell-04-focus-04" cx="755" cy="662" r="1.17" fill="#beb2d5"/>
+            <circle id="g4-cell-04-focus-05" cx="773.7" cy="662.2" r="1.42" fill="#bdb0d4"/>
+            <circle id="g4-cell-04-focus-06" cx="732.5" cy="664.5" r="1.73" fill="#b6a9d0"/>
+            <circle id="g4-cell-04-focus-07" cx="788.5" cy="672" r="1.99" fill="#b6aad3"/>
+            <circle id="g4-cell-04-focus-08" cx="765.5" cy="676.5" r="1.73" fill="#baaed1"/>
+            <circle id="g4-cell-04-focus-09" cx="745.5" cy="679.9" r="2.75" fill="#b3a7d1"/>
+            <circle id="g4-cell-04-focus-10" cx="727" cy="680.5" r="2.3" fill="#b6a8d2"/>
+            <circle id="g4-cell-04-focus-11" cx="779" cy="683" r="1.99" fill="#b7acd1"/>
+            <circle id="g4-cell-04-focus-12" cx="759.9" cy="694.9" r="2.07" fill="#b5aacf"/>
+          </g>
+          <circle id="g4-cell-04-nucleolus-1" cx="738.5" cy="695.5" r="6.77" fill="#aea0c9"/>
+        </g>
+        <path id="g4-cell-04-cotl1-rna" d="M 738.4 622.2 c 1.9 -3.7 4.1 -4 6.1 -0.7 s 3.9 3.2 5.8 0 s 3.9 -3.2 5.8 0 s 3.8 3.2 5.6 -0.7" fill="none" stroke="#235773" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="g4-cell-05" inkscape:label="g4 · Lower right cell">
+        <path id="g4-cell-05-cytoplasm" d="M 810.9 681.4 C 812.4 663.7 822.4 642.8 832.3 630.3 C 844.9 614.4 859.2 605.3 878.8 605.3 C 917.5 605.3 954.9 639 954.9 678.9 C 954.9 717.2 927.8 741.3 882.8 741.3 C 858.2 741.3 844.8 733 826.9 715.6 C 816.8 705.7 809.8 694.8 810.9 681.4 Z" fill="#F5EFF8"/>
+        <path id="g4-cell-05-membrane" d="M 810.9 681.4 C 812.4 663.7 822.4 642.8 832.3 630.3 C 844.9 614.4 859.2 605.3 878.8 605.3 C 917.5 605.3 954.9 639 954.9 678.9 C 954.9 717.2 927.8 741.3 882.8 741.3 C 858.2 741.3 844.8 733 826.9 715.6 C 816.8 705.7 809.8 694.8 810.9 681.4 Z" fill="none" stroke="#824494" stroke-width="2.35" stroke-linecap="butt" stroke-linejoin="round"/>
+        <g id="g4-cell-05-nucleus" inkscape:label="Nucleus">
+          <path id="g4-cell-05-nucleoplasm" d="M 846.5 651.6 C 847.5 635 862.5 625.6 882.8 626.7 C 904.7 627.9 925.4 642.3 932.4 662.7 C 939.8 684.2 929.1 702.8 909.3 702.8 C 893.4 702.8 883.9 695.4 867.1 681.9 C 854.9 672.1 845.8 665.3 846.5 651.6 Z" fill="#D4CAE5"/>
+          <path id="g4-cell-05-envelope" d="M 846.5 651.6 C 847.5 635 862.5 625.6 882.8 626.7 C 904.7 627.9 925.4 642.3 932.4 662.7 C 939.8 684.2 929.1 702.8 909.3 702.8 C 893.4 702.8 883.9 695.4 867.1 681.9 C 854.9 672.1 845.8 665.3 846.5 651.6 Z" fill="none" stroke="#AD9FC8" stroke-width="1.65" stroke-linecap="butt" stroke-linejoin="round"/>
+          <g id="g4-cell-05-chromatin" inkscape:label="Chromatin">
+            <circle id="g4-cell-05-focus-01" cx="881" cy="636" r="1.99" fill="#c0b4d8"/>
+            <circle id="g4-cell-05-focus-02" cx="897.5" cy="639.5" r="1.73" fill="#beb3d6"/>
+            <circle id="g4-cell-05-focus-03" cx="862" cy="642.1" r="2.5" fill="#b4a7ce"/>
+            <circle id="g4-cell-05-focus-04" cx="895.2" cy="648.6" r="1.73" fill="#c1b6d8"/>
+            <circle id="g4-cell-05-focus-05" cx="911.5" cy="650" r="1.42" fill="#c0b6d6"/>
+            <circle id="g4-cell-05-focus-06" cx="871.4" cy="652.5" r="2.56" fill="#b6aad3"/>
+            <circle id="g4-cell-05-focus-07" cx="863" cy="661.7" r="2.43" fill="#b8aad3"/>
+            <circle id="g4-cell-05-focus-08" cx="885.9" cy="662.8" r="1.99" fill="#bcaed4"/>
+            <circle id="g4-cell-05-focus-09" cx="871" cy="671" r="1.99" fill="#c3b7d9"/>
+            <circle id="g4-cell-05-focus-10" cx="882.9" cy="674.9" r="2.07" fill="#baaed3"/>
+            <circle id="g4-cell-05-focus-11" cx="885.1" cy="681.9" r="2.07" fill="#bfb0d6"/>
+          </g>
+          <circle id="g4-cell-05-nucleolus-1" cx="908.9" cy="682.5" r="7.76" fill="#b1a3ca"/>
+        </g>
+        <path id="g4-cell-05-cotl1-rna" d="M 848.7 712.1 c 1.9 -3.7 4.1 -4 6.1 -0.7 s 3.9 3.2 5.8 0 s 3.9 -3.2 5.8 0 s 3.8 3.2 5.6 -0.7" fill="none" stroke="#235773" stroke-width="3.55" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </g>
+  <g id="repression" inkscape:label="05   Strong target repression" inkscape:groupmode="layer">
+    <text id="repression-caption" x="600" y="450" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="37.5" font-weight="700" fill="#252B36" aria-label="Strong target repression"><tspan x="605.2" y="450">Strong target </tspan><tspan x="600" y="493">repression</tspan></text>
+    <g id="cotl1-rna" inkscape:label="COTL1 RNA ↓" aria-label="COTL1 RNA ↓" transform="translate(0 -14)">
+      <text id="transcript-name" x="543.5" y="562.7" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="35" font-weight="700" font-style="italic" fill="#235773">COTL1</text>
+      <text id="transcript-type" x="649" y="562.7" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="35" font-weight="700" fill="#235773">RNA</text>
+      <g id="decrease-symbol" inkscape:label="Reduced abundance">
+        <line id="decrease-stem" x1="707.5" y1="534" x2="707.5" y2="563.4" stroke="#235773" stroke-width="3.8"/>
+        <path id="decrease-chevron" d="M 700 554.4 L 707.5 563.4 L 715 554.4" fill="none" stroke="#235773" stroke-width="3.8" stroke-linecap="butt" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <path id="g2-rna-leader" d="M 465 499 L 412 534" fill="none" stroke="#252B36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="g4-rna-leader" d="M 735 499 L 803 508" fill="none" stroke="#252B36" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="responses" inkscape:label="06   Guide-specific responses" inkscape:groupmode="layer">
+    <g id="g2-response" inkscape:label="g2 · More expression changes">
+      <g id="g2-response-arrow" inkscape:label="g2 response arrow">
+        <path id="g2-response-arrow-shaft" d="M 273 644 V 673 L 273.00 683.00" fill="none" stroke="#CD5515" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path id="g2-response-arrow-tip" d="M 273.00 698.00 L 261.80 673.00 Q 273.00 680.60 284.20 673.00 Z" fill="#CD5515"/>
+      </g>
+      <g id="g2-signature" inkscape:label="g2 · Transcriptional signature">
+        <g id="g2-unchanged" inkscape:label="Unchanged genes">
+          <circle id="g2-dot-r1-c01" cx="108.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r1-c03" cx="202.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r1-c04" cx="249.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r1-c05" cx="296.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r1-c07" cx="390.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r1-c08" cx="437.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c01" cx="85" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c02" cx="132" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c03" cx="179" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c05" cx="273" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c06" cx="320" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c07" cx="367" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r2-c08" cx="414" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r3-c02" cx="155.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r3-c03" cx="202.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r3-c04" cx="249.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r3-c05" cx="296.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r3-c07" cx="390.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g2-dot-r3-c08" cx="437.5" cy="800" r="12" fill="#BFC5CD"/>
+        </g>
+        <g id="g2-orange" inkscape:label="Changed genes">
+          <circle id="g2-dot-r1-c02" cx="155.5" cy="728" r="12" fill="#CD5515"/>
+          <circle id="g2-dot-r1-c06" cx="343.5" cy="728" r="12" fill="#CD5515"/>
+          <circle id="g2-dot-r2-c04" cx="226" cy="764" r="12" fill="#CD5515"/>
+          <circle id="g2-dot-r2-c09" cx="461" cy="764" r="12" fill="#CD5515"/>
+          <circle id="g2-dot-r3-c01" cx="108.5" cy="800" r="12" fill="#CD5515"/>
+          <circle id="g2-dot-r3-c06" cx="343.5" cy="800" r="12" fill="#CD5515"/>
+        </g>
+      </g>
+      <text id="g2-response-label" x="273" y="860" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="36.5" font-weight="700" fill="#CD5515">More expression changes</text>
+    </g>
+    <g id="g4-response" inkscape:label="g4 · Fewer expression changes">
+      <g id="g4-response-arrow" inkscape:label="g4 response arrow">
+        <path id="g4-response-arrow-shaft" d="M 927 644 V 673 L 927.00 683.00" fill="none" stroke="#824494" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path id="g4-response-arrow-tip" d="M 927.00 698.00 L 915.80 673.00 Q 927.00 680.60 938.20 673.00 Z" fill="#824494"/>
+      </g>
+      <g id="g4-signature" inkscape:label="g4 · Transcriptional signature">
+        <g id="g4-unchanged" inkscape:label="Unchanged genes">
+          <circle id="g4-dot-r1-c01" cx="762.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c02" cx="809.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c03" cx="856.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c04" cx="903.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c05" cx="950.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c06" cx="997.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c07" cx="1044.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r1-c08" cx="1091.5" cy="728" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c01" cx="739" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c02" cx="786" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c04" cx="880" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c05" cx="927" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c06" cx="974" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c07" cx="1021" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c08" cx="1068" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r2-c09" cx="1115" cy="764" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c01" cx="762.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c02" cx="809.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c03" cx="856.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c04" cx="903.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c05" cx="950.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c06" cx="997.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c07" cx="1044.5" cy="800" r="12" fill="#BFC5CD"/>
+          <circle id="g4-dot-r3-c08" cx="1091.5" cy="800" r="12" fill="#BFC5CD"/>
+        </g>
+        <g id="g4-purple" inkscape:label="Changed genes">
+          <circle id="g4-dot-r2-c03" cx="833" cy="764" r="12" fill="#824494"/>
+        </g>
+      </g>
+      <text id="g4-response-label" x="927" y="860" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="36.5" font-weight="700" fill="#824494">Fewer expression changes</text>
+    </g>
+  </g>
+  <g id="pooling" inkscape:label="07   Pooled response (schematic)" inkscape:groupmode="layer">
+    <g id="g2-merge" inkscape:label="g2 to pooled response">
+      <path id="g2-merge-shaft" d="M 273 885 C 334 905 468 881 537 927 L 545.00 933.00" fill="none" stroke="#CD5515" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="g2-merge-tip" d="M 557.00 942.00 L 530.28 935.96 Q 543.08 931.56 543.72 918.04 Z" fill="#CD5515"/>
+    </g>
+    <g id="g4-merge" inkscape:label="g4 to pooled response">
+      <path id="g4-merge-shaft" d="M 927 885 C 866 905 732 881 663 927 L 655.00 933.00" fill="none" stroke="#824494" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="g4-merge-tip" d="M 643.00 942.00 L 656.28 918.04 Q 656.92 931.56 669.72 935.96 Z" fill="#824494"/>
+    </g>
+    <text id="pooled-response-label" x="600" y="995" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="36.5" font-weight="700" fill="#252B36">Pooled response (schematic)</text>
+    <g id="pool-signature" inkscape:label="Pooled signature">
+      <g id="pool-unchanged" inkscape:label="Unchanged genes">
+        <circle id="pool-dot-r1-c01" cx="492.5" cy="1032" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r1-c02" cx="535.5" cy="1032" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r1-c04" cx="621.5" cy="1032" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r1-c05" cx="664.5" cy="1032" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r1-c06" cx="707.5" cy="1032" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r2-c01" cx="471" cy="1064" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r2-c02" cx="514" cy="1064" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r2-c03" cx="557" cy="1064" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r2-c04" cx="600" cy="1064" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r2-c05" cx="643" cy="1064" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r2-c07" cx="729" cy="1064" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r3-c01" cx="492.5" cy="1096" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r3-c02" cx="535.5" cy="1096" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r3-c03" cx="578.5" cy="1096" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r3-c04" cx="621.5" cy="1096" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r3-c05" cx="664.5" cy="1096" r="10.5" fill="#CBD0D6"/>
+        <circle id="pool-dot-r3-c06" cx="707.5" cy="1096" r="10.5" fill="#CBD0D6"/>
+      </g>
+      <g id="pool-orange" inkscape:label="Muted g2 highlights">
+        <circle id="pool-dot-r1-c03" cx="578.5" cy="1032" r="10.5" fill="#CD5515" fill-opacity="0.43"/>
+      </g>
+      <g id="pool-purple" inkscape:label="Muted g4 highlights">
+        <circle id="pool-dot-r2-c06" cx="686" cy="1064" r="10.5" fill="#824494" fill-opacity="0.43"/>
+      </g>
+    </g>
+  </g>
+  <g id="finding" inkscape:label="08   Conclusion" inkscape:groupmode="layer">
+    <text id="conclusion" x="600" y="1167" text-anchor="middle" font-family="Arial, 'Liberation Sans', sans-serif" font-size="46" font-weight="700" fill="#252B36">Pooling can mask guide-specific responses</text>
+  </g>
+</svg>

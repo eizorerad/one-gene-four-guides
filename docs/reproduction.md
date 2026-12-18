@@ -55,7 +55,7 @@ All paths below are relative to `OGFG_WORK`. The archive in the checkout is read
 | False-positive rates | [Calibration](../analysis/pipeline/calibrate.py) | `calibration/` checkpoints and `rebuilt/checks/simulation_size.csv` |
 | Figures and PDFs | [Report build](../scripts/raw_report.py) | `rebuilt/notebooks/`, `rebuilt/build/main.pdf` and `rebuilt/build/supplement.pdf` |
 
-The reporting step copies code and LaTeX templates, clears all notebook outputs and rebuilds the data figures from the new tables. The [graphical abstract](../source/figures/graphical_abstract.png) is a static cover illustration. The raw build includes this asset directly. Every notebook records the inputs it read. The separate [comparison script](../scripts/compare.py) aligns rows by scientific identifiers, checks numeric tolerances and compares results against the release. Each reported test has a fixed seed. Floating-point calculations allow small platform differences. PDF bytes and notebook execution times are outside this comparison.
+The reporting step copies code and LaTeX templates, clears all notebook outputs and rebuilds the data figures from the new tables. The only supplied illustration is the [COTL1 schematic](../source/figures/COTL1-revised.pdf) in the introduction. Every notebook records the inputs it read. The separate [comparison script](../scripts/compare.py) aligns rows by scientific identifiers, checks numeric tolerances and compares results against the release. Each reported test has a fixed seed. Floating-point calculations allow small platform differences. PDF bytes and notebook execution times are outside this comparison.
 
 ## Restart or inspect a step
 

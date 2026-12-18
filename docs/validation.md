@@ -35,6 +35,12 @@ The calibration step took 31,028 seconds. Matching the false-positive estimates 
 
 Nine figure and table notebooks and the walkthrough ran successfully. The article had eight pages and the supplement three. The extracted PDF text matched the corresponding build from saved results. The short build also passed on Apple Silicon. Its local test run skipped the real-track test because the large ENCODE files were on the cluster.
 
+## Final article and supplement
+
+We ran the reporting step again in a separate Linux workspace using the numerical outputs of the completed full analysis. The comparison against the release passed, as did all 188 tests with the ENCODE tracks available. The final run used the revised COTL1 schematic and rebuilt the nine figure and table notebooks plus the walkthrough.
+
+On Apple Silicon we installed the locked environment in a clean copy and ran `pixi run --locked reproduce`. The [article](article.pdf) and [supplement](supplement.pdf) have eight and three pages. The text extracted from both PDFs, including the values in the tables, matched the Linux build. PDF metadata and small rendering differences can vary across systems.
+
 ## Scope
 
 The public starting point is the authors' count matrices and metadata in Seurat objects. Alignment and guide assignment from sequencing reads are upstream of this project. The cold run used the cluster's existing copies of all inputs. A complete network download of all 28.44 GiB was not repeated. The URL manifest and three pinned author-reference downloads were checked separately.

@@ -50,7 +50,7 @@ Gene & Cells & $K_g$ & g1 & g2 & g3 & g4 & Distances & Peak\\
 \begin{center}
 \captionof{table}{\textbf{Change in error after pooling.} Negative changes favour pooling. Wins count splits with lower error after averaging over draws, source choices and held-out guides. The minimum and maximum are observed values. MSE denotes mean squared error.}
 \label{tab:prediction}
-\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.12}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
 \toprule
 &\multicolumn{4}{c}{Change in cosine distance}&\multicolumn{2}{c}{Change in MSE}\\
@@ -70,5 +70,7 @@ For the 151 genes from \href{https://doi.org/10.1038/s41556-025-01622-z}{Jiang e
 We removed the fitted direction for each gene and condition and one shared residual axis. After depth adjustment, 25 of 4,999 simulated values reached the observed residual similarity of 0.00557. Counting the observation gives $p=(25+1)/(4{,}999+1)=0.0052$.
 
 \medskip
-\noindent\textbf{Sensitivity.} With 199 draws per check, omitting any cell line gave $p\leq0.010$, while omitting MCF7 under TNF stimulation gave $p=0.115$. All 11 narrow calibration settings passed. In five of 14 broader settings, the false-positive rate ranged from 6.75\% to 12.95\% at a nominal 5\%. These checks limit how strongly we can interpret the residual similarity.
+\noindent\textbf{Sensitivity.} With 199 draws per check, omitting any one cell line gave $p\leq0.010$. Omitting only TNF-treated MCF7 cells gave $p=0.115$.
+
+\noindent\textbf{Calibration.} We simulated 2,000 panels per setting with 199 draws each. The lower confidence bound for the false-positive rate exceeded 5\% in 0 of 11 narrow and 5 of 14 broader settings (one-sided, Bonferroni correction across 25 settings). In those five, rates ranged from 6.75\% to 12.95\%, limiting confidence in the residual result.
 \end{document}

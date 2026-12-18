@@ -1,12 +1,12 @@
 """Assemble the freshly computed outputs, then execute the notebooks without saved outputs."""
 
-from pathlib import Path
-from hashlib import sha256
 import argparse
 import os
 import shutil
 import subprocess
 import sys
+from hashlib import sha256
+from pathlib import Path
 
 import nbformat
 import pandas as pd
@@ -35,9 +35,11 @@ def stage():
         "notebooks/records",
     ]:
         (ROOT / part).mkdir(parents=True, exist_ok=True)
+    # The introduction uses one schematic. The notebooks regenerate the data figures.
+    illustration = Path("source/figures/COTL1-revised.pdf")
+    shutil.copyfile(BASE / illustration, ROOT / illustration)
     for pat in [
         "source/*.tex",
-        "source/figures/graphical_abstract.png",  # Static illustration on the cover.
         "source/plots.py",
         "scripts/*.py",
         "scripts/typeset.sh",

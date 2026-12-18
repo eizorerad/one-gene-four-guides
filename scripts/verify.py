@@ -68,6 +68,9 @@ def verify_cotl1():
         ci.low95 < 0 < ci.high95 and guides.cells.sum() == 5265,
         "All-cell contrast changed",
     )
+    np.testing.assert_allclose(
+        ci[["estimate_log2", "low95", "high95"]], [-0.47, -1.09, 0.15], atol=0.005
+    )
     counts, overlap, hits = r.volcano()
     np.testing.assert_array_equal(
         counts[["down", "up", "N"]], [[23, 30, 795], [0, 2, 795]]
@@ -99,6 +102,7 @@ def verify_captures():
         (observed[[r.CONTROL, r.MIXED]] > 0.75).sum().tolist() == [12, 0],
         "Mixed control comparison changed",
     )
+    check((observed[r.CONTROL] > 0.80).sum() == 9, "Cutoff sensitivity changed")
     check(
         observed[[r.CONTROL, r.MIXED]].count().eq(16).all(),
         "Incomplete day-14 comparison",
@@ -124,6 +128,12 @@ def verify_transfer():
         set(summary.index[summary.cosine_better_splits_k3 == 20]) == {"CTBP1", "PDHA1"},
         "Consistent winners changed",
     )
+    for metric, median_wins, consistent_wins in [("cosine", 7, 2), ("mse", 14, 6)]:
+        check(
+            (summary[f"delta_{metric}_k3"] < 0).sum() == median_wins
+            and (summary[f"{metric}_better_splits_k3"] == 20).sum() == consistent_wins,
+            f"Pooling counts changed for {metric}",
+        )
     components = pd.read_csv(r.TRANSFER / "decomposition.csv")
     mismatch = (
         components.groupby(["target", "split", "k"]).mean_mismatch.mean().unstack()
@@ -134,7 +144,8 @@ def verify_transfer():
     check(mismatch.index.equals(ref.index), "Mismatch indices differ")
     np.testing.assert_allclose(mismatch, ref[["1", "2", "3"]], atol=1e-12)
     print(
-        "Transfer · all 320 differences, 16 summaries and 320 decomposition rows agree."
+        "Transfer · 320 paired differences agree. Median error fell for 7 targets "
+        "by cosine distance and 14 by MSE, with 2 and 6 improving in all 20 splits."
     )
 
 
@@ -152,6 +163,11 @@ def verify_external():
         strata.idxmax() == "MCF7_TNFA" and strata.max() == 0.115, "Sensitivity changed"
     )
     np.testing.assert_array_equal(flagged, [[0, 11], [5, 14]])
+    tests = pd.read_csv(CHECKS / "recurrence_tests.csv", index_col="test")
+    check(
+        tests.at["N1", "genes"] == 151 and round(tests.at["N1", "p_holm"], 4) == 0.0004,
+        "Primary recurrence test changed",
+    )
     print(
         "Jiang · 151 genes, mean 0.0193, residual p = 0.0052, maximum omission p = 0.115."
     )

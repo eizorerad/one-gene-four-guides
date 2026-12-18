@@ -4,7 +4,9 @@
 
 Leonid Klarov and Niranjani Adikessavane · CBIO7102 · MBZUAI
 
-Start with the [executed walkthrough](walkthrough.ipynb). It follows the COTL1 volcano plot, compares two control groups and asks whether pooling three guides helps predict a fourth. Only CTBP1 and PDHA1 improved in direction across every split.
+[Read the article (8 pages)](docs/article.pdf) · [Supplementary material (3 pages)](docs/supplement.pdf) · [Executed walkthrough](walkthrough.ipynb)
+
+Does pooling three guides help predict the response to a fourth? At the same cell count, pooling reduced directional error in every split for only CTBP1 and PDHA1. The walkthrough traces the COTL1 volcano plot, compares two control groups and reconstructs the prediction results.
 
 [Verified on Linux](docs/validation.md) from the original count objects. All 188 tests passed. The full run took 9 h 19 min on 24 CPU cores, including 50,000 simulation panels.
 
@@ -27,7 +29,7 @@ pixi install --locked
 pixi run --locked reproduce
 ```
 
-Open **build/main.pdf** and **build/supplement.pdf**. The first installation needs a network connection for packages and TeX resources. The lockfile covers Apple Silicon and Linux x86-64. The short workflow was checked on Apple Silicon.
+Open **build/main.pdf** (8 pages) and **build/supplement.pdf** (3 pages). On the first page, the COTL1 schematic sits to the left of the introduction text. The first installation needs a network connection for packages and TeX resources. The lockfile covers Apple Silicon and Linux x86-64.
 
 The workflow starts from saved experimental summaries. It verifies file hashes, recalculates key statistics, executes the walkthrough and nine figure or table notebooks, then typesets the article and supplement. All generated files go to `build/`. It uses CPU only.
 
@@ -64,7 +66,7 @@ For Table 1 and Table 3, [plots.py](source/plots.py) reads the cohort and repeat
 ## Source files
 
 - [Main text](source/main.tex) and [supplement](source/supplement.tex) use the same [LaTeX definitions](source/preamble.tex).
-- The [cover illustration](source/figures/graphical_abstract.png) is included as artwork with a [standalone LaTeX wrapper](source/graphical_abstract.tex). All quantitative figures are regenerated from data.
+- The introduction uses a [vector PDF](source/figures/COTL1-revised.pdf) exported from the [editable SVG](source/figures/COTL1-revised.svg). The pooled profile is schematic. Both workflows use the same PDF and regenerate all quantitative figures from data. If you edit the SVG, export it again at 4 × 4 inches without margins.
 - [Saved study exports](data/runs/) retain their run identifiers. [Input descriptions](notebooks/data/inputs.tsv) and [file hashes](data/SHA256SUMS) make changes detectable.
 - [Original analysis](analysis/) contains the relevant project modules, tests, configurations and historical scripts. [Executable checks](scripts/verify.py) use the original Cochran and Benjamini–Hochberg functions.
 - Each [notebook record](notebooks/records/) identifies its inputs, numerical checks and exported output. A fresh execution writes the new records to `build/notebooks/records/`.
