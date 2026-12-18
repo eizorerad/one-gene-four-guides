@@ -6,6 +6,8 @@ Leonid Klarov and Niranjani Adikessavane · CBIO7102 · MBZUAI
 
 Start with the [executed walkthrough](walkthrough.ipynb). It follows the COTL1 volcano plot, compares two control groups and asks whether pooling three guides helps predict a fourth. Only CTBP1 and PDHA1 improved in direction across every split.
 
+[Verified on Linux](docs/validation.md) from the original count objects. All 188 tests passed. The full run took 9 h 19 min on 24 CPU cores, including 50,000 simulation panels.
+
 ## Choose where to start
 
 | Starting point | Command | Output |

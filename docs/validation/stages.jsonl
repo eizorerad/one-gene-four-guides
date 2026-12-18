@@ -1,0 +1,17 @@
+{"stage": "study", "arguments": [], "cores": 24, "seconds": 7.35, "completed": "2026-12-17T19:46:17.520359+00:00"}
+{"stage": "convert", "arguments": ["K562_Day14_CRISPRi", "K562_Day14_CRISPRko", "TGFB", "INS", "IFNG"], "cores": 1, "seconds": 1411.34, "completed": "2026-12-17T20:09:48.862813+00:00"}
+{"stage": "convert", "arguments": ["K562_Day7", "K562_Day10", "A549_Day7", "K562_Day4", "TNFA", "IFNB"], "cores": 1, "seconds": 1555.3, "completed": "2026-12-17T20:12:12.818786+00:00"}
+{"stage": "coordinates", "arguments": [], "cores": 4, "seconds": 9.21, "completed": "2026-12-17T20:12:22.030568+00:00"}
+{"stage": "programmes", "arguments": [], "cores": 4, "seconds": 39.73, "completed": "2026-12-17T20:13:01.767873+00:00"}
+{"stage": "sites", "arguments": [], "cores": 4, "seconds": 61.77, "completed": "2026-12-17T20:14:03.535947+00:00"}
+{"stage": "strength", "arguments": [], "cores": 4, "seconds": 14.08, "completed": "2026-12-17T20:14:17.619744+00:00"}
+{"stage": "maps", "arguments": [], "cores": 4, "seconds": 7.83, "completed": "2026-12-17T20:14:25.454930+00:00"}
+{"stage": "expression", "arguments": [], "cores": 4, "seconds": 220.63, "completed": "2026-12-17T20:18:06.083880+00:00"}
+{"stage": "chromatin", "arguments": [], "cores": 4, "seconds": 90.32, "completed": "2026-12-17T20:19:36.407469+00:00"}
+{"stage": "heme", "arguments": [], "cores": 4, "seconds": 3.52, "completed": "2026-12-17T20:19:39.926640+00:00"}
+{"stage": "external", "arguments": [], "cores": 20, "seconds": 588.01, "completed": "2026-12-17T20:22:00.830469+00:00"}
+{"stage": "recurrence", "arguments": [], "cores": 20, "seconds": 9.93, "completed": "2026-12-17T20:22:10.765649+00:00"}
+{"stage": "captures", "arguments": [], "cores": 4, "seconds": 180.02, "completed": "2026-12-17T20:22:39.945351+00:00"}
+{"stage": "transfer", "arguments": [], "cores": 4, "seconds": 45.08, "completed": "2026-12-17T20:23:25.026619+00:00"}
+{"stage": "residual", "arguments": [], "cores": 20, "seconds": 260.34, "completed": "2026-12-17T20:26:31.108115+00:00"}
+{"stage": "calibrate", "arguments": [], "cores": 24, "seconds": 31028.3, "completed": "2026-12-18T05:03:39.409924+00:00"}

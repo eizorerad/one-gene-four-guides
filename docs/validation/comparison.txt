@@ -1,0 +1,37 @@
+✨ Pixi task (compare in default): python scripts/compare.py
+notebooks/data/guide_table.csv: 64 matching rows (12 columns)
+notebooks/data/heterogeneity.csv: 16 matching rows (6 columns)
+notebooks/data/association_A.csv: 13 matching rows (11 columns)
+notebooks/data/panel_N120.csv: 16 matching rows (6 columns)
+notebooks/data/moved_genes_panel_summary.csv: 80 matching rows (4 columns)
+notebooks/data/cotl1_map.csv: 50 matching rows (4 columns)
+notebooks/data/pdha1_rpl29_maps.csv: 100 matching rows (4 columns)
+notebooks/data/ctcf_guides.csv: 64 matching rows (31 columns)
+notebooks/data/ctcf_endpoints.csv: 3 matching rows (5 columns)
+notebooks/data/cotl1_locator_cpg.csv: 77 matching rows (5 columns)
+notebooks/data/cotl1_locator_lanes.csv: 1,201 matching rows (11 columns)
+notebooks/data/volcano_COTL1.csv.gz: 42,240 matching rows (12 columns)
+source/data/ctcf_tests.csv: 2 matching rows (2 columns)
+source/data/heme_weighted.csv: 5 matching rows (6 columns)
+checks/shared_sites.csv: 5 matching rows (1 columns)
+data/runs/20260927T202534Z_notebook01_5/promoter_sites_le3mm.csv: 541 matching rows (5 columns)
+data/runs/20261017T175646Z_timecourse_K562_Day14_CRISPRi/part1.csv: 16 matching rows (5 columns)
+data/runs/20261017T175811Z_timecourse_K562_Day14_mock_mixed/part1.csv: 16 matching rows (5 columns)
+data/runs/20261017T180043Z_timecourse_K562_Day7/part1.csv: 15 matching rows (5 columns)
+data/runs/20261017T180155Z_timecourse_K562_Day10/part1.csv: 15 matching rows (5 columns)
+data/runs/20261017T180329Z_timecourse_A549_Day7/part1.csv: 15 matching rows (5 columns)
+data/runs/20261017T180543Z_timecourse_K562_Day4/part1.csv: 15 matching rows (5 columns)
+data/runs/20260909T151137Z_guide_transfer_v1/combination_summary.csv: 8,960 matching rows (9 columns)
+data/runs/20260909T151137Z_guide_transfer_v1/decomposition.csv: 8,960 matching rows (4 columns)
+checks/paired_changes.csv: 320 matching rows (2 columns)
+checks/mean_mismatch.csv: 320 matching rows (5 columns)
+All informative knockdown estimates and standard errors are finite.
+data/runs/20261024T052432Z_ms_recurrence/genes.csv: 302 matching rows (34 columns)
+data/runs/20261029T070018Z_p4_c2_real/leave_out.csv: 192 matching rows (5 columns)
+Residual test, equal-weight sensitivity and selection stability match.
+data/runs/20261029T062108Z_p4_c2_admission_collect/rows.csv: 25 matching rows (7 columns)
+✨ Pixi task (test in default): python -m pytest -q -rs analysis/tests
+........................................................................ [ 38%]
+........................................................................ [ 76%]
+............................................                             [100%]
+188 passed in 24.28s
